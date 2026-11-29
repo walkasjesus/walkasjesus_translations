@@ -1366,6 +1366,10 @@ msgstr "Originele tekst + Strong's"
 msgid "Bible references"
 msgstr "Bijbelteksten"
 
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html
+msgid "Bible text references from"
+msgstr "Bijbeltekst verwijzingen van"
+
 #: walkasjesus_app/templates/bible_study/_bible_study_script.html:1413
 #: walkasjesus_app/views/bible_study_view.py:84
 msgid ""
