@@ -1900,7 +1900,7 @@ msgstr "Zoek een Bijbelgedeelte"
 
 #: walkasjesus_app/templates/bible_study/bible_study.html:71
 msgid "e.g. Joh 3:16 or Genesis 1:1-5"
-msgstr "bijv. Johannes 3:16 of Genesis 1:1-5"
+msgstr "bijv. Joh 3:16 of Genesis 1:1-5"
 
 #: walkasjesus_app/templates/bible_study/bible_study.html:75
 #: walkasjesus_app/templates/bible_study/bible_study.html:88
@@ -1912,7 +1912,7 @@ msgstr "Zoek"
 
 #: walkasjesus_app/templates/bible_study/bible_study.html:78
 msgid "e.g. Joh 3:16 or Genesis 1:1-5."
-msgstr "bijv. Johannes 3:16 of Genesis 1:1-5"
+msgstr "bijv. Joh 3:16 of Genesis 1:1-5"
 
 #: walkasjesus_app/templates/bible_study/bible_study.html:83
 #: walkasjesus_app/templates/bible_study/bible_study.html:216
@@ -2255,6 +2255,14 @@ msgstr ""
 #: walkasjesus_app/templates/bible_study/bible_study.html:234
 msgid "Word-by-word links"
 msgstr "Woord-voor-woordkoppelingen"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html
+msgid "Loading word links…"
+msgstr "Woordkoppelingen laden…"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html
+msgid "Word links could not be loaded. The verse text is still available. Please reload the page."
+msgstr "Woordkoppelingen konden niet worden geladen. De verstekst blijft beschikbaar. Herlaad de pagina."
 
 #: walkasjesus_app/templates/bible_study/bible_study.html:235
 msgid ""
