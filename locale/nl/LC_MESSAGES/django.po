@@ -2414,6 +2414,10 @@ msgstr ""
 msgid "Sources & licenses"
 msgstr "Bron en licentie"
 
+#: walkasjesus_app/templates/bible_study/bible_study.html
+msgid "Additional OpenVertaling word links (CC0 1.0) come from"
+msgstr "Aanvullende OpenVertaling-woordkoppelingen (CC0 1.0) komen van"
+
 #: walkasjesus_app/templates/bible_study/bible_study.html:361
 msgid ""
 "Original-language verse text is loaded from the installed Hebrew and Greek "
