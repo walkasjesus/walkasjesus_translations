@@ -13656,6 +13656,9 @@ msgstr "Geen lokale referentiemapping voor versnummering beschikbaar"
 msgid "Section headings could not be loaded. The verse text is still available."
 msgstr "De tussenkopjes konden niet worden geladen. De verstekst blijft beschikbaar."
 
+msgid "Bible references could not be loaded. The verse text is still available."
+msgstr "De kruisverwijzingen konden niet worden geladen. De verstekst blijft beschikbaar."
+
 msgid "Show section headings from the translation"
 msgstr "Toon tussenkopjes uit de vertaling"
 
