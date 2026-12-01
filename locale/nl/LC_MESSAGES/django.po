@@ -18,6 +18,60 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Translated-Using: django-rosetta 0.10.3\n"
 
+msgid "Site Settings"
+msgstr "Site Instellingen"
+
+msgid "Language and Bible"
+msgstr "Taal en Bijbel"
+
+msgid "About Bible translations"
+msgstr "Over Bijbelvertalingen"
+
+msgid "About media languages"
+msgstr "Over talen voor media"
+
+msgid "Activate the Kids Site"
+msgstr "Kids Site inschakelen"
+
+msgid "Default (handwritten)"
+msgstr "Standaard (handgeschreven)"
+
+msgid "Default (Open Sans)"
+msgstr "Standaard (Open Sans)"
+
+msgid "Fonts and reading size"
+msgstr "Lettertypen en leesgrootte"
+
+msgid "Changes apply immediately and are saved in this browser. Titles and text can use different fonts."
+msgstr "Wijzigingen worden direct toegepast en in deze browser opgeslagen. Titels en tekst kunnen verschillende lettertypen gebruiken."
+
+msgid "Text font"
+msgstr "Lettertype tekst"
+
+msgid "Title font"
+msgstr "Lettertype titels"
+
+msgid "Font size"
+msgstr "Lettergrootte"
+
+msgid "Reset fonts and size"
+msgstr "Lettertypen en grootte herstellen"
+
+msgid "Example title: Follow Jesus"
+msgstr "Voorbeeldtitel: Volg Jezus"
+
+msgid "Love your neighbour as yourself."
+msgstr "Heb uw naaste lief als uzelf."
+
+msgid "Your browser could not save these settings. They will only apply to this page."
+msgstr "Uw browser kon deze instellingen niet opslaan. Ze gelden alleen op deze pagina."
+
+msgid "Default"
+msgstr "Standaard"
+
+msgid "System font"
+msgstr "Systeemlettertype"
+
 #: templates/base.html:8 templates/base.html:55 templates/base.html:62
 msgid "Walk as Jesus - Follow Jesus in daily life"
 msgstr "Wandel als Jezus - Volg Jezus in het dagelijks leven"
@@ -214,10 +268,13 @@ msgstr ""
 
 #: templates/modal.html:61
 msgid "Media Resource language"
-msgstr "Taal voor media media items"
+msgstr "Talen voor media"
 
 #: templates/modal.html:75
 msgid "Save changes"
+msgstr "Wijzigingen opslaan"
+
+msgid "Apply settings"
 msgstr "Wijzigingen opslaan"
 
 #: templates/modal.html:79
