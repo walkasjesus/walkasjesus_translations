@@ -306,6 +306,27 @@ msgstr "Dit is een structuurrapport, geen bewijs van correcte versgrenzen."
 msgid "Fresh cached references at scan time: %(count)s"
 msgstr "Actuele verwijzingen in de cache op het moment van de scan: %(count)s"
 
+msgid "Available source references, including saved evidence: %(count)s"
+msgstr "Beschikbare bronverwijzingen, inclusief opgeslagen gegevens: %(count)s"
+
+msgid "Catalogued chapters: %(book)s %(catalogued)s / %(expected)s"
+msgstr "Geïnventariseerde hoofdstukken: %(book)s %(catalogued)s / %(expected)s"
+
+msgid "No saved or fresh source evidence"
+msgstr "Geen opgeslagen of actuele brongegevens"
+
+msgid "Incomplete source evidence"
+msgstr "Onvolledige brongegevens"
+
+msgid "No structural issues detected in source evidence"
+msgstr "Geen structuurproblemen gevonden in de brongegevens"
+
+msgid "No merged ranges observed in source evidence"
+msgstr "Geen samengevoegde verzen gevonden in de brongegevens"
+
+msgid "Available candidate references: %(cached)s / %(expected)s"
+msgstr "Beschikbare mogelijke bronverwijzingen: %(cached)s / %(expected)s"
+
 #: walkasjesus_app/admin_bible_numbering.py:35
 #, python-format
 msgid "Cache entries: %(entries)s"
@@ -1435,6 +1456,18 @@ msgid ""
 msgstr ""
 "Deze passage kan niet betrouwbaar worden weergegeven in deze vertaling. Kies"
 " een andere vertaling."
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html
+msgid "This search reference could not be opened."
+msgstr "Deze zoekverwijzing kon niet worden geopend."
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html
+msgid "Verse numbering of the selected Bible translation. Comparison and word study are unavailable for this reference."
+msgstr "Versnummering van de gekozen Bijbelvertaling. Vergelijking en woordstudie zijn voor deze verwijzing niet beschikbaar."
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html
+msgid "Return to previous passage"
+msgstr "Terug naar vorig Bijbelgedeelte"
 
 #: walkasjesus_app/templates/bible_study/_bible_study_script.html:1568
 #: walkasjesus_app/templates/bible_study/_bible_study_script.html:1596
