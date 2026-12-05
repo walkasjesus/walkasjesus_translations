@@ -18,6 +18,81 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Translated-Using: django-rosetta 0.10.3\n"
 
+msgid "Explore word meanings"
+msgstr "Woordbetekenissen verkennen"
+
+msgid "Current word rendering"
+msgstr "Huidige woordweergave"
+
+msgid "Concordance"
+msgstr "Concordantie"
+
+msgid "English lexicon"
+msgstr "Engels woordenboek"
+
+msgid "Move word left"
+msgstr "Woord naar links verplaatsen"
+
+msgid "Move word right"
+msgstr "Woord naar rechts verplaatsen"
+
+msgid "Choose meanings or select words to build a phrase. Changing a meaning adds its word; reorder selected words with the arrows."
+msgstr "Kies betekenissen of selecteer woorden om een woordgroep te maken. Als je een betekenis wijzigt, wordt het woord toegevoegd; verplaats gekozen woorden met de pijlen."
+
+msgid "Previous meaning"
+msgstr "Vorige betekenis"
+
+msgid "Next meaning"
+msgstr "Volgende betekenis"
+
+msgid "OpenVertaling word links"
+msgstr "OpenVertaling-woordkoppelingen"
+
+msgid "OpenVertaling meanings"
+msgstr "OpenVertaling betekenissen"
+
+msgid "Statenvertaling meanings"
+msgstr "Statenvertaling betekenissen"
+
+msgid "The sources of the selected meaning are shown below it."
+msgstr "Onder de gekozen betekenis staan de bronnen."
+
+msgid "No matching meaning found."
+msgstr "Geen passende betekenis gevonden."
+
+msgid "OpenVertaling word usage is unavailable."
+msgstr "Woordgebruik uit OpenVertaling is niet beschikbaar."
+
+msgid "Outline of Biblical Usage in English"
+msgstr "Overzicht van Bijbels gebruik in het Engels"
+
+msgid "A meaning used elsewhere does not automatically fit this context or grammatical form. This is an exploration, not a Bible translation. Choices last only while this page is open."
+msgstr "Een betekenis die elders voorkomt, past niet automatisch bij deze context of grammaticale vorm. Dit is een verkenning, geen Bijbelvertaling. Keuzes blijven alleen bewaard zolang deze pagina open is."
+
+msgid "The source is shown with each meaning. Reference previews use your selected Bible translation."
+msgstr "Bij elke betekenis staat de bron. Voorbeelden van verwijzingen gebruiken de geselecteerde Bijbelvertaling."
+
+msgid "Combining word parts can omit unlinked words such as articles; no words are added automatically."
+msgstr "Bij het combineren van woorddelen kunnen niet-gekoppelde woorden, zoals lidwoorden, wegvallen; er worden geen woorden automatisch toegevoegd."
+
+msgid "Select words below to start."
+msgstr "Selecteer hieronder woorden om te beginnen."
+
+msgid "Combine word parts instead of the current rendering"
+msgstr "Woorddelen combineren in plaats van de huidige woordweergave"
+
+msgid "Reset exploration"
+msgstr "Verkenning herstellen"
+
+msgid "No word meanings available for this verse."
+msgstr "Voor dit vers zijn geen woordbetekenissen beschikbaar."
+
+msgid "No meaning available"
+msgstr "Geen betekenis beschikbaar"
+
+msgid "Unavailable"
+msgstr "Niet beschikbaar"
+
 msgid "Site Settings"
 msgstr "Site Instellingen"
 
