@@ -14260,6 +14260,75 @@ msgstr "Rein"
 #~ msgid "Review validity"
 #~ msgstr "Geldigheid van de controle"
 
+msgid "Reference information"
+msgstr "Naslag"
+
+msgid "Close reference information"
+msgstr "Naslag sluiten"
+
+msgid "Reference information could not be loaded."
+msgstr "De naslag kon niet worden geladen."
+
+msgid "Reference information comes from"
+msgstr "De naslag is afkomstig van"
+
+msgid "Place information includes adapted data from"
+msgstr "De informatie over plaatsen bevat bewerkte gegevens van"
+
+msgid "This information has not yet been reviewed by a person."
+msgstr "Deze informatie is nog niet door een mens gecontroleerd."
+
+msgid "Open Gods Word indicates that this article has not yet been reviewed by a person."
+msgstr "Volgens Open Gods Word is dit artikel nog niet door een mens gecontroleerd."
+
+msgid "Open Gods Word indicates that this article has not yet been reviewed by a person. Any stated certainty is a source assessment of the place identification, not proof or a human review of this article."
+msgstr "Volgens Open Gods Word is dit artikel nog niet door een mens gecontroleerd. Een vermelde zekerheid is een inschatting uit de bron over de plaatsidentificatie, geen bewijs of menselijke controle van dit artikel."
+
+msgid "Read more on Open Gods Word"
+msgstr "Lees meer op Open Gods Word"
+
+msgid "View on map"
+msgstr "Bekijk op de kaart"
+
+msgid "Source for this place"
+msgstr "Bron voor deze plaats"
+
+msgid "People"
+msgstr "Personen"
+
+msgid "Places"
+msgstr "Plaatsen"
+
+msgid "Topics"
+msgstr "Onderwerpen"
+
+msgid "Animals"
+msgstr "Dieren"
+
+msgid "Trees and plants"
+msgstr "Bomen en planten"
+
+msgid "Materials"
+msgstr "Materialen"
+
+msgid "Food"
+msgstr "Voedsel"
+
+msgid "Tools"
+msgstr "Gereedschap"
+
+msgid "Musical instruments"
+msgstr "Muziekinstrumenten"
+
+msgid "Idols"
+msgstr "Afgoden"
+
+msgid "Peoples and nations"
+msgstr "Volken en naties"
+
+msgid "Prayers"
+msgstr "Gebeden"
+
 #~ msgid "The mapping or edition changed. Check the specified passages again."
 #~ msgstr ""
 #~ "De mapping of editie is gewijzigd. Controleer de opgegeven passages opnieuw."
