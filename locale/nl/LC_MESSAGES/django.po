@@ -54,6 +54,24 @@ msgstr "OpenVertaling betekenissen"
 msgid "Statenvertaling meanings"
 msgstr "Statenvertaling betekenissen"
 
+msgid "Ground text"
+msgstr "Grondtekst"
+
+msgid "in __VERSES__ verses"
+msgstr "in __VERSES__ verzen"
+
+msgid "Ground-text references could not be loaded."
+msgstr "De grondtekstverwijzingen konden niet worden geladen."
+
+msgid "Counts are linked translation words or word groups, not ground-text totals; links may be incomplete."
+msgstr "De aantallen tellen gekoppelde vertaalwoorden of woordgroepen, niet de voorkomens in de grondtekst; koppelingen kunnen ontbreken."
+
+msgid "Word link derived from another translation; not a verified source link."
+msgstr "Woordkoppeling afgeleid van een andere vertaling; geen gecontroleerde bronkoppeling."
+
+msgid "These source-specific counts may overlap or count verses rather than words; they are not the ground-text total."
+msgstr "Deze aantallen kunnen elkaar overlappen of verzen in plaats van woorden tellen; ze zijn niet het grondteksttotaal."
+
 msgid "The sources of the selected meaning are shown below it."
 msgstr "Onder de gekozen betekenis staan de bronnen."
 
@@ -2220,13 +2238,13 @@ msgstr ""
 
 #: walkasjesus_app/templates/bible_study/bible_study.html:198
 msgid ""
-"NBV21 and BGT allow at most 5 verses at a time. A red notice below the "
-"translation selectors explains the active limit and disappears after 10 "
-"seconds; the limit still applies."
+"NBV21 and BGT allow at most 5 verses at a time. If you request more, a red "
+"notice below the translation selectors explains the limit and disappears "
+"after 10 seconds."
 msgstr ""
-"NBV21 en BGT staan maximaal 5 verzen per keer toe. Een rode melding onder de"
-" vertaalkeuzes legt de actieve limiet uit en verdwijnt na 10 seconden; de "
-"limiet blijft gelden."
+"NBV21 en BGT staan maximaal 5 verzen per keer toe. Als je meer aanvraagt, "
+"legt een rode melding onder de vertaalkeuzes de limiet uit en verdwijnt "
+"na 10 seconden."
 
 #: walkasjesus_app/templates/bible_study/bible_study.html:201
 msgid "Continuous text and section headings"
@@ -14277,6 +14295,15 @@ msgstr "De informatie over plaatsen bevat bewerkte gegevens van"
 
 msgid "This information has not yet been reviewed by a person."
 msgstr "Deze informatie is nog niet door een mens gecontroleerd."
+
+msgid "Text in the translation numbering could not be loaded."
+msgstr "De tekst in de nummering van de vertaling kon niet worden geladen."
+
+msgid "About verse numbering"
+msgstr "Uitleg over versnummering"
+
+msgid "Text in this translation’s own numbering. Its correspondence to the selected Hebrew verse is uncertain; comparison and word links are unavailable."
+msgstr "Tekst in de eigen nummering van deze vertaling. De overeenkomst met het gekozen Hebreeuwse vers is onzeker; vergelijken en woordkoppelingen zijn niet beschikbaar."
 
 msgid "Open Gods Word indicates that this article has not yet been reviewed by a person."
 msgstr "Volgens Open Gods Word is dit artikel nog niet door een mens gecontroleerd."
