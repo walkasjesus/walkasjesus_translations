@@ -21,6 +21,24 @@ msgstr ""
 msgid "Explore word meanings"
 msgstr "Woordbetekenissen verkennen"
 
+msgid "Explanation"
+msgstr "Uitleg"
+
+msgid "Move word part up"
+msgstr "Woorddeel naar boven verplaatsen"
+
+msgid "Move word part down"
+msgstr "Woorddeel naar beneden verplaatsen"
+
+msgid "Apply my translation"
+msgstr "Pas mijn vertaling toe"
+
+msgid "My translation"
+msgstr "Mijn vertaling"
+
+msgid "Type your own meaning or choose a suggestion. Use the up and down arrows to reorder word parts, then apply your phrase below the original text."
+msgstr "Typ een eigen betekenis of kies een suggestie. Verplaats woorddelen met de pijlen omhoog en omlaag en plaats je woordgroep daarna onder de originele tekst."
+
 msgid "Current word rendering"
 msgstr "Huidige woordweergave"
 
