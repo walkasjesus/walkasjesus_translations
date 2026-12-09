@@ -66,11 +66,11 @@ msgstr "Volgende betekenis"
 msgid "OpenVertaling word links"
 msgstr "OpenVertaling-woordkoppelingen"
 
-msgid "OpenVertaling meanings"
-msgstr "OpenVertaling betekenissen"
+msgid "OpenVertaling word usage"
+msgstr "Weergaven in OpenVertaling"
 
-msgid "Statenvertaling meanings"
-msgstr "Statenvertaling betekenissen"
+msgid "Statenvertaling word usage"
+msgstr "Weergaven in de Statenvertaling"
 
 msgid "Ground text"
 msgstr "Grondtekst"
@@ -82,7 +82,10 @@ msgid "Ground-text references could not be loaded."
 msgstr "De grondtekstverwijzingen konden niet worden geladen."
 
 msgid "Counts are linked translation words or word groups, not ground-text totals; links may be incomplete."
-msgstr "De aantallen tellen gekoppelde vertaalwoorden of woordgroepen, niet de voorkomens in de grondtekst; koppelingen kunnen ontbreken."
+msgstr "De aantallen tellen gekoppelde vertaalwoorden of woordgroepen uit de hele vertaling, niet de voorkomens in de grondtekst; koppelingen kunnen ontbreken."
+
+msgid "Common linked renderings across the complete translation; these are context-dependent renderings, not dictionary meanings."
+msgstr "Veelvoorkomende gekoppelde weergaven in de volledige vertaling; dit zijn contextafhankelijke vertalingen, geen woordenboekbetekenissen."
 
 msgid "Word link derived from another translation; not a verified source link."
 msgstr "Woordkoppeling afgeleid van een andere vertaling; geen gecontroleerde bronkoppeling."
