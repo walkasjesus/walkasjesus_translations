@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-29 11:43+0000\n"
+"POT-Creation-Date: 2026-12-09 18:12+0000\n"
 "PO-Revision-Date: 2026-07-12 07:03+0000\n"
 "Last-Translator: <>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,180 +18,24 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Translated-Using: django-rosetta 0.10.3\n"
 
-msgid "Explore word meanings"
-msgstr "Woordbetekenissen verkennen"
-
-msgid "Explanation"
-msgstr "Uitleg"
-
-msgid "Move word part up"
-msgstr "Woorddeel naar boven verplaatsen"
-
-msgid "Move word part down"
-msgstr "Woorddeel naar beneden verplaatsen"
-
-msgid "Apply my translation"
-msgstr "Pas mijn vertaling toe"
-
-msgid "My translation"
-msgstr "Mijn vertaling"
-
-msgid "Type your own meaning or choose a suggestion. Use the up and down arrows to reorder word parts, then apply your phrase below the original text."
-msgstr "Typ een eigen betekenis of kies een suggestie. Verplaats woorddelen met de pijlen omhoog en omlaag en plaats je woordgroep daarna onder de originele tekst."
-
-msgid "Current word rendering"
-msgstr "Huidige woordweergave"
-
-msgid "Concordance"
-msgstr "Concordantie"
-
-msgid "English lexicon"
-msgstr "Engels woordenboek"
-
-msgid "Move word left"
-msgstr "Woord naar links verplaatsen"
-
-msgid "Move word right"
-msgstr "Woord naar rechts verplaatsen"
-
-msgid "Choose meanings or select words to build a phrase. Changing a meaning adds its word; reorder selected words with the arrows."
-msgstr "Kies betekenissen of selecteer woorden om een woordgroep te maken. Als je een betekenis wijzigt, wordt het woord toegevoegd; verplaats gekozen woorden met de pijlen."
-
-msgid "Previous meaning"
-msgstr "Vorige betekenis"
-
-msgid "Next meaning"
-msgstr "Volgende betekenis"
-
-msgid "OpenVertaling word links"
-msgstr "OpenVertaling-woordkoppelingen"
-
-msgid "OpenVertaling word usage"
-msgstr "Weergaven in OpenVertaling"
-
-msgid "Statenvertaling word usage"
-msgstr "Weergaven in de Statenvertaling"
-
-msgid "Ground text"
-msgstr "Grondtekst"
-
-msgid "in __VERSES__ verses"
-msgstr "in __VERSES__ verzen"
-
-msgid "Ground-text references could not be loaded."
-msgstr "De grondtekstverwijzingen konden niet worden geladen."
-
-msgid "Counts are linked translation words or word groups, not ground-text totals; links may be incomplete."
-msgstr "De aantallen tellen gekoppelde vertaalwoorden of woordgroepen uit de hele vertaling, niet de voorkomens in de grondtekst; koppelingen kunnen ontbreken."
-
-msgid "Common linked renderings across the complete translation; these are context-dependent renderings, not dictionary meanings."
-msgstr "Veelvoorkomende gekoppelde weergaven in de volledige vertaling; dit zijn contextafhankelijke vertalingen, geen woordenboekbetekenissen."
-
-msgid "Word link derived from another translation; not a verified source link."
-msgstr "Woordkoppeling afgeleid van een andere vertaling; geen gecontroleerde bronkoppeling."
-
-msgid "These source-specific counts may overlap or count verses rather than words; they are not the ground-text total."
-msgstr "Deze aantallen kunnen elkaar overlappen of verzen in plaats van woorden tellen; ze zijn niet het grondteksttotaal."
-
-msgid "The sources of the selected meaning are shown below it."
-msgstr "Onder de gekozen betekenis staan de bronnen."
-
-msgid "No matching meaning found."
-msgstr "Geen passende betekenis gevonden."
-
-msgid "OpenVertaling word usage is unavailable."
-msgstr "Woordgebruik uit OpenVertaling is niet beschikbaar."
-
-msgid "Outline of Biblical Usage in English"
-msgstr "Overzicht van Bijbels gebruik in het Engels"
-
-msgid "A meaning used elsewhere does not automatically fit this context or grammatical form. This is an exploration, not a Bible translation. Choices last only while this page is open."
-msgstr "Een betekenis die elders voorkomt, past niet automatisch bij deze context of grammaticale vorm. Dit is een verkenning, geen Bijbelvertaling. Keuzes blijven alleen bewaard zolang deze pagina open is."
-
-msgid "The source is shown with each meaning. Reference previews use your selected Bible translation."
-msgstr "Bij elke betekenis staat de bron. Voorbeelden van verwijzingen gebruiken de geselecteerde Bijbelvertaling."
-
-msgid "Combining word parts can omit unlinked words such as articles; no words are added automatically."
-msgstr "Bij het combineren van woorddelen kunnen niet-gekoppelde woorden, zoals lidwoorden, wegvallen; er worden geen woorden automatisch toegevoegd."
-
-msgid "Select words below to start."
-msgstr "Selecteer hieronder woorden om te beginnen."
-
-msgid "Combine word parts instead of the current rendering"
-msgstr "Woorddelen combineren in plaats van de huidige woordweergave"
-
-msgid "Reset exploration"
-msgstr "Verkenning herstellen"
-
-msgid "No word meanings available for this verse."
-msgstr "Voor dit vers zijn geen woordbetekenissen beschikbaar."
-
-msgid "No meaning available"
-msgstr "Geen betekenis beschikbaar"
-
-msgid "Unavailable"
-msgstr "Niet beschikbaar"
-
-msgid "Site Settings"
-msgstr "Site Instellingen"
-
-msgid "Language and Bible"
-msgstr "Taal en Bijbel"
-
-msgid "About Bible translations"
-msgstr "Over Bijbelvertalingen"
-
-msgid "About media languages"
-msgstr "Over talen voor media"
-
-msgid "Activate the Kids Site"
-msgstr "Kids Site inschakelen"
-
+#: templates/_site_font_options.html:2
 msgid "Default (handwritten)"
 msgstr "Standaard (handgeschreven)"
 
+#: templates/_site_font_options.html:2
 msgid "Default (Open Sans)"
 msgstr "Standaard (Open Sans)"
 
-msgid "Fonts and reading size"
-msgstr "Lettertypen en leesgrootte"
-
-msgid "Changes apply immediately and are saved in this browser. Titles and text can use different fonts."
-msgstr "Wijzigingen worden direct toegepast en in deze browser opgeslagen. Titels en tekst kunnen verschillende lettertypen gebruiken."
-
-msgid "Text font"
-msgstr "Lettertype tekst"
-
-msgid "Title font"
-msgstr "Lettertype titels"
-
-msgid "Font size"
-msgstr "Lettergrootte"
-
-msgid "Reset fonts and size"
-msgstr "Lettertypen en grootte herstellen"
-
-msgid "Example title: Follow Jesus"
-msgstr "Voorbeeldtitel: Volg Jezus"
-
-msgid "Love your neighbour as yourself."
-msgstr "Heb uw naaste lief als uzelf."
-
-msgid "Your browser could not save these settings. They will only apply to this page."
-msgstr "Uw browser kon deze instellingen niet opslaan. Ze gelden alleen op deze pagina."
-
-msgid "Default"
-msgstr "Standaard"
-
+#: templates/_site_font_options.html:9
 msgid "System font"
 msgstr "Systeemlettertype"
 
-#: templates/base.html:8 templates/base.html:55 templates/base.html:62
+#: templates/base.html:8 templates/base.html:58 templates/base.html:65
 msgid "Walk as Jesus - Follow Jesus in daily life"
 msgstr "Wandel als Jezus - Volg Jezus in het dagelijks leven"
 
-#: templates/base.html:51 templates/base.html:56 templates/base.html:63
-#: templates/base.html:73
+#: templates/base.html:54 templates/base.html:59 templates/base.html:66
+#: templates/base.html:76
 msgid ""
 "Walk as Jesus helps people follow Jesus (Yeshua) in daily life through 77 "
 "steps, and continue with the Law of Messiah: biblical commandments and "
@@ -201,31 +45,31 @@ msgstr ""
 "stappen, en door te gaan met de Wet van de Christus: Bijbelse geboden voor "
 "discipelschap, groepen en gezinnen."
 
-#: templates/base.html:85
-#: walkasjesus_app/templates/commandments/detail.html:40
+#: templates/base.html:88
+#: walkasjesus_app/templates/commandments/detail.html:44
 #: walkasjesus_app/templates/commandments/index.html:27
 #: walkasjesus_app/templates/commandments/vision.html:34
-#: walkasjesus_app/templates/law_of_messiah/detail.html:83
+#: walkasjesus_app/templates/law_of_messiah/detail.html:87
 msgid "Walk as Jesus"
 msgstr "Wandel als Jezus"
 
-#: templates/base.html:87
+#: templates/base.html:90
 msgid "Learn it - Live it - Give it"
 msgstr "Leer 't - Leef 't - Geef 't"
 
-#: templates/base.html:93 templates/base.html:137
-msgid "Change language / Bible"
-msgstr "Wijzig taal / Bijbel"
+#: templates/base.html:96 templates/base.html:142 templates/modal.html:7
+msgid "Site Settings"
+msgstr "Site Instellingen"
 
-#: templates/base.html:98 templates/base.html:195
+#: templates/base.html:101 templates/base.html:200
 msgid "Logout"
 msgstr "Uitloggen"
 
-#: templates/base.html:103 templates/base.html:199
+#: templates/base.html:106 templates/base.html:204
 msgid "Login"
 msgstr "Inloggen"
 
-#: templates/base.html:107
+#: templates/base.html:110
 msgid ""
 "When activating the Kids Site, you will find the same commandments with "
 "limited videos and resources"
@@ -233,93 +77,97 @@ msgstr ""
 "Wanneer de Kids Site is geactiveerd, zul je dezelfde geboden vinden met een "
 "select aantal filmpjes en media items"
 
-#: templates/base.html:120
+#: templates/base.html:115 templates/modal.html:85
+msgid "Activate the Kids Site"
+msgstr "Kids Site inschakelen"
+
+#: templates/base.html:125
 msgid "Menu"
 msgstr "Menu"
 
-#: templates/base.html:125
+#: templates/base.html:130
 msgid "Home"
 msgstr "Home"
 
-#: templates/base.html:126 templates/base.html:174
+#: templates/base.html:131 templates/base.html:179
 msgid "77 Steps"
 msgstr "77 Stappen"
 
-#: templates/base.html:127 templates/base.html:176
+#: templates/base.html:132 templates/base.html:181
 #: walkasjesus_app/templates/commandments/index.html:63
 #: walkasjesus_app/templates/commandments/index.html:127
-#: walkasjesus_app/templates/law_of_messiah/listing.html:46
+#: walkasjesus_app/templates/law_of_messiah/listing.html:50
 msgid "Law of Messiah"
 msgstr "Wet van Christus"
 
-#: templates/base.html:128 templates/base.html:177
+#: templates/base.html:133 templates/base.html:182
 #: walkasjesus_app/templates/bible_study/bible_study.html:7
 #: walkasjesus_app/templates/bible_study/bible_study.html:9
 msgid "Bible Study"
 msgstr "Bijbel Studie"
 
-#: templates/base.html:129 templates/base.html:175
+#: templates/base.html:134 templates/base.html:180
 #: walkasjesus_app/templates/commandments/index.html:84
 msgid "Children & Lessons"
 msgstr "Kinderbijbel lessen"
 
-#: templates/base.html:130 templates/base.html:179
+#: templates/base.html:135 templates/base.html:184
 #: walkasjesus_app/templates/commandments/vision.html:21
 msgid "Vision"
 msgstr "Visie"
 
-#: templates/base.html:132 templates/base.html:203
+#: templates/base.html:137 templates/base.html:208
 msgid "Admin Portal"
 msgstr "Admin Portaal"
 
-#: templates/base.html:135 templates/base.html:181
+#: templates/base.html:140 templates/base.html:186
 msgid "Legalism?!"
 msgstr "Wetticisme?!"
 
-#: templates/base.html:161
+#: templates/base.html:166
 msgid "If you love Me"
 msgstr "Als u Mij liefhebt"
 
-#: templates/base.html:161
+#: templates/base.html:166
 msgid "keep my commands"
 msgstr "neem dan Mijn geboden in acht"
 
-#: templates/base.html:171
+#: templates/base.html:176
 msgid "Site Navigation"
 msgstr "Site Navigatie"
 
-#: templates/base.html:173
+#: templates/base.html:178
 msgid "Start"
 msgstr "Begin"
 
-#: templates/base.html:178
-#: walkasjesus_app/templates/law_of_messiah/detail.html:840
+#: templates/base.html:183
+#: walkasjesus_app/templates/law_of_messiah/detail.html:844
 #: walkasjesus_app/templates/maimonides/listing.html:18
 msgid "Classical Commandments"
 msgstr "Klassieke Geboden"
 
-#: templates/base.html:188
+#: templates/base.html:193
 msgid "Account"
 msgstr "Account"
 
-#: templates/base.html:192
+#: templates/base.html:197
 msgid "Profile"
 msgstr "Profiel"
 
-#: templates/base.html:210
+#: templates/base.html:215
 msgid "Contact us"
 msgstr "Neem contact op"
 
-#: templates/base.html:212
+#: templates/base.html:217
 msgid "Email: "
 msgstr "E-mail:"
 
-#: templates/base.html:219
+#: templates/base.html:224
 #: walkasjesus_app/templates/commandments/termsandconditions.html:13
 msgid "Terms and Conditions"
 msgstr "Voorwaarden"
 
-#: templates/base.html:219
+#: templates/base.html:224
 #: walkasjesus_app/templates/commandments/privacy.html:13
 msgid "Privacy Policy"
 msgstr "Privacybeleid"
@@ -337,20 +185,29 @@ msgstr ""
 msgid "Ok, I agree"
 msgstr "Akkoord"
 
-#: templates/modal.html:7
-msgid "Change languages / Bible translations"
-msgstr "Talen wijzigen / Bijbel vertalingen"
+#: templates/modal.html:8
+#: walkasjesus_app/templates/bible_study/_search_options.html:7
+msgid "Close"
+msgstr "Sluiten"
 
 #: templates/modal.html:16
+msgid "Language and Bible"
+msgstr "Taal en Bijbel"
+
+#: templates/modal.html:20 templates/modal.html:22
 msgid "Site language"
 msgstr "Website taal"
 
-#: templates/modal.html:32
-#: walkasjesus_app/templates/bible_study/bible_study.html:151
+#: templates/modal.html:36 templates/modal.html:38
+#: walkasjesus_app/templates/bible_study/bible_study.html:165
 msgid "Bible translation"
 msgstr "Bijbelvertaling"
 
-#: templates/modal.html:47
+#: templates/modal.html:48
+msgid "About Bible translations"
+msgstr "Over Bijbelvertalingen"
+
+#: templates/modal.html:49
 msgid ""
 "With this setting, all Bible references found on this website are displayed "
 "with the configured Bible translation. All references are directly called "
@@ -364,34 +221,15 @@ msgstr ""
 "href=\"https://scripture.api.bible\">https://scripture.api.bible</a>, "
 "geleverd door de American Bible Society."
 
-#: templates/modal.html:50
-msgid "Limited Kids Website"
-msgstr "Speciale Kids Website"
-
-#: templates/modal.html:57
-msgid "Click on the Robot image to activate the Kids Site"
-msgstr "Klik op het plaatje van de Robot om de Kids Site te activeren"
-
-#: templates/modal.html:58
-msgid ""
-"When activating the Kids Site, you will find the same steps with limited "
-"videos and resources"
-msgstr ""
-"Wanneer de Kids Site is geactiveerd, zul je dezelfde stappen vinden met een "
-"select aantal filmpjes en media items"
-
-#: templates/modal.html:61
+#: templates/modal.html:55
 msgid "Media Resource language"
 msgstr "Talen voor media"
 
-#: templates/modal.html:75
-msgid "Save changes"
-msgstr "Wijzigingen opslaan"
+#: templates/modal.html:72
+msgid "About media languages"
+msgstr "Over talen voor media"
 
-msgid "Apply settings"
-msgstr "Wijzigingen opslaan"
-
-#: templates/modal.html:79
+#: templates/modal.html:73
 msgid ""
 "Within a step, you can find related resources to that step. Resources can be"
 " Sermons, Testimonies, Movies, Shortmovies, Songs, Blogs or Books. You can "
@@ -402,6 +240,70 @@ msgstr ""
 "items kunnen bijvoorbeeld zijn preken, getuigenissen, films, korte films, "
 "liederen, blogs of boeken. Je kunt meerdere talen selecteren om deze items "
 "te zien in meer talen."
+
+#: templates/modal.html:79
+msgid "Limited Kids Website"
+msgstr "Speciale Kids Website"
+
+#: templates/modal.html:89
+msgid ""
+"When activating the Kids Site, you will find the same steps with limited "
+"videos and resources"
+msgstr ""
+"Wanneer de Kids Site is geactiveerd, zul je dezelfde stappen vinden met een "
+"select aantal filmpjes en media items"
+
+#: templates/modal.html:94
+msgid "Fonts and reading size"
+msgstr "Lettertypen en leesgrootte"
+
+#: templates/modal.html:96
+msgid ""
+"Changes apply immediately and are saved in this browser. Titles and text can"
+" use different fonts."
+msgstr ""
+"Wijzigingen worden direct toegepast en in deze browser opgeslagen. Titels en"
+" tekst kunnen verschillende lettertypen gebruiken."
+
+#: templates/modal.html:99
+msgid "Text font"
+msgstr "Lettertype tekst"
+
+#: templates/modal.html:107
+msgid "Title font"
+msgstr "Lettertype titels"
+
+#: templates/modal.html:115
+msgid "Font size"
+msgstr "Lettergrootte"
+
+#: templates/modal.html:118
+msgid "Default"
+msgstr "Standaard"
+
+#: templates/modal.html:127
+msgid "Reset fonts and size"
+msgstr "Lettertypen en grootte herstellen"
+
+#: templates/modal.html:131
+msgid "Example title: Follow Jesus"
+msgstr "Voorbeeldtitel: Volg Jezus"
+
+#: templates/modal.html:132
+msgid "Love your neighbour as yourself."
+msgstr "Heb uw naaste lief als uzelf."
+
+#: templates/modal.html:134
+msgid ""
+"Your browser could not save these settings. They will only apply to this "
+"page."
+msgstr ""
+"Uw browser kon deze instellingen niet opslaan. Ze gelden alleen op deze "
+"pagina."
+
+#: templates/modal.html:138
+msgid "Apply settings"
+msgstr "Wijzigingen opslaan"
 
 #: walkasjesus_app/admin_bible_numbering.py:28
 msgid "Latest automatic report"
@@ -417,29 +319,9 @@ msgstr "Dit is een structuurrapport, geen bewijs van correcte versgrenzen."
 
 #: walkasjesus_app/admin_bible_numbering.py:34
 #, python-format
-msgid "Fresh cached references at scan time: %(count)s"
-msgstr "Actuele verwijzingen in de cache op het moment van de scan: %(count)s"
-
 msgid "Available source references, including saved evidence: %(count)s"
-msgstr "Beschikbare bronverwijzingen, inclusief opgeslagen gegevens: %(count)s"
-
-msgid "Catalogued chapters: %(book)s %(catalogued)s / %(expected)s"
-msgstr "Geïnventariseerde hoofdstukken: %(book)s %(catalogued)s / %(expected)s"
-
-msgid "No saved or fresh source evidence"
-msgstr "Geen opgeslagen of actuele brongegevens"
-
-msgid "Incomplete source evidence"
-msgstr "Onvolledige brongegevens"
-
-msgid "No structural issues detected in source evidence"
-msgstr "Geen structuurproblemen gevonden in de brongegevens"
-
-msgid "No merged ranges observed in source evidence"
-msgstr "Geen samengevoegde verzen gevonden in de brongegevens"
-
-msgid "Available candidate references: %(cached)s / %(expected)s"
-msgstr "Beschikbare mogelijke bronverwijzingen: %(cached)s / %(expected)s"
+msgstr ""
+"Beschikbare bronverwijzingen, inclusief opgeslagen gegevens: %(count)s"
 
 #: walkasjesus_app/admin_bible_numbering.py:35
 #, python-format
@@ -466,60 +348,65 @@ msgstr ""
 msgid "Chapter coverage: %(book)s %(cached)s / %(expected)s"
 msgstr "Hoofdstukdekking: %(book)s %(cached)s / %(expected)s"
 
-#: walkasjesus_app/admin_bible_numbering.py:49
-msgid "No fresh cache data"
-msgstr "Geen actuele cachegegevens"
+#: walkasjesus_app/admin_bible_numbering.py:48
+#, python-format
+msgid "Catalogued chapters: %(book)s %(catalogued)s / %(expected)s"
+msgstr ""
+"Geïnventariseerde hoofdstukken: %(book)s %(catalogued)s / %(expected)s"
 
-#: walkasjesus_app/admin_bible_numbering.py:50
-msgid "Incomplete cache coverage"
-msgstr "Onvolledige cachedekking"
+#: walkasjesus_app/admin_bible_numbering.py:52
+msgid "No saved or fresh source evidence"
+msgstr "Geen opgeslagen of actuele brongegevens"
 
-#: walkasjesus_app/admin_bible_numbering.py:51
+#: walkasjesus_app/admin_bible_numbering.py:53
+msgid "Incomplete source evidence"
+msgstr "Onvolledige brongegevens"
+
+#: walkasjesus_app/admin_bible_numbering.py:54
 msgid "Source references available; no automatic mapping approval"
 msgstr ""
 "Bronverwijzingen beschikbaar; geen automatische goedkeuring van de mapping"
 
-#: walkasjesus_app/admin_bible_numbering.py:52
+#: walkasjesus_app/admin_bible_numbering.py:55
 msgid "Not applicable to this edition"
 msgstr "Niet van toepassing op deze editie"
 
-#: walkasjesus_app/admin_bible_numbering.py:53
+#: walkasjesus_app/admin_bible_numbering.py:56
 msgid "Structural findings require review"
 msgstr "Structurele bevindingen moeten worden gecontroleerd"
 
-#: walkasjesus_app/admin_bible_numbering.py:54
-msgid "No structural issues detected in cached passages"
-msgstr "Geen structuurproblemen gevonden in de gecachete passages"
+#: walkasjesus_app/admin_bible_numbering.py:57
+msgid "No structural issues detected in source evidence"
+msgstr "Geen structuurproblemen gevonden in de brongegevens"
 
-#: walkasjesus_app/admin_bible_numbering.py:55
-msgid "No merged ranges observed in cached passages"
-msgstr "Geen samengevoegde versbereiken gevonden in de gecachete passages"
+#: walkasjesus_app/admin_bible_numbering.py:58
+msgid "No merged ranges observed in source evidence"
+msgstr "Geen samengevoegde verzen gevonden in de brongegevens"
 
-#: walkasjesus_app/admin_bible_numbering.py:56
+#: walkasjesus_app/admin_bible_numbering.py:59
 msgid "No numbering differences in the local reference mapping"
 msgstr "Geen nummeringsverschillen in de lokale referentiemapping"
 
-#: walkasjesus_app/admin_bible_numbering.py:57
+#: walkasjesus_app/admin_bible_numbering.py:60
 msgid "No local numbering reference mapping available"
 msgstr "Geen lokale referentiemapping voor versnummering beschikbaar"
 
-#: walkasjesus_app/admin_bible_numbering.py:63
-#, python-format
-msgid "Cached candidate references: %(cached)s / %(expected)s"
-msgstr ""
-"Mogelijk bruikbare verwijzingen in de cache: %(cached)s / %(expected)s"
-
 #: walkasjesus_app/admin_bible_numbering.py:66
+#, python-format
+msgid "Available candidate references: %(cached)s / %(expected)s"
+msgstr "Beschikbare mogelijke bronverwijzingen: %(cached)s / %(expected)s"
+
+#: walkasjesus_app/admin_bible_numbering.py:69
 #, python-format
 msgid "Missing examples: %(references)s"
 msgstr "Ontbrekende voorbeelden: %(references)s"
 
-#: walkasjesus_app/admin_bible_numbering.py:70
+#: walkasjesus_app/admin_bible_numbering.py:73
 #, python-format
 msgid "Merged ranges: %(count)s"
 msgstr "Samengevoegde versbereiken: %(count)s"
 
-#: walkasjesus_app/admin_bible_numbering.py:75
+#: walkasjesus_app/admin_bible_numbering.py:78
 #, python-format
 msgid "Additional findings: %(count)s (see JSON report)."
 msgstr "Overige bevindingen: %(count)s (zie het JSON-rapport)."
@@ -844,18 +731,21 @@ msgstr "Editie / bronversie"
 msgid "Dossier notes"
 msgstr "Dossiernotities"
 
-#: walkasjesus_app/models/bible_numbering.py:24
+#: walkasjesus_app/models/bible_numbering.py:25
 msgid "Bible numbering report"
 msgstr "Rapport bijbelversnummering"
 
-#: walkasjesus_app/models/bible_numbering.py:25
+#: walkasjesus_app/models/bible_numbering.py:26
 msgid "Bible numbering reports"
 msgstr "Rapporten bijbelversnummering"
 
 #: walkasjesus_app/models/bible_reference.py:153
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:151
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1067
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1090
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:2340
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:2349
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:236
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1777
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1783
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1808
 msgid "Could not load text at the moment."
 msgstr "Kan tekst op dit moment niet laden."
 
@@ -925,13 +815,13 @@ msgstr "Het bijbelboek zoals Genesis, Exodus, etc."
 
 #: walkasjesus_app/models/lesson_categories.py:7
 #: walkasjesus_app/templates/bible_study/_search_options.html:25
-#: walkasjesus_app/templates/law_of_messiah/listing.html:80
+#: walkasjesus_app/templates/law_of_messiah/listing.html:84
 msgid "Old Testament"
 msgstr "Oude Testament"
 
 #: walkasjesus_app/models/lesson_categories.py:8
 #: walkasjesus_app/templates/bible_study/_search_options.html:26
-#: walkasjesus_app/templates/law_of_messiah/listing.html:81
+#: walkasjesus_app/templates/law_of_messiah/listing.html:85
 msgid "New Testament"
 msgstr "Nieuwe Testament"
 
@@ -1269,7 +1159,7 @@ msgid "Pages (for report/export)"
 msgstr "Pagina's (voor rapport/export)"
 
 #: walkasjesus_app/templates/admin/page_usage_report.html:33
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:192
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:308
 msgid "Value"
 msgstr "Waarde"
 
@@ -1304,102 +1194,100 @@ msgstr "Er is geen paginagebruik gevonden voor deze selectie."
 msgid "No page user rows for this selection."
 msgstr "Geen paginagebruikersrijen voor deze selectie."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:238
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1372
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1373
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:246
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1392
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1393
 #: walkasjesus_app/templates/bible_study/_passage_navigation.html:4
 #: walkasjesus_app/templates/bible_study/_passage_navigation.html:8
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:391
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:393
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:652
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:654
 msgid "verses"
 msgstr "verzen"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:298
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:307
 msgid "whole chapter"
 msgstr "heel hoofdstuk"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:778
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:788
 msgid "__count__ dictionary matches. Bible verses have not been fetched."
 msgstr ""
 "__count__ woordenboekresultaten. Er zijn nog geen Bijbelverzen opgehaald."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:809
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:819
 msgid "No matching verses found in the first selected translation."
 msgstr ""
 "Er zijn geen overeenkomende verzen gevonden in de eerst geselecteerde "
 "vertaling."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:831
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:841
 msgid "matching verses in"
 msgstr "overeenkomende verzen in"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:832
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:842
 msgid "occurs"
 msgstr "komt voor"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:832
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:842
 msgid "times in"
 msgstr "keer binnen"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:832
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:842
 msgid "verses in"
 msgstr "verzen erin"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:832
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:842
 msgid "the selected Bible"
 msgstr "de geselecteerde Bijbel"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:833
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:862
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:843
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:877
 msgid "Page"
 msgstr "Pagina"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:834
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:844
 msgid "exact phrase"
 msgstr "exacte zin"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:834
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:844
 msgid "all keywords"
 msgstr "alle trefwoorden"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:851
-#: walkasjesus_app/templates/bible_study/bible_study.html:110
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:866
+#: walkasjesus_app/templates/bible_study/bible_study.html:124
 msgid "Hebrew"
 msgstr "Hebreeuws"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:853
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:868
 msgid "Search result"
 msgstr "Zoekresultaat"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:856
-msgid "This reference cannot be mapped reliably to Hebrew numbering."
-msgstr ""
-"Deze verwijzing kan niet betrouwbaar worden omgezet naar de Hebreeuwse "
-"versnummering."
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:871
+msgid "This search reference could not be opened."
+msgstr "Deze zoekverwijzing kon niet worden geopend."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:869
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1046
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:884
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1066
 msgid "Search results"
 msgstr "Zoekresultaten"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:869
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:900
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1046
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:884
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:920
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1066
 msgid "Close search results"
 msgstr "Zoekresultaten sluiten"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:886
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:901
 msgid ""
 "Select an original word to see its Strong's details and occurrence verses."
 msgstr ""
 "Kies een oorspronkelijk woord om de Strong-details en de verzen waarin het "
 "voorkomt te zien."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:887
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:902
 msgid "Verses containing the selected Strong's number in the original text."
 msgstr "Verzen met het gekozen Strong-nummer in de grondtekst."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:888
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:903
 msgid ""
 "Original words found across this search. The first match starts selected. "
 "Select words to show their related verses; deselect words to hide them. "
@@ -1410,7 +1298,7 @@ msgstr ""
 "bijbehorende verzen te tonen; deselecteer woorden om ze te verbergen. "
 "Koppelingen via het Engelse lexicon zijn inschattingen."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:891
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:906
 msgid ""
 "Dictionary matches can include meanings not translated by your search term. "
 "The first match starts selected; select other words to include their "
@@ -1420,7 +1308,7 @@ msgstr ""
 "worden vertaald. Het eerste resultaat is aanvankelijk geselecteerd; "
 "selecteer andere woorden om hun bijbehorende verzen op te nemen."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:892
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:907
 msgid ""
 "Select words to view their local dictionary details. Use Search selected "
 "words in Bible to fetch their occurrence verses."
@@ -1429,11 +1317,11 @@ msgstr ""
 "'Zoek geselecteerde woorden in de Bijbel' om de verzen op te halen waarin ze"
 " voorkomen."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:899
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:919
 msgid "Original-word study"
 msgstr "Woordstudie van de grondtekst"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:904
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:924
 msgid ""
 "__count__ search results could not be reliably aligned with the Hebrew/Greek"
 " text. Word-study results may be incomplete for this translation. Use the "
@@ -1445,7 +1333,7 @@ msgstr ""
 " kunnen onvolledig zijn. Gebruik het derde zoekveld, ‘Zoek woorden in het "
 "Strong-woordenboek’, om voorkomens van woorden uit de grondtekst te vinden."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:908
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:928
 msgid ""
 "No matching original words were found for the selected language. Check "
 "Original language or use the third search box to search Hebrew/Greek related"
@@ -1455,22 +1343,22 @@ msgstr ""
 "Controleer Oorspronkelijke taal of gebruik het derde zoekveld om verwante "
 "Hebreeuwse of Griekse woorden in het Strong-woordenboek te zoeken."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:922
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:925
-#: walkasjesus_app/templates/bible_study/bible_study.html:90
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:942
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:945
+#: walkasjesus_app/templates/bible_study/bible_study.html:104
 msgid "Bible verse search options"
 msgstr "Zoekopties voor Bijbelverzen"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:924
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:944
 msgid "Search selected words in Bible"
 msgstr "Zoek geselecteerde woorden in de Bijbel"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:926
-#: walkasjesus_app/templates/bible_study/bible_study.html:91
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:946
+#: walkasjesus_app/templates/bible_study/bible_study.html:105
 msgid "Options"
 msgstr "Opties"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:976
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:996
 msgid ""
 "Dictionary form (lemma), not a word form from a specific verse. Grammar and "
 "letter values can differ in actual verses."
@@ -1478,92 +1366,90 @@ msgstr ""
 "Woordenboekvorm (lemma), niet de woordvorm uit een specifiek vers. "
 "Grammatica en letterwaarden kunnen in daadwerkelijke verzen verschillen."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:983
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1003
 msgid "Original-word analysis is unavailable right now."
 msgstr ""
 "De analyse van de oorspronkelijke woorden is momenteel niet beschikbaar."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1026
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1046
 msgid "Select Hebrew, Greek or both before searching the dictionary."
 msgstr ""
 "Selecteer Hebreeuws, Grieks of beide voordat je in het woordenboek zoekt."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1031
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1051
 msgid "Enter one or more words to search."
 msgstr "Voer een of meer woorden in om te zoeken."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1036
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1056
 msgid "Choose a first translation before searching."
 msgstr "Kies eerst een vertaling voordat je zoekt"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1043
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1063
 msgid "Searching Bible verses containing the selected Strong’s words…"
 msgstr "Bijbelverzen zoeken waarin de geselecteerde Strong-woorden voorkomen…"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1044
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1064
 msgid "Searching related words in Strong's Dictionary…"
 msgstr "Verwante woorden zoeken in het Strong-woordenboek…"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1045
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1065
 msgid "Searching the first selected translation…"
 msgstr "De eerst geselecteerde vertaling doorzoeken…"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1085
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1105
 msgid "Search is not available for this translation right now."
 msgstr "Zoeken is momenteel niet beschikbaar voor deze vertaling."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1212
-#: walkasjesus_app/templates/bible_study/bible_study.html:176
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1229
+#: walkasjesus_app/templates/bible_study/bible_study.html:190
 #, python-format
 msgid "The license for %(names)s allows at most %(limit)s verses at a time."
 msgstr ""
 "De licentie voor %(names)s staat maximaal %(limit)s verzen per keer toe."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1370
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1390
 #: walkasjesus_app/templates/bible_study/_passage_navigation.html:12
 msgid "Show whole chapter"
 msgstr "Toon heel hoofdstuk"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1372
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1392
 msgid "Previous chapter"
 msgstr "Vorig hoofdstuk"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1372
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1392
 #: walkasjesus_app/templates/bible_study/_passage_navigation.html:4
-#: walkasjesus_app/templates/commandments/detail.html:719
+#: walkasjesus_app/templates/commandments/detail.html:723
 #: walkasjesus_app/templates/lessons/detail.html:466
 msgid "Previous"
 msgstr "Vorige"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1373
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1393
 msgid "Next chapter"
 msgstr "Volgend hoofdstuk"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1373
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1393
 #: walkasjesus_app/templates/bible_study/_passage_navigation.html:8
-#: walkasjesus_app/templates/commandments/detail.html:723
+#: walkasjesus_app/templates/commandments/detail.html:727
 #: walkasjesus_app/templates/lessons/detail.html:470
 msgid "Next"
 msgstr "Volgende"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1387
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1407
 msgid "Original text + Strong&#39;s"
 msgstr "Originele tekst + Strong's"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1410
-#: walkasjesus_app/templates/commandments/detail.html:34
-#: walkasjesus_app/templates/law_of_messiah/detail.html:34
-#: walkasjesus_app/templates/law_of_messiah/detail.html:302
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1439
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1540
+#: walkasjesus_app/templates/commandments/detail.html:38
+#: walkasjesus_app/templates/law_of_messiah/detail.html:38
+#: walkasjesus_app/templates/law_of_messiah/detail.html:306
 #: walkasjesus_app/templates/lessons/detail.html:35
 msgid "Bible references"
 msgstr "Bijbelteksten"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html
-msgid "Bible text references from"
-msgstr "Bijbeltekst verwijzingen van"
-
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1413
-#: walkasjesus_app/views/bible_study_view.py:84
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1442
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:607
+#: walkasjesus_app/views/bible_study_view.py:87
 msgid ""
 "This passage cannot be shown reliably in this translation. Choose another "
 "translation."
@@ -1571,80 +1457,178 @@ msgstr ""
 "Deze passage kan niet betrouwbaar worden weergegeven in deze vertaling. Kies"
 " een andere vertaling."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html
-msgid "This search reference could not be opened."
-msgstr "Deze zoekverwijzing kon niet worden geopend."
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1456
+msgid "People"
+msgstr "Personen"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html
-msgid "Verse numbering of the selected Bible translation. Comparison and word study are unavailable for this reference."
-msgstr "Versnummering van de gekozen Bijbelvertaling. Vergelijking en woordstudie zijn voor deze verwijzing niet beschikbaar."
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1456
+msgid "Places"
+msgstr "Plaatsen"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html
-msgid "Return to previous passage"
-msgstr "Terug naar vorig Bijbelgedeelte"
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1457
+msgid "Topics"
+msgstr "Onderwerpen"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1568
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1596
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1457
+msgid "Animals"
+msgstr "Dieren"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1458
+msgid "Trees and plants"
+msgstr "Bomen en planten"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1458
+msgid "Materials"
+msgstr "Materialen"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1459
+msgid "Food"
+msgstr "Voedsel"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1459
+msgid "Tools"
+msgstr "Gereedschap"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1460
+msgid "Musical instruments"
+msgstr "Muziekinstrumenten"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1460
+msgid "Idols"
+msgstr "Afgoden"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1461
+msgid "Peoples and nations"
+msgstr "Volken en naties"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1461
+#: walkasjesus_app/templates/commandments/detail.html:93
+#: walkasjesus_app/templates/commandments/detail.html:514
+#: walkasjesus_app/templates/law_of_messiah/detail.html:94
+#: walkasjesus_app/templates/law_of_messiah/detail.html:601
+#: walkasjesus_app/templates/lessons/detail.html:92
+#: walkasjesus_app/templates/lessons/detail.html:302
+msgid "Songs"
+msgstr "Liederen"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1462
+msgid "Prayers"
+msgstr "Gebeden"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1510
+#: walkasjesus_app/views/bible_study_view.py:755
+msgid "Reference information could not be loaded."
+msgstr "De naslag kon niet worden geladen."
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1534
+msgid ""
+"Open Gods Word indicates that this article has not yet been reviewed by a "
+"person. Any stated certainty is a source assessment of the place "
+"identification, not proof or a human review of this article."
+msgstr ""
+"Volgens Open Gods Word is dit artikel nog niet door een mens gecontroleerd. "
+"Een vermelde zekerheid is een inschatting uit de bron over de "
+"plaatsidentificatie, geen bewijs of menselijke controle van dit artikel."
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1535
+msgid ""
+"Open Gods Word indicates that this article has not yet been reviewed by a "
+"person."
+msgstr ""
+"Volgens Open Gods Word is dit artikel nog niet door een mens gecontroleerd."
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1560
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1562
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:577
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1939
+msgid "See more"
+msgstr "Laat meer zien"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1561
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:577
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1942
+msgid "See less"
+msgstr "Laat minder zien"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1570
+msgid "Read more on Open Gods Word"
+msgstr "Lees meer op Open Gods Word"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1578
+msgid "View on map"
+msgstr "Bekijk op de kaart"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1587
+msgid "Source for this place"
+msgstr "Bron voor deze plaats"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1737
+#: walkasjesus_app/templates/bible_study/bible_study.html:315
+msgid "Reference information"
+msgstr "Naslag"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1753
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1782
 #: walkasjesus_app/templates/bible_study/_reference_commentary.html:2
-#: walkasjesus_app/templates/bible_study/bible_study.html:256
-#: walkasjesus_app/templates/bible_study/bible_study.html:289
-#: walkasjesus_app/templates/commandments/detail.html:363
+#: walkasjesus_app/templates/bible_study/bible_study.html:264
+#: walkasjesus_app/templates/bible_study/bible_study.html:305
+#: walkasjesus_app/templates/commandments/detail.html:367
 msgid "Other Commentary"
 msgstr "Commentaar"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1571
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1599
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1756
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1785
 #: walkasjesus_app/templates/bible_study/_reference_commentary.html:5
-#: walkasjesus_app/templates/bible_study/bible_study.html:257
-#: walkasjesus_app/templates/bible_study/bible_study.html:293
-#: walkasjesus_app/templates/commandments/detail.html:181
-#: walkasjesus_app/templates/commandments/detail.html:235
-#: walkasjesus_app/templates/commandments/detail.html:237
+#: walkasjesus_app/templates/bible_study/bible_study.html:265
+#: walkasjesus_app/templates/bible_study/bible_study.html:309
+#: walkasjesus_app/templates/commandments/detail.html:185
 #: walkasjesus_app/templates/commandments/detail.html:239
 #: walkasjesus_app/templates/commandments/detail.html:241
-#: walkasjesus_app/templates/commandments/detail.html:252
-#: walkasjesus_app/templates/commandments/detail.html:254
+#: walkasjesus_app/templates/commandments/detail.html:243
+#: walkasjesus_app/templates/commandments/detail.html:245
 #: walkasjesus_app/templates/commandments/detail.html:256
 #: walkasjesus_app/templates/commandments/detail.html:258
-#: walkasjesus_app/templates/commandments/detail.html:269
-#: walkasjesus_app/templates/commandments/detail.html:271
+#: walkasjesus_app/templates/commandments/detail.html:260
+#: walkasjesus_app/templates/commandments/detail.html:262
 #: walkasjesus_app/templates/commandments/detail.html:273
 #: walkasjesus_app/templates/commandments/detail.html:275
-#: walkasjesus_app/templates/commandments/detail.html:287
-#: walkasjesus_app/templates/commandments/detail.html:289
+#: walkasjesus_app/templates/commandments/detail.html:277
+#: walkasjesus_app/templates/commandments/detail.html:279
 #: walkasjesus_app/templates/commandments/detail.html:291
 #: walkasjesus_app/templates/commandments/detail.html:293
-#: walkasjesus_app/templates/commandments/detail.html:305
-#: walkasjesus_app/templates/commandments/detail.html:307
+#: walkasjesus_app/templates/commandments/detail.html:295
+#: walkasjesus_app/templates/commandments/detail.html:297
 #: walkasjesus_app/templates/commandments/detail.html:309
 #: walkasjesus_app/templates/commandments/detail.html:311
-#: walkasjesus_app/templates/commandments/detail.html:323
-#: walkasjesus_app/templates/commandments/detail.html:325
+#: walkasjesus_app/templates/commandments/detail.html:313
+#: walkasjesus_app/templates/commandments/detail.html:315
 #: walkasjesus_app/templates/commandments/detail.html:327
 #: walkasjesus_app/templates/commandments/detail.html:329
-#: walkasjesus_app/templates/commandments/detail.html:341
-#: walkasjesus_app/templates/commandments/detail.html:343
+#: walkasjesus_app/templates/commandments/detail.html:331
+#: walkasjesus_app/templates/commandments/detail.html:333
 #: walkasjesus_app/templates/commandments/detail.html:345
 #: walkasjesus_app/templates/commandments/detail.html:347
-#: walkasjesus_app/templates/commandments/detail.html:364
-#: walkasjesus_app/templates/law_of_messiah/detail.html:321
-#: walkasjesus_app/templates/law_of_messiah/detail.html:346
-#: walkasjesus_app/templates/law_of_messiah/detail.html:371
-#: walkasjesus_app/templates/law_of_messiah/detail.html:396
+#: walkasjesus_app/templates/commandments/detail.html:349
+#: walkasjesus_app/templates/commandments/detail.html:351
+#: walkasjesus_app/templates/commandments/detail.html:368
+#: walkasjesus_app/templates/law_of_messiah/detail.html:325
+#: walkasjesus_app/templates/law_of_messiah/detail.html:350
+#: walkasjesus_app/templates/law_of_messiah/detail.html:375
+#: walkasjesus_app/templates/law_of_messiah/detail.html:400
 #: walkasjesus_app/templates/maimonides/listing.html:177
 msgid "Jewish Commentary"
 msgstr "Joods commentaar"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1573
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1601
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:67
-#: walkasjesus_app/templates/bible_study/bible_study.html:297
-#: walkasjesus_app/templates/commandments/detail.html:365
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1758
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1787
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:144
+#: walkasjesus_app/templates/bible_study/bible_study.html:313
+#: walkasjesus_app/templates/commandments/detail.html:369
 msgid "Original text"
 msgstr "Originele tekst"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1618
-#: walkasjesus_app/templates/bible_study/bible_study.html:352
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1805
+#: walkasjesus_app/templates/bible_study/bible_study.html:378
 msgid ""
 "Select at least one Bible translation in the Settings panel above. Verses "
 "load automatically after changing passage or translations."
@@ -1653,22 +1637,46 @@ msgstr ""
 "hierboven. Verzen worden automatisch geladen na het wijzigen van passages of"
 " vertalingen."
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1770
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:1980
 msgid "Show the original word and its Strong&#39;s details"
 msgstr "Toon het oorspronkelijke woord en de bijbehorende Strong-details"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html:2334
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:2060
+msgid "Loading word links…"
+msgstr "Woordkoppelingen laden…"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:2086
+msgid ""
+"Word links could not be loaded. The verse text is still available. Please "
+"reload the page."
+msgstr ""
+"Woordkoppelingen konden niet worden geladen. De verstekst blijft "
+"beschikbaar. Herlaad de pagina."
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:2317
+msgid ""
+"Verse numbering of the selected Bible translation. Comparison and word study"
+" are unavailable for this reference."
+msgstr ""
+"Versnummering van de gekozen Bijbelvertaling. Vergelijking en woordstudie "
+"zijn voor deze verwijzing niet beschikbaar."
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:2318
+msgid "Return to previous passage"
+msgstr "Terug naar vorig Bijbelgedeelte"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:2763
+msgid "No matching meaning found."
+msgstr "Geen passende betekenis gevonden."
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html:2764
 msgid "No matching translation found."
 msgstr "Bijbelvertaling niet gevonden."
 
 #: walkasjesus_app/templates/bible_study/_search_options.html:6
-#: walkasjesus_app/templates/bible_study/bible_study.html:90
+#: walkasjesus_app/templates/bible_study/bible_study.html:104
 msgid "Search options"
 msgstr "Zoekopties"
-
-#: walkasjesus_app/templates/bible_study/_search_options.html:7
-msgid "Close"
-msgstr "Sluiten"
 
 #: walkasjesus_app/templates/bible_study/_search_options.html:12
 msgid ""
@@ -1811,105 +1819,60 @@ msgstr "Annuleren"
 msgid "Apply and search"
 msgstr "Opslaan en zoeken"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:60
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:73
+#: walkasjesus_app/templates/bible_study/bible_study.html:351
+msgid ""
+"Text in this translation’s own numbering. Its correspondence to the selected"
+" Hebrew verse is uncertain; comparison and word links are unavailable."
+msgstr ""
+"Tekst in de eigen nummering van deze vertaling. De overeenkomst met het "
+"gekozen Hebreeuwse vers is onzeker; vergelijken en woordkoppelingen zijn "
+"niet beschikbaar."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:74
+#: walkasjesus_app/templates/bible_study/bible_study.html:351
+msgid "About verse numbering"
+msgstr "Uitleg over versnummering"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:137
 msgid "Auto-translate definitions to your language"
 msgstr "Vertaal definities automatisch naar uw taal"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:61
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1167
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:138
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:994
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1893
 msgid "Translate"
 msgstr "Vertaal"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:67
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:144
 msgid "Hover / click words"
 msgstr "Beweeg/klik op woorden"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:74
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:148
+msgid "Explore word meanings"
+msgstr "Woordbetekenissen verkennen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:154
 msgid "Strong&#39;s details"
 msgstr "Details van Strong"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:176
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:262
 msgid "No tag yet"
 msgstr "Nog geen label"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:191
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:307
 msgid "Sound"
 msgstr "Klank"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:193
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:309
 msgid "Traditional image, not word meaning"
 msgstr "Traditionele beeldassociatie, geen woordbetekenis"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:245
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:968
-msgid "Prefix / service word"
-msgstr "Voorvoegsel / dienstwoord"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:246
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:968
-msgid "Root word"
-msgstr "Grondwoord"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:247
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:968
-msgid "Suffix"
-msgstr "Achtervoegsel"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:248
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:968
-msgid "Grammatical element"
-msgstr "Grammaticaal onderdeel"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:251
-msgid "Inferred from morphology and word form."
-msgstr "Afgeleid uit grammatica en woordvorm."
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:254
-msgid "Maqqef: connects words"
-msgstr "Maqqef: verbindt woorden"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:255
-msgid "Paseq: separates words"
-msgstr "Paseq: scheidt woorden"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:256
-msgid "Sof pasuq: ends a verse"
-msgstr "Sof pasoek: sluit een vers af"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:257
-msgid "Pe: ends a literary section"
-msgstr "Pe: sluit een tekstgedeelte af"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:258
-msgid "Samekh: ends a reading section"
-msgstr "Samech: sluit een leesgedeelte af"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:259
-msgid "Inverted nun: ends a reading section"
-msgstr "Omgekeerde noen: sluit een leesgedeelte af"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:304
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:810
-msgid "Hebrew word: parts and letters"
-msgstr "Hebreeuws woord: opbouw en letters"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:308
-msgid ""
-"No separate lexical root is tagged here; this form consists of attached "
-"grammatical parts."
-msgstr ""
-"Hier is geen afzonderlijk grondwoord getagd; deze vorm bestaat uit "
-"aangehechte grammaticale delen."
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:309
-msgid "Grammar explained"
-msgstr "Grammatica uitgelegd"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:310
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:358
 msgid "Letter values (standard gematria)"
 msgstr "Letterwaarden (standaardgematria)"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:312
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:362
 msgid ""
 "Counts consonants only; vowel points and cantillation marks do not count. "
 "Final letters use their standard letter values."
@@ -1917,7 +1880,7 @@ msgstr ""
 "Telt alleen medeklinkers; klinkertekens en cantillatietekens tellen niet "
 "mee. Eindletters gebruiken hun gewone letterwaarde."
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:314
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:363
 msgid ""
 "Traditional picture associations are interpretive background, not a "
 "translation of the word."
@@ -1925,82 +1888,367 @@ msgstr ""
 "Traditionele beeldassociaties zijn achtergrondinformatie, geen vertaling van"
 " het woord."
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:342
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1210
-msgid "See more"
-msgstr "Laat meer zien"
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:433
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1673
+msgid "Prefix / service word"
+msgstr "Voorvoegsel / dienstwoord"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:342
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1213
-msgid "See less"
-msgstr "Laat minder zien"
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:434
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1673
+msgid "Root word"
+msgstr "Grondwoord"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:356
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:386
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:435
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1673
+msgid "Suffix"
+msgstr "Achtervoegsel"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:436
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1673
+msgid "Grammatical element"
+msgstr "Grammaticaal onderdeel"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:439
+msgid "Inferred from morphology and word form."
+msgstr "Afgeleid uit grammatica en woordvorm."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:442
+msgid "Maqqef: connects words"
+msgstr "Maqqef: verbindt woorden"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:443
+msgid "Paseq: separates words"
+msgstr "Paseq: scheidt woorden"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:444
+msgid "Sof pasuq: ends a verse"
+msgstr "Sof pasoek: sluit een vers af"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:445
+msgid "Pe: ends a literary section"
+msgstr "Pe: sluit een tekstgedeelte af"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:446
+msgid "Samekh: ends a reading section"
+msgstr "Samech: sluit een leesgedeelte af"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:447
+msgid "Inverted nun: ends a reading section"
+msgstr "Omgekeerde noen: sluit een leesgedeelte af"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:546
+msgid ""
+"No separate lexical root is tagged here; this form consists of attached "
+"grammatical parts."
+msgstr ""
+"Hier is geen afzonderlijk grondwoord getagd; deze vorm bestaat uit "
+"aangehechte grammaticale delen."
+
 #: walkasjesus_app/templates/bible_study/_study_panels_script.html:547
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:551
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:604
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:607
+msgid "Grammar explained"
+msgstr "Grammatica uitgelegd"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:591
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:644
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:854
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:858
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:890
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:893
 #: walkasjesus_app/templates/bible_study/_study_reference_preview.html:20
 msgid "Occurrences"
 msgstr "Voorvallen"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:391
-msgid "in"
-msgstr "in"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:476
-msgid "confidence"
-msgstr "vertrouwen"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:484
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:586
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:588
-msgid "Outline of Biblical Usage"
-msgstr "Overzicht van Bijbels gebruik"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:504
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:505
-msgid "Open"
-msgstr "Open"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:504
-msgid "in StepBible"
-msgstr "in StepBible"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:505
-msgid "in Blue Letter Bible"
-msgstr "in Blue Letter Bijbel"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:626
-msgid "KJV Translation"
-msgstr "KJV Bijbelvertaling"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:681
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:616
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1051
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1118
 msgid ""
 "No passage text available for this reference in the selected translation."
 msgstr ""
 "Er is geen passagetekst beschikbaar voor deze referentie in de geselecteerde"
 " vertaling."
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:693
-#: walkasjesus_app/views/bible_study_view.py:1245
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:652
+msgid "in"
+msgstr "in"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:733
+msgid "Primitive root"
+msgstr "Grondwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:734
+msgid "Verb"
+msgstr "Werkwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:735
+msgid "Noun"
+msgstr "Zelfstandig naamwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:736
+msgid "Adjective"
+msgstr "Bijvoeglijk naamwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:737
+msgid "Adverb"
+msgstr "Bijwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:738
+msgid "Preposition"
+msgstr "Voorzetsel"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:739
+msgid "Interjection"
+msgstr "Tussenwerpsel"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:740
+msgid "Conjunction"
+msgstr "Voegwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:741
+msgid "Demonstrative pronoun"
+msgstr "Aanwijzend voornaamwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:742
+msgid "Personal pronoun"
+msgstr "Persoonlijk voornaamwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:743
+msgid "Interrogative pronoun"
+msgstr "Vragend voornaamwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:744
+msgid "Indefinite pronoun"
+msgstr "Onbepaald voornaamwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:745
+msgid "Relative pronoun"
+msgstr "Betrekkelijk voornaamwoord"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:746
+msgid "Particle"
+msgstr "Partikel"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:747
+msgid "Conditional particle"
+msgstr "Voorwaardelijk partikel"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:748
+msgid "Negative particle"
+msgstr "Ontkennend partikel"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:758
+#: walkasjesus_app/templates/law_of_messiah/detail.html:175
+#: walkasjesus_app/templates/maimonides/listing.html:38
+msgid "Type"
+msgstr "Type"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:778
+msgid "confidence"
+msgstr "vertrouwen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:786
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:880
+msgid "Outline of Biblical Usage"
+msgstr "Overzicht van Bijbels gebruik"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:799
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1586
+msgid "Transliteration"
+msgstr "Transliteratie"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:800
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1592
+msgid "Pronunciation"
+msgstr "Uitspraak"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:813
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:814
+msgid "Open"
+msgstr "Open"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:813
+msgid "in StepBible"
+msgstr "in StepBible"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:814
+msgid "in Blue Letter Bible"
+msgstr "in Blue Letter Bijbel"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:905
+msgid ""
+"These source-specific counts may overlap or count verses rather than words; "
+"they are not the ground-text total."
+msgstr ""
+"Deze aantallen kunnen elkaar overlappen of verzen in plaats van woorden "
+"tellen; ze zijn niet het grondteksttotaal."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:914
+msgid "KJV Translation"
+msgstr "KJV Bijbelvertaling"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:943
+msgid ""
+"Counts are linked translation words or word groups, not ground-text totals; "
+"links may be incomplete."
+msgstr ""
+"De aantallen tellen gekoppelde vertaalwoorden of woordgroepen uit de hele "
+"vertaling, niet de voorkomens in de grondtekst; koppelingen kunnen "
+"ontbreken."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:964
+msgid "in __VERSES__ verses"
+msgstr "in __VERSES__ verzen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:972
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1964
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1976
+msgid "Ground text"
+msgstr "Grondtekst"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:981
+msgid "Statenvertaling word usage"
+msgstr "Weergaven in de Statenvertaling"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:982
+msgid "OpenVertaling word usage"
+msgstr "Weergaven in OpenVertaling"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:989
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1534
+msgid "Strongs Definitions"
+msgstr "Details van Strong"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:991
+msgid "Outline of Biblical Usage in English"
+msgstr "Overzicht van Bijbels gebruik in het Engels"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:994
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1892
+msgid "Show original"
+msgstr "Origineel tonen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1083
+msgid ""
+"Word link derived from another translation; not a verified source link."
+msgstr ""
+"Woordkoppeling afgeleid van een andere vertaling; geen gecontroleerde "
+"bronkoppeling."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1106
+#: walkasjesus_app/views/bible_study_view.py:1425
 msgid ""
 "This reference spans multiple Hebrew chapters; open its verses separately."
 msgstr ""
 "Deze verwijzing loopt over meerdere Hebreeuwse hoofdstukken; open de verzen "
 "afzonderlijk."
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:718
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1136
 msgid "Loading passage preview…"
 msgstr "Voorbeeld van passage laden..."
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:745
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1163
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:2310
 #: walkasjesus_app/templates/bible_study/_study_reference_preview.html:7
 msgid "Passage preview"
 msgstr "Passage voorbeeld"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:794
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1243
+msgid "No meaning available"
+msgstr "Geen betekenis beschikbaar"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1315
+msgid "Move word part up"
+msgstr "Woorddeel naar boven verplaatsen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1315
+msgid "Move word part down"
+msgstr "Woorddeel naar beneden verplaatsen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1321
+msgid "Previous meaning"
+msgstr "Vorige betekenis"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1323
+msgid "Next meaning"
+msgstr "Volgende betekenis"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1334
+msgid "Combine word parts instead of the current rendering"
+msgstr "Woorddelen combineren in plaats van de huidige woordweergave"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1341
+msgid "Explanation"
+msgstr "Uitleg"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1342
+msgid ""
+"Choose meanings or select words to build a phrase. Changing a meaning adds "
+"its word; reorder selected words with the arrows."
+msgstr ""
+"Kies betekenissen of selecteer woorden om een woordgroep te maken. Als je "
+"een betekenis wijzigt, wordt het woord toegevoegd; verplaats gekozen woorden"
+" met de pijlen."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1343
+msgid ""
+"Type your own meaning or choose a suggestion. Use the up and down arrows to "
+"reorder word parts, then apply your phrase below the original text."
+msgstr ""
+"Typ een eigen betekenis of kies een suggestie. Verplaats woorddelen met de "
+"pijlen omhoog en omlaag en plaats je woordgroep daarna onder de originele "
+"tekst."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1344
+msgid ""
+"A meaning used elsewhere does not automatically fit this context or "
+"grammatical form. This is an exploration, not a Bible translation. Choices "
+"last only while this page is open."
+msgstr ""
+"Een betekenis die elders voorkomt, past niet automatisch bij deze context of"
+" grammaticale vorm. Dit is een verkenning, geen Bijbelvertaling. Keuzes "
+"blijven alleen bewaard zolang deze pagina open is."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1345
+msgid ""
+"Combining word parts can omit unlinked words such as articles; no words are "
+"added automatically."
+msgstr ""
+"Bij het combineren van woorddelen kunnen niet-gekoppelde woorden, zoals "
+"lidwoorden, wegvallen; er worden geen woorden automatisch toegevoegd."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1346
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1601
+msgid "OpenVertaling word usage is unavailable."
+msgstr "Woordgebruik uit OpenVertaling is niet beschikbaar."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1348
+msgid "Select words below to start."
+msgstr "Selecteer hieronder woorden om te beginnen."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1349
+msgid "Reset exploration"
+msgstr "Verkenning herstellen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1350
+msgid "Apply my translation"
+msgstr "Pas mijn vertaling toe"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1351
+msgid "No word meanings available for this verse."
+msgstr "Voor dit vers zijn geen woordbetekenissen beschikbaar."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1383
+msgid "Move word left"
+msgstr "Woord naar links verplaatsen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1385
+msgid "Move word right"
+msgstr "Woord naar rechts verplaatsen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1406
+msgid "My translation"
+msgstr "Mijn vertaling"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1489
 msgid ""
 "Hover or click an original-language word to inspect Strong&#39;s numbers, "
 "lemma data, and possible translations."
@@ -2008,105 +2256,49 @@ msgstr ""
 "Beweeg of klik op een woord in de originele taal om de cijfers van Strong, "
 "lemmagegevens en mogelijke vertalingen te bekijken."
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:812
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1504
 msgid "Close parts and letters"
 msgstr "Woorddelen en letters sluiten"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:819
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1511
 msgid "Direct gloss"
 msgstr "Direct"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:823
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1515
 msgid "Grammar"
 msgstr "Grammatica"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:828
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1519
 msgid "Lookup note"
 msgstr "Kijk omhoog!"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:831
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1522
 msgid "Normalized lookup form"
 msgstr "Genormaliseerd opzoekformulier"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:886
-msgid "Transliteration"
-msgstr "Transliteratie"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:892
-msgid "Pronunciation"
-msgstr "Uitspraak"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:904
-msgid "Strongs Definitions"
-msgstr "Details van Strong"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:910
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1607
 msgid "Root Word"
 msgstr "Wortelwoord"
 
-msgid "Primitive root"
-msgstr "Grondwoord"
-
-msgid "Verb"
-msgstr "Werkwoord"
-
-msgid "Noun"
-msgstr "Zelfstandig naamwoord"
-
-msgid "Adjective"
-msgstr "Bijvoeglijk naamwoord"
-
-msgid "Adverb"
-msgstr "Bijwoord"
-
-msgid "Preposition"
-msgstr "Voorzetsel"
-
-msgid "Interjection"
-msgstr "Tussenwerpsel"
-
-msgid "Conjunction"
-msgstr "Voegwoord"
-
-msgid "Demonstrative pronoun"
-msgstr "Aanwijzend voornaamwoord"
-
-msgid "Personal pronoun"
-msgstr "Persoonlijk voornaamwoord"
-
-msgid "Interrogative pronoun"
-msgstr "Vragend voornaamwoord"
-
-msgid "Indefinite pronoun"
-msgstr "Onbepaald voornaamwoord"
-
-msgid "Relative pronoun"
-msgstr "Betrekkelijk voornaamwoord"
-
-msgid "Particle"
-msgstr "Partikel"
-
-msgid "Conditional particle"
-msgstr "Voorwaardelijk partikel"
-
-msgid "Negative particle"
-msgstr "Ontkennend partikel"
-
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:921
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1618
 msgid "Most likely Hebrew equivalent based on Septuagint usage"
 msgstr ""
 "Hoogstwaarschijnlijk Hebreeuws equivalent gebaseerd op gebruik in de "
 "Septuaginta"
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:971
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1073
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1676
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1791
 msgid "No original-language word data found for this verse."
 msgstr ""
 "Er zijn geen woordgegevens in de originele taal gevonden voor dit vers."
 
-#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1166
-msgid "Show original"
-msgstr "Origineel tonen"
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1980
+msgid "Ground-text references could not be loaded."
+msgstr "De grondtekstverwijzingen konden niet worden geladen."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:2015
+msgid "Bible text references from"
+msgstr "Bijbeltekst verwijzingen van"
 
 #: walkasjesus_app/templates/bible_study/_study_reference_preview.html:5
 msgid "Close passage preview"
@@ -2128,88 +2320,88 @@ msgstr ""
 "Vergelijk meerdere Bijbelvertalingen naast elkaar, met verscommentaar van "
 "David Stern, John Lightfoot, King en Rabbinical Jewish Commentaries."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:35
+#: walkasjesus_app/templates/bible_study/bible_study.html:39
 msgid "Daily Bible API limit reached."
 msgstr "Dagelijkse Bijbel API-limiet bereikt."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:47
+#: walkasjesus_app/templates/bible_study/bible_study.html:54
 msgid "Bible Study - Settings"
 msgstr "Bijbelstudie - Instellingen"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:50
+#: walkasjesus_app/templates/bible_study/bible_study.html:66
 msgid "Legend — how does this page work?"
 msgstr "Legenda — hoe werkt deze pagina?"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:51
-#: walkasjesus_app/templates/commandments/detail.html:353
+#: walkasjesus_app/templates/bible_study/bible_study.html:67
+#: walkasjesus_app/templates/commandments/detail.html:357
 #: walkasjesus_app/templates/lessons/detail.html:414
 msgid "Legend"
 msgstr "Legenda"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:67
+#: walkasjesus_app/templates/bible_study/bible_study.html:81
 msgid "Search Bible passage"
 msgstr "Zoek een Bijbelgedeelte"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:71
+#: walkasjesus_app/templates/bible_study/bible_study.html:85
 msgid "e.g. Joh 3:16 or Genesis 1:1-5"
 msgstr "bijv. Joh 3:16 of Genesis 1:1-5"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:75
-#: walkasjesus_app/templates/bible_study/bible_study.html:88
-#: walkasjesus_app/templates/bible_study/bible_study.html:104
-#: walkasjesus_app/templates/law_of_messiah/listing.html:68
+#: walkasjesus_app/templates/bible_study/bible_study.html:89
+#: walkasjesus_app/templates/bible_study/bible_study.html:102
+#: walkasjesus_app/templates/bible_study/bible_study.html:118
+#: walkasjesus_app/templates/law_of_messiah/listing.html:72
 #: walkasjesus_app/templates/maimonides/listing.html:32
 msgid "Search"
 msgstr "Zoek"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:78
+#: walkasjesus_app/templates/bible_study/bible_study.html:92
 msgid "e.g. Joh 3:16 or Genesis 1:1-5."
 msgstr "bijv. Joh 3:16 of Genesis 1:1-5"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:83
-#: walkasjesus_app/templates/bible_study/bible_study.html:216
+#: walkasjesus_app/templates/bible_study/bible_study.html:97
+#: walkasjesus_app/templates/bible_study/bible_study.html:224
 msgid "Search words in Bible translation"
 msgstr "Zoek woorden in de Bijbelvertaling"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:86
+#: walkasjesus_app/templates/bible_study/bible_study.html:100
 msgid "e.g. Tree of life"
 msgstr "bijv. Boom des levens"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:94
+#: walkasjesus_app/templates/bible_study/bible_study.html:108
 msgid "Search only the text of the first selected translation."
 msgstr "Zoek alleen in de tekst van de eerste geselecteerde vertaling."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:99
-#: walkasjesus_app/templates/bible_study/bible_study.html:221
+#: walkasjesus_app/templates/bible_study/bible_study.html:113
+#: walkasjesus_app/templates/bible_study/bible_study.html:229
 msgid "Search words in Strong's Dictionary"
 msgstr "Zoek woorden in het Strong-woordenboek"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:102
+#: walkasjesus_app/templates/bible_study/bible_study.html:116
 msgid "e.g. Life, H2416 or a Hebrew/Greek word"
 msgstr "bijv. leven, H2416 of een Hebreeuws/Grieks woord"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:107
+#: walkasjesus_app/templates/bible_study/bible_study.html:121
 msgid "Original language"
 msgstr "Oorspronkelijke taal"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:114
+#: walkasjesus_app/templates/bible_study/bible_study.html:128
 msgid "Greek"
 msgstr "Grieks"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:119
+#: walkasjesus_app/templates/bible_study/bible_study.html:133
 msgid "Also search Strong in Bible"
 msgstr "Strong ook in de Bijbel zoeken"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:130
+#: walkasjesus_app/templates/bible_study/bible_study.html:144
 msgid "Combine verses into one continuous text"
 msgstr "Verzen samenvoegen tot doorlopende tekst"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:130
+#: walkasjesus_app/templates/bible_study/bible_study.html:144
 msgid "(turn off for verse-by-verse word study)"
 msgstr "(uitzetten voor woordstudie per vers)"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:133
-#: walkasjesus_app/templates/bible_study/bible_study.html:137
+#: walkasjesus_app/templates/bible_study/bible_study.html:147
+#: walkasjesus_app/templates/bible_study/bible_study.html:151
 msgid ""
 "On (combined): each translation is shown as one continuous text that reads "
 "easily. Below the text you find, per verse, the buttons for commentary and "
@@ -2219,8 +2411,8 @@ msgstr ""
 "die prettig leest. Onder de tekst vind je per vers de knoppen voor "
 "commentaar en de oorspronkelijke Hebreeuwse/Griekse tekst."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:135
-#: walkasjesus_app/templates/bible_study/bible_study.html:137
+#: walkasjesus_app/templates/bible_study/bible_study.html:149
+#: walkasjesus_app/templates/bible_study/bible_study.html:151
 msgid ""
 "Off (per verse): every verse gets its own card with the selected "
 "translations side by side, so you can compare them verse by verse."
@@ -2228,7 +2420,7 @@ msgstr ""
 "Uit (per vers): elk vers krijgt een eigen kaart met de gekozen vertalingen "
 "naast elkaar, zodat je ze vers voor vers kunt vergelijken."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:137
+#: walkasjesus_app/templates/bible_study/bible_study.html:151
 msgid ""
 "Only when off: reliably aligned English and Dutch words are linked to the "
 "matching Hebrew or Greek word. Point at a linked word to highlight the "
@@ -2239,27 +2431,27 @@ msgstr ""
 "Wijs een gekoppeld woord aan om het oorspronkelijke woord te markeren; klik "
 "erop om de Strong-details te openen."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:141
+#: walkasjesus_app/templates/bible_study/bible_study.html:155
 msgid "Show section headings from the translation"
 msgstr "Toon tussenkopjes uit de vertaling"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:152
+#: walkasjesus_app/templates/bible_study/bible_study.html:166
 msgid "Remove translation"
 msgstr "Verwijder vertaling"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:158
+#: walkasjesus_app/templates/bible_study/bible_study.html:172
 msgid "Choose a translation"
 msgstr "Kies een vertaling"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:166
+#: walkasjesus_app/templates/bible_study/bible_study.html:180
 msgid "Add translation"
 msgstr "Voeg een vertaling toe"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:190
+#: walkasjesus_app/templates/bible_study/bible_study.html:198
 msgid "Translations"
 msgstr "Bijbelvertalingen"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:191
+#: walkasjesus_app/templates/bible_study/bible_study.html:199
 msgid ""
 "Use each translation dropdown to pick up to 4 Bibles side by side. As soon "
 "as you change the passage or translations, the verse grid refreshes "
@@ -2269,7 +2461,7 @@ msgstr ""
 "elkaar te selecteren. Zodra u de passage of vertalingen wijzigt, wordt het "
 "versraster automatisch vernieuwd."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:192
+#: walkasjesus_app/templates/bible_study/bible_study.html:200
 msgid ""
 "The Statenvertaling (SV) uses local text and word-level Strong’s tagging. "
 "Other translations may have less complete word links."
@@ -2278,11 +2470,11 @@ msgstr ""
 "woord. Bij andere vertalingen zijn de woordkoppelingen mogelijk minder "
 "volledig."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:195
+#: walkasjesus_app/templates/bible_study/bible_study.html:203
 msgid "Verse range"
 msgstr "Vers bereik"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:196
+#: walkasjesus_app/templates/bible_study/bible_study.html:204
 msgid ""
 "Use the first search box for a passage such as Gen 1:1 or Genesis 1:1-5. "
 "Choose a suggestion, press Enter or click Search. Explicit ranges can extend"
@@ -2294,7 +2486,7 @@ msgstr ""
 "versbereik kan tot het einde van het hoofdstuk lopen, binnen de strengste "
 "licentielimiet van de geselecteerde vertalingen."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:197
+#: walkasjesus_app/templates/bible_study/bible_study.html:205
 msgid ""
 "Show whole chapter is available when all selected translations allow it. "
 "Previous and Next normally move through verse ranges; in whole-chapter mode "
@@ -2305,21 +2497,21 @@ msgstr ""
 "een volledig hoofdstuk ga je naar het vorige of volgende hoofdstuk, ook over"
 " boekgrenzen heen."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:198
+#: walkasjesus_app/templates/bible_study/bible_study.html:206
 msgid ""
 "NBV21 and BGT allow at most 5 verses at a time. If you request more, a red "
 "notice below the translation selectors explains the limit and disappears "
 "after 10 seconds."
 msgstr ""
 "NBV21 en BGT staan maximaal 5 verzen per keer toe. Als je meer aanvraagt, "
-"legt een rode melding onder de vertaalkeuzes de limiet uit en verdwijnt "
-"na 10 seconden."
+"legt een rode melding onder de vertaalkeuzes de limiet uit en verdwijnt na "
+"10 seconden."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:201
+#: walkasjesus_app/templates/bible_study/bible_study.html:209
 msgid "Continuous text and section headings"
 msgstr "Doorlopende tekst en tussenkopjes"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:202
+#: walkasjesus_app/templates/bible_study/bible_study.html:210
 msgid ""
 "Combine verses gives continuous text per translation; turn it off for "
 "separate verse cards and word-by-word study. The section-headings checkbox "
@@ -2331,7 +2523,7 @@ msgstr ""
 "alleen beschikbaar bij doorlopende tekst. De keuze blijft bewaard wanneer je"
 " van weergave wisselt."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:203
+#: walkasjesus_app/templates/bible_study/bible_study.html:211
 msgid ""
 "Headings are editorial titles supplied by the selected translation, not "
 "numbered verses or original-language text. Not every translation provides "
@@ -2343,7 +2535,7 @@ msgstr ""
 " ze aan. Een actief kopje kan bij een eerder vers of hoofdstuk beginnen; het"
 " verschijnt boven de bijbehorende getoonde tekst."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:204
+#: walkasjesus_app/templates/bible_study/bible_study.html:212
 msgid ""
 "Side-by-side columns align verse starts and leave a blank line above "
 "headings within the text. Merged verse blocks stay together. On small "
@@ -2354,11 +2546,11 @@ msgstr ""
 "blijven bij elkaar. Op kleine schermen staan de vertalingen onder elkaar "
 "zonder uitlijnruimte."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:207
+#: walkasjesus_app/templates/bible_study/bible_study.html:215
 msgid "Verse numbering and merged verses"
 msgstr "Versnummering en samengevoegde verzen"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:208
+#: walkasjesus_app/templates/bible_study/bible_study.html:216
 msgid ""
 "Old Testament selection and original text use Hebrew verse numbering, which "
 "can differ from the translation. Differing source references and verse-"
@@ -2371,7 +2563,7 @@ msgstr ""
 " betrouwbare koppeling beschikbaar is, kies je een andere vertaling in "
 "plaats van een mogelijk verkeerd Bijbelgedeelte te tonen."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:209
+#: walkasjesus_app/templates/bible_study/bible_study.html:217
 msgid ""
 "A translation may combine several verses into one text block, such as BGT "
 "1-4. Combined mode shows that block once with its range. Numbered Psalm "
@@ -2383,11 +2575,11 @@ msgstr ""
 "Genummerde psalmopschriften blijven onderdeel van de verzen en zijn iets "
 "anders dan de optionele redactionele tussenkopjes."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:212
+#: walkasjesus_app/templates/bible_study/bible_study.html:220
 msgid "Copying verses"
 msgstr "Verzen kopiëren"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:213
+#: walkasjesus_app/templates/bible_study/bible_study.html:221
 msgid ""
 "Click an unlinked part of the verse text to select or deselect it, then use "
 "the copy bar. References retain merged verse ranges. Editorial section "
@@ -2398,7 +2590,7 @@ msgstr ""
 "samengevoegde versbereiken. Redactionele tussenkopjes worden niet met de "
 "verstekst meegekopieerd."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:217
+#: walkasjesus_app/templates/bible_study/bible_study.html:225
 msgid ""
 "The second box searches only the first selected translation, without "
 "Hebrew/Greek word study. Matching words are highlighted; click a result to "
@@ -2409,7 +2601,7 @@ msgstr ""
 "op een resultaat om het Bijbelgedeelte te openen. Zoek en Enter doen "
 "hetzelfde."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:218
+#: walkasjesus_app/templates/bible_study/bible_study.html:226
 msgid ""
 "Text search options include Bible sections, custom book ranges, results per "
 "page, sorting, spelling strictness and exact phrase matching. Local "
@@ -2419,7 +2611,7 @@ msgstr ""
 "resultaten per pagina, sorteervolgorde, spelling en exacte zinnen. Lokale "
 "vertalingen zoeken letterlijk en ondersteunen geen benaderende spelling."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:222
+#: walkasjesus_app/templates/bible_study/bible_study.html:230
 msgid ""
 "Use the third box for a word meaning, a Strong’s number such as H2416 or "
 "G26, or a Hebrew/Greek word. Check Hebrew, Greek or both; at least one "
@@ -2430,7 +2622,7 @@ msgstr ""
 "minstens één taal moet geselecteerd zijn. Hebreeuws is standaard "
 "geselecteerd."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:223
+#: walkasjesus_app/templates/bible_study/bible_study.html:231
 msgid ""
 "Dictionary search uses local lemmas, English meanings and available Dutch "
 "Statenvertaling renderings. The typed word need not appear in the "
@@ -2444,7 +2636,7 @@ msgstr ""
 "Bijbel' kies je het Bijbelgedeelte, boekbereik, resultaten per pagina en de "
 "Bijbelvolgorde. Deze instellingen staan los van de tekstzoekopties."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:224
+#: walkasjesus_app/templates/bible_study/bible_study.html:232
 msgid ""
 "Also search Strong in Bible is on by default. Turn it off to search only the"
 " local dictionary, without fetching Bible verses. Select words and use "
@@ -2457,7 +2649,7 @@ msgstr ""
 " verzen op te halen waarin ze voorkomen in de eerste geselecteerde "
 "vertaling."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:225
+#: walkasjesus_app/templates/bible_study/bible_study.html:233
 msgid ""
 "The first matching Strong’s word starts selected. Select more word buttons "
 "to include their occurrence verses; deselect them to remove those verses. "
@@ -2470,11 +2662,11 @@ msgstr ""
 "selectie blijft behouden bij het bladeren en de paginaknoppen tonen de "
 "versverwijzingen. Sluit het resultatenpaneel met het kruisje."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:228
+#: walkasjesus_app/templates/bible_study/bible_study.html:236
 msgid "Original text + Strong's"
 msgstr "Grondtekst + Strong"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:229
+#: walkasjesus_app/templates/bible_study/bible_study.html:237
 msgid ""
 "Use the Original text button on a verse to toggle only that verse's "
 "Hebrew/Greek panel and Strong's detail card."
@@ -2482,7 +2674,7 @@ msgstr ""
 "Gebruik de knop Grondtekst bij een vers om het Hebreeuwse/Griekse paneel en "
 "de Strong-details van alleen dat vers te openen of te sluiten."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:230
+#: walkasjesus_app/templates/bible_study/bible_study.html:238
 msgid ""
 "Hover a word to preview Strong's numbers and click it to explore all "
 "possible glosses, lemma data, transliteration, and derivation."
@@ -2491,7 +2683,7 @@ msgstr ""
 "mogelijke betekenissen, lemmagegevens, transliteratie en afleiding te "
 "onderzoeken."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:231
+#: walkasjesus_app/templates/bible_study/bible_study.html:239
 msgid ""
 "Word details include grammar, root and service-word components, and Hebrew "
 "letter values. Expand or collapse the parts-and-letters and Strong’s cards. "
@@ -2504,19 +2696,11 @@ msgstr ""
 "een woord in een Bijbelgedeelte zie je de daadwerkelijke verbogen vorm. "
 "Grammatica en lettertotalen kunnen daarom verschillen."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:234
+#: walkasjesus_app/templates/bible_study/bible_study.html:242
 msgid "Word-by-word links"
 msgstr "Woord-voor-woordkoppelingen"
 
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html
-msgid "Loading word links…"
-msgstr "Woordkoppelingen laden…"
-
-#: walkasjesus_app/templates/bible_study/_bible_study_script.html
-msgid "Word links could not be loaded. The verse text is still available. Please reload the page."
-msgstr "Woordkoppelingen konden niet worden geladen. De verstekst blijft beschikbaar. Herlaad de pagina."
-
-#: walkasjesus_app/templates/bible_study/bible_study.html:235
+#: walkasjesus_app/templates/bible_study/bible_study.html:243
 msgid ""
 "Turn off \"Combine verses\" to study a passage word by word. Translated "
 "words that we can tie to a specific Hebrew or Greek word then get a dotted "
@@ -2526,7 +2710,7 @@ msgstr ""
 "bestuderen. Vertaalde woorden die aan een specifiek Hebreeuws of Grieks "
 "woord gekoppeld kunnen worden, krijgen dan een gestippelde onderstreping."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:236
+#: walkasjesus_app/templates/bible_study/bible_study.html:244
 msgid ""
 "Hover such a word and the matching original word lights up in the same "
 "colour. Click it to open that word's Strong's details — if the original text"
@@ -2536,7 +2720,7 @@ msgstr ""
 "dezelfde kleur. Klik erop om de Strong-details te openen. Als het "
 "grondtekstpaneel nog gesloten is, opent het automatisch bij dat woord."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:237
+#: walkasjesus_app/templates/bible_study/bible_study.html:245
 msgid ""
 "A word without a link was not reliably aligned. It may be added by the "
 "translator, or the wording may differ too much from the tagged edition; it "
@@ -2547,11 +2731,11 @@ msgstr ""
 "woordtags; dit betekent niet dat er geen overeenkomstig woord in de "
 "grondtekst bestaat."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:240
+#: walkasjesus_app/templates/bible_study/bible_study.html:248
 msgid "How the word links are made"
 msgstr "Hoe de woordkoppelingen worden gemaakt"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:241
+#: walkasjesus_app/templates/bible_study/bible_study.html:249
 msgid ""
 "For the King James Version and the Dutch Statenvertaling, word links use "
 "local word-by-word Strong's tagging. A link is only shown when it can be "
@@ -2561,7 +2745,7 @@ msgstr ""
 "woordkoppelingen lokale Strong-tags per woord. Een koppeling verschijnt "
 "alleen wanneer die bij de oorspronkelijke woorden en versgrenzen past."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:242
+#: walkasjesus_app/templates/bible_study/bible_study.html:250
 msgid ""
 "Modern revisions such as the Herziene Statenvertaling are matched against "
 "that older tagged edition; where the wording still agrees, the link carries "
@@ -2572,7 +2756,7 @@ msgstr ""
 "de koppeling over. Bij te grote verschillen tonen we liever geen koppeling "
 "dan een verkeerde."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:243
+#: walkasjesus_app/templates/bible_study/bible_study.html:251
 msgid ""
 "For other English translations there is no tagging, so the link is "
 "estimated: every original word carries a short English rendering plus its "
@@ -2584,11 +2768,11 @@ msgstr ""
 "woordenboekbetekenissen en de leesvolgorde van de zin. Dit is een benadering"
 " die soms een woord kan afwijken."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:246
+#: walkasjesus_app/templates/bible_study/bible_study.html:254
 msgid "Where the data comes from"
 msgstr "Waar de gegevens vandaan komen"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:247
+#: walkasjesus_app/templates/bible_study/bible_study.html:255
 msgid ""
 "Translation texts come from API.Bible, the local Statenvertaling and the "
 "local Complete Jewish Bible; each translation has its own copyright notice. "
@@ -2602,7 +2786,7 @@ msgstr ""
 "ophalen van externe vertalingen kan een dagelijkse API-limiet gelden; fouten"
 " worden duidelijk weergegeven."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:248
+#: walkasjesus_app/templates/bible_study/bible_study.html:256
 msgid ""
 "The Hebrew and Greek words, their grammar and their meanings come from the "
 "STEPBible datasets (TAHOT, TAGNT and the brief Strong's lexicons, CC BY 4.0)"
@@ -2612,7 +2796,7 @@ msgstr ""
 "de STEPBible-datasets van Tyndale House Cambridge (TAHOT, TAGNT en de "
 "beknopte Strong-lexicons, CC BY 4.0)."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:249
+#: walkasjesus_app/templates/bible_study/bible_study.html:257
 msgid ""
 "Local STEPBible lexicons are supplemented by the public-domain "
 "OpenScriptures Strong's definitions and KJV usage lists. Word-by-word "
@@ -2622,7 +2806,7 @@ msgstr ""
 "definities en KJV-gebruikslijsten uit het publieke domein. De tags per woord"
 " komen uit de openbare modules van de CrossWire Bible Society."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:250
+#: walkasjesus_app/templates/bible_study/bible_study.html:258
 msgid ""
 "API.Bible section metadata contains titles and verse references, not extra "
 "verse text. It is cached per translation and book for 25 days. Disabling "
@@ -2634,7 +2818,7 @@ msgstr ""
 "Uitgeschakelde tussenkopjes voorkomen metadata-aanvragen; bij tijdelijke "
 "metadatafouten blijven de verzen zichtbaar met een waarschuwing."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:251
+#: walkasjesus_app/templates/bible_study/bible_study.html:259
 msgid ""
 "When the site is set to Dutch, each original word also shows how the "
 "Statenvertaling renders it here, plus a list of all its Statenvertaling "
@@ -2644,7 +2828,7 @@ msgstr ""
 " hoe de Statenvertaling het hier vertaalt, plus een lijst van de vertalingen"
 " in de Statenvertaling en hoe vaak deze voorkomen."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:252
+#: walkasjesus_app/templates/bible_study/bible_study.html:260
 msgid ""
 "All of this word data is stored on this server, so studying words costs no "
 "external requests and works even when the Bible API is unavailable."
@@ -2653,20 +2837,20 @@ msgstr ""
 "daardoor geen externe verzoeken en werkt ook wanneer de Bijbel-API niet "
 "beschikbaar is."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:255
+#: walkasjesus_app/templates/bible_study/bible_study.html:263
 msgid "Commentary buttons"
 msgstr "Commentaar"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:256
+#: walkasjesus_app/templates/bible_study/bible_study.html:264
 msgid "opens enabled commentary sources for the selected passage."
 msgstr ""
 "opent ingeschakelde commentaarbronnen voor het geselecteerde Bijbelgedeelte."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:257
+#: walkasjesus_app/templates/bible_study/bible_study.html:265
 msgid "opens Sefaria commentary for Old Testament passages."
 msgstr "opent Sefaria-commentaar voor passages uit het Oude Testament."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:258
+#: walkasjesus_app/templates/bible_study/bible_study.html:266
 msgid ""
 "The Other Commentary button is hidden when no enabled commentary source "
 "supports the selected book."
@@ -2674,15 +2858,11 @@ msgstr ""
 "De knop Overige Commentaar is verborgen wanneer geen ingeschakelde "
 "commentaarbron het geselecteerde boek ondersteunt."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:360
+#: walkasjesus_app/templates/bible_study/bible_study.html:386
 msgid "Sources & licenses"
 msgstr "Bron en licentie"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html
-msgid "Additional OpenVertaling word links (CC0 1.0) come from"
-msgstr "Aanvullende OpenVertaling-woordkoppelingen (CC0 1.0) komen van"
-
-#: walkasjesus_app/templates/bible_study/bible_study.html:361
+#: walkasjesus_app/templates/bible_study/bible_study.html:387
 msgid ""
 "Original-language verse text is loaded from the installed Hebrew and Greek "
 "Bible sources in this app. The active source edition is shown above each "
@@ -2692,7 +2872,7 @@ msgstr ""
 "Hebreeuwse en Griekse Bijbelbronnen in deze app. De actieve broneditie wordt"
 " boven elke zin in de originele tekst weergegeven."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:362
+#: walkasjesus_app/templates/bible_study/bible_study.html:388
 msgid ""
 "Verse-aligned original-word tags, glosses, Strong's links, and grammar now "
 "come from the local STEPBible dataset submodule"
@@ -2700,7 +2880,7 @@ msgstr ""
 "Woordtags per vers, betekenissen, Strong-koppelingen en grammatica komen uit"
 " de lokaal opgeslagen STEPBible-datasets"
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:362
+#: walkasjesus_app/templates/bible_study/bible_study.html:388
 msgid ""
 "The TAGNT and TAHOT source files in that repository are published as CC BY "
 "4.0."
@@ -2708,7 +2888,19 @@ msgstr ""
 "De TAGNT- en TAHOT-bronbestanden in die repository worden gepubliceerd als "
 "CC BY 4.0."
 
-#: walkasjesus_app/templates/bible_study/bible_study.html:363
+#: walkasjesus_app/templates/bible_study/bible_study.html:389
+msgid "Additional OpenVertaling word links (CC0 1.0) come from"
+msgstr "Aanvullende OpenVertaling-woordkoppelingen (CC0 1.0) komen van"
+
+#: walkasjesus_app/templates/bible_study/bible_study.html:390
+msgid "Reference information comes from"
+msgstr "De naslag is afkomstig van"
+
+#: walkasjesus_app/templates/bible_study/bible_study.html:390
+msgid "Place information includes adapted data from"
+msgstr "De informatie over plaatsen bevat bewerkte gegevens van"
+
+#: walkasjesus_app/templates/bible_study/bible_study.html:391
 msgid ""
 "Expanded Strong's-style meaning lists and derivation notes are supplemented "
 "from the local Open Scriptures Strong's dataset already present in this "
@@ -2782,36 +2974,36 @@ msgstr ""
 "contextrijke Bijbelpassages, reflectieaanwijzingen en praktijkgerichte "
 "gehoorzaamheidsoefeningen voor volgelingen van Jezus."
 
-#: walkasjesus_app/templates/commandments/detail.html:34
-#: walkasjesus_app/templates/commandments/detail.html:40
-#: walkasjesus_app/templates/commandments/detail.html:47
-#: walkasjesus_app/templates/commandments/detail.html:54
-#: walkasjesus_app/templates/commandments/detail.html:61
-#: walkasjesus_app/templates/commandments/detail.html:68
-#: walkasjesus_app/templates/commandments/detail.html:75
-#: walkasjesus_app/templates/commandments/detail.html:82
-#: walkasjesus_app/templates/commandments/detail.html:89
-#: walkasjesus_app/templates/commandments/detail.html:96
-#: walkasjesus_app/templates/commandments/detail.html:103
-#: walkasjesus_app/templates/commandments/detail.html:110
-#: walkasjesus_app/templates/commandments/detail.html:117
-#: walkasjesus_app/templates/commandments/detail.html:124
-#: walkasjesus_app/templates/commandments/detail.html:131
-#: walkasjesus_app/templates/law_of_messiah/detail.html:34
-#: walkasjesus_app/templates/law_of_messiah/detail.html:41
-#: walkasjesus_app/templates/law_of_messiah/detail.html:48
-#: walkasjesus_app/templates/law_of_messiah/detail.html:55
-#: walkasjesus_app/templates/law_of_messiah/detail.html:62
-#: walkasjesus_app/templates/law_of_messiah/detail.html:69
-#: walkasjesus_app/templates/law_of_messiah/detail.html:76
-#: walkasjesus_app/templates/law_of_messiah/detail.html:83
-#: walkasjesus_app/templates/law_of_messiah/detail.html:90
-#: walkasjesus_app/templates/law_of_messiah/detail.html:97
-#: walkasjesus_app/templates/law_of_messiah/detail.html:104
-#: walkasjesus_app/templates/law_of_messiah/detail.html:111
-#: walkasjesus_app/templates/law_of_messiah/detail.html:118
-#: walkasjesus_app/templates/law_of_messiah/detail.html:125
-#: walkasjesus_app/templates/law_of_messiah/detail.html:132
+#: walkasjesus_app/templates/commandments/detail.html:38
+#: walkasjesus_app/templates/commandments/detail.html:44
+#: walkasjesus_app/templates/commandments/detail.html:51
+#: walkasjesus_app/templates/commandments/detail.html:58
+#: walkasjesus_app/templates/commandments/detail.html:65
+#: walkasjesus_app/templates/commandments/detail.html:72
+#: walkasjesus_app/templates/commandments/detail.html:79
+#: walkasjesus_app/templates/commandments/detail.html:86
+#: walkasjesus_app/templates/commandments/detail.html:93
+#: walkasjesus_app/templates/commandments/detail.html:100
+#: walkasjesus_app/templates/commandments/detail.html:107
+#: walkasjesus_app/templates/commandments/detail.html:114
+#: walkasjesus_app/templates/commandments/detail.html:121
+#: walkasjesus_app/templates/commandments/detail.html:128
+#: walkasjesus_app/templates/commandments/detail.html:135
+#: walkasjesus_app/templates/law_of_messiah/detail.html:38
+#: walkasjesus_app/templates/law_of_messiah/detail.html:45
+#: walkasjesus_app/templates/law_of_messiah/detail.html:52
+#: walkasjesus_app/templates/law_of_messiah/detail.html:59
+#: walkasjesus_app/templates/law_of_messiah/detail.html:66
+#: walkasjesus_app/templates/law_of_messiah/detail.html:73
+#: walkasjesus_app/templates/law_of_messiah/detail.html:80
+#: walkasjesus_app/templates/law_of_messiah/detail.html:87
+#: walkasjesus_app/templates/law_of_messiah/detail.html:94
+#: walkasjesus_app/templates/law_of_messiah/detail.html:101
+#: walkasjesus_app/templates/law_of_messiah/detail.html:108
+#: walkasjesus_app/templates/law_of_messiah/detail.html:115
+#: walkasjesus_app/templates/law_of_messiah/detail.html:122
+#: walkasjesus_app/templates/law_of_messiah/detail.html:129
+#: walkasjesus_app/templates/law_of_messiah/detail.html:136
 #: walkasjesus_app/templates/lessons/detail.html:35
 #: walkasjesus_app/templates/lessons/detail.html:42
 #: walkasjesus_app/templates/lessons/detail.html:49
@@ -2827,194 +3019,185 @@ msgstr ""
 msgid "Jump to:"
 msgstr "Spring naar:"
 
-#: walkasjesus_app/templates/commandments/detail.html:47
-#: walkasjesus_app/templates/commandments/detail.html:410
-#: walkasjesus_app/templates/law_of_messiah/detail.html:48
-#: walkasjesus_app/templates/law_of_messiah/detail.html:503
+#: walkasjesus_app/templates/commandments/detail.html:51
+#: walkasjesus_app/templates/commandments/detail.html:414
+#: walkasjesus_app/templates/law_of_messiah/detail.html:52
+#: walkasjesus_app/templates/law_of_messiah/detail.html:507
 #: walkasjesus_app/templates/lessons/detail.html:49
 #: walkasjesus_app/templates/lessons/detail.html:377
 msgid "Drawings"
 msgstr "Illustraties"
 
-#: walkasjesus_app/templates/commandments/detail.html:54
-#: walkasjesus_app/templates/commandments/detail.html:696
-#: walkasjesus_app/templates/law_of_messiah/detail.html:55
-#: walkasjesus_app/templates/law_of_messiah/detail.html:789
+#: walkasjesus_app/templates/commandments/detail.html:58
+#: walkasjesus_app/templates/commandments/detail.html:700
+#: walkasjesus_app/templates/law_of_messiah/detail.html:59
+#: walkasjesus_app/templates/law_of_messiah/detail.html:793
 #: walkasjesus_app/templates/lessons/detail.html:56
 #: walkasjesus_app/templates/lessons/detail.html:443
 msgid "Pictures"
 msgstr "Afbeeldingen"
 
-#: walkasjesus_app/templates/commandments/detail.html:61
-#: walkasjesus_app/templates/commandments/detail.html:669
+#: walkasjesus_app/templates/commandments/detail.html:65
+#: walkasjesus_app/templates/commandments/detail.html:673
 #: walkasjesus_app/templates/lessons/detail.html:63
 #: walkasjesus_app/templates/lessons/detail.html:206
 msgid "Questions"
 msgstr "Vragen"
 
-#: walkasjesus_app/templates/commandments/detail.html:68
-#: walkasjesus_app/templates/commandments/detail.html:443
-#: walkasjesus_app/templates/law_of_messiah/detail.html:62
-#: walkasjesus_app/templates/law_of_messiah/detail.html:525
+#: walkasjesus_app/templates/commandments/detail.html:72
+#: walkasjesus_app/templates/commandments/detail.html:447
+#: walkasjesus_app/templates/law_of_messiah/detail.html:66
+#: walkasjesus_app/templates/law_of_messiah/detail.html:529
 #: walkasjesus_app/templates/lessons/detail.html:70
 #: walkasjesus_app/templates/lessons/detail.html:233
 msgid "Superbook"
 msgstr "Superbook"
 
-#: walkasjesus_app/templates/commandments/detail.html:75
-#: walkasjesus_app/templates/commandments/detail.html:464
-#: walkasjesus_app/templates/law_of_messiah/detail.html:69
-#: walkasjesus_app/templates/law_of_messiah/detail.html:549
+#: walkasjesus_app/templates/commandments/detail.html:79
+#: walkasjesus_app/templates/commandments/detail.html:468
+#: walkasjesus_app/templates/law_of_messiah/detail.html:73
+#: walkasjesus_app/templates/law_of_messiah/detail.html:553
 #: walkasjesus_app/templates/lessons/detail.html:77
 #: walkasjesus_app/templates/lessons/detail.html:256
 msgid "De Henkie Show"
 msgstr "De Henkie Show"
 
-#: walkasjesus_app/templates/commandments/detail.html:82
-#: walkasjesus_app/templates/commandments/detail.html:487
-#: walkasjesus_app/templates/law_of_messiah/detail.html:76
-#: walkasjesus_app/templates/law_of_messiah/detail.html:573
+#: walkasjesus_app/templates/commandments/detail.html:86
+#: walkasjesus_app/templates/commandments/detail.html:491
+#: walkasjesus_app/templates/law_of_messiah/detail.html:80
+#: walkasjesus_app/templates/law_of_messiah/detail.html:577
 #: walkasjesus_app/templates/lessons/detail.html:84
 #: walkasjesus_app/templates/lessons/detail.html:279
 msgid "Short Movies"
 msgstr "Korte Filmpjes"
 
-#: walkasjesus_app/templates/commandments/detail.html:89
-#: walkasjesus_app/templates/commandments/detail.html:510
-#: walkasjesus_app/templates/law_of_messiah/detail.html:90
-#: walkasjesus_app/templates/law_of_messiah/detail.html:597
-#: walkasjesus_app/templates/lessons/detail.html:92
-#: walkasjesus_app/templates/lessons/detail.html:302
-msgid "Songs"
-msgstr "Liederen"
-
-#: walkasjesus_app/templates/commandments/detail.html:96
-#: walkasjesus_app/templates/commandments/detail.html:533
-#: walkasjesus_app/templates/law_of_messiah/detail.html:97
-#: walkasjesus_app/templates/law_of_messiah/detail.html:621
+#: walkasjesus_app/templates/commandments/detail.html:100
+#: walkasjesus_app/templates/commandments/detail.html:537
+#: walkasjesus_app/templates/law_of_messiah/detail.html:101
+#: walkasjesus_app/templates/law_of_messiah/detail.html:625
 msgid "Movies"
 msgstr "Films"
 
-#: walkasjesus_app/templates/commandments/detail.html:103
-#: walkasjesus_app/templates/commandments/detail.html:556
-#: walkasjesus_app/templates/law_of_messiah/detail.html:104
-#: walkasjesus_app/templates/law_of_messiah/detail.html:645
+#: walkasjesus_app/templates/commandments/detail.html:107
+#: walkasjesus_app/templates/commandments/detail.html:560
+#: walkasjesus_app/templates/law_of_messiah/detail.html:108
+#: walkasjesus_app/templates/law_of_messiah/detail.html:649
 #: walkasjesus_app/templates/lessons/detail.html:99
 #: walkasjesus_app/templates/lessons/detail.html:325
 msgid "Testimonies"
 msgstr "Getuigenissen"
 
-#: walkasjesus_app/templates/commandments/detail.html:110
-#: walkasjesus_app/templates/commandments/detail.html:579
-#: walkasjesus_app/templates/law_of_messiah/detail.html:111
-#: walkasjesus_app/templates/law_of_messiah/detail.html:693
+#: walkasjesus_app/templates/commandments/detail.html:114
+#: walkasjesus_app/templates/commandments/detail.html:583
+#: walkasjesus_app/templates/law_of_messiah/detail.html:115
+#: walkasjesus_app/templates/law_of_messiah/detail.html:697
 msgid "Blogs"
 msgstr "Blogs"
 
-#: walkasjesus_app/templates/commandments/detail.html:117
-#: walkasjesus_app/templates/commandments/detail.html:597
-#: walkasjesus_app/templates/law_of_messiah/detail.html:118
-#: walkasjesus_app/templates/law_of_messiah/detail.html:712
+#: walkasjesus_app/templates/commandments/detail.html:121
+#: walkasjesus_app/templates/commandments/detail.html:601
+#: walkasjesus_app/templates/law_of_messiah/detail.html:122
+#: walkasjesus_app/templates/law_of_messiah/detail.html:716
 msgid "Sermons"
 msgstr "Preken"
 
-#: walkasjesus_app/templates/commandments/detail.html:124
-#: walkasjesus_app/templates/commandments/detail.html:618
-#: walkasjesus_app/templates/law_of_messiah/detail.html:125
-#: walkasjesus_app/templates/law_of_messiah/detail.html:761
+#: walkasjesus_app/templates/commandments/detail.html:128
+#: walkasjesus_app/templates/commandments/detail.html:622
+#: walkasjesus_app/templates/law_of_messiah/detail.html:129
+#: walkasjesus_app/templates/law_of_messiah/detail.html:765
 #: walkasjesus_app/templates/lessons/detail.html:106
 #: walkasjesus_app/templates/lessons/detail.html:349
 msgid "Podcasts"
 msgstr "Podcasts"
 
-#: walkasjesus_app/templates/commandments/detail.html:131
-#: walkasjesus_app/templates/commandments/detail.html:645
-#: walkasjesus_app/templates/law_of_messiah/detail.html:132
-#: walkasjesus_app/templates/law_of_messiah/detail.html:734
+#: walkasjesus_app/templates/commandments/detail.html:135
+#: walkasjesus_app/templates/commandments/detail.html:649
+#: walkasjesus_app/templates/law_of_messiah/detail.html:136
+#: walkasjesus_app/templates/law_of_messiah/detail.html:738
 msgid "Books"
 msgstr "Boeken"
 
-#: walkasjesus_app/templates/commandments/detail.html:162
+#: walkasjesus_app/templates/commandments/detail.html:166
 msgid "Jesus His Commandment"
 msgstr "Jezus Zijn Geboden"
 
-#: walkasjesus_app/templates/commandments/detail.html:172
-#: walkasjesus_app/templates/commandments/detail.html:235
-#: walkasjesus_app/templates/commandments/detail.html:237
+#: walkasjesus_app/templates/commandments/detail.html:176
 #: walkasjesus_app/templates/commandments/detail.html:239
 #: walkasjesus_app/templates/commandments/detail.html:241
-#: walkasjesus_app/templates/commandments/detail.html:252
-#: walkasjesus_app/templates/commandments/detail.html:254
+#: walkasjesus_app/templates/commandments/detail.html:243
+#: walkasjesus_app/templates/commandments/detail.html:245
 #: walkasjesus_app/templates/commandments/detail.html:256
 #: walkasjesus_app/templates/commandments/detail.html:258
-#: walkasjesus_app/templates/commandments/detail.html:269
-#: walkasjesus_app/templates/commandments/detail.html:271
+#: walkasjesus_app/templates/commandments/detail.html:260
+#: walkasjesus_app/templates/commandments/detail.html:262
 #: walkasjesus_app/templates/commandments/detail.html:273
 #: walkasjesus_app/templates/commandments/detail.html:275
-#: walkasjesus_app/templates/commandments/detail.html:287
-#: walkasjesus_app/templates/commandments/detail.html:289
+#: walkasjesus_app/templates/commandments/detail.html:277
+#: walkasjesus_app/templates/commandments/detail.html:279
 #: walkasjesus_app/templates/commandments/detail.html:291
 #: walkasjesus_app/templates/commandments/detail.html:293
-#: walkasjesus_app/templates/commandments/detail.html:305
-#: walkasjesus_app/templates/commandments/detail.html:307
+#: walkasjesus_app/templates/commandments/detail.html:295
+#: walkasjesus_app/templates/commandments/detail.html:297
 #: walkasjesus_app/templates/commandments/detail.html:309
 #: walkasjesus_app/templates/commandments/detail.html:311
-#: walkasjesus_app/templates/commandments/detail.html:323
-#: walkasjesus_app/templates/commandments/detail.html:325
+#: walkasjesus_app/templates/commandments/detail.html:313
+#: walkasjesus_app/templates/commandments/detail.html:315
 #: walkasjesus_app/templates/commandments/detail.html:327
 #: walkasjesus_app/templates/commandments/detail.html:329
-#: walkasjesus_app/templates/commandments/detail.html:341
-#: walkasjesus_app/templates/commandments/detail.html:343
+#: walkasjesus_app/templates/commandments/detail.html:331
+#: walkasjesus_app/templates/commandments/detail.html:333
 #: walkasjesus_app/templates/commandments/detail.html:345
 #: walkasjesus_app/templates/commandments/detail.html:347
-#: walkasjesus_app/templates/law_of_messiah/detail.html:311
-#: walkasjesus_app/templates/law_of_messiah/detail.html:336
-#: walkasjesus_app/templates/law_of_messiah/detail.html:361
-#: walkasjesus_app/templates/law_of_messiah/detail.html:386
+#: walkasjesus_app/templates/commandments/detail.html:349
+#: walkasjesus_app/templates/commandments/detail.html:351
+#: walkasjesus_app/templates/law_of_messiah/detail.html:315
+#: walkasjesus_app/templates/law_of_messiah/detail.html:340
+#: walkasjesus_app/templates/law_of_messiah/detail.html:365
+#: walkasjesus_app/templates/law_of_messiah/detail.html:390
 #: walkasjesus_app/templates/lessons/detail.html:155
 #: walkasjesus_app/templates/lessons/detail.html:167
 #: walkasjesus_app/templates/lessons/detail.html:403
 msgid "Study this passage on the Bible Study page"
 msgstr "Bestudeer deze passage op de Bijbelstudiepagina"
 
-#: walkasjesus_app/templates/commandments/detail.html:178
-#: walkasjesus_app/templates/commandments/detail.html:235
-#: walkasjesus_app/templates/commandments/detail.html:237
+#: walkasjesus_app/templates/commandments/detail.html:182
 #: walkasjesus_app/templates/commandments/detail.html:239
 #: walkasjesus_app/templates/commandments/detail.html:241
-#: walkasjesus_app/templates/commandments/detail.html:252
-#: walkasjesus_app/templates/commandments/detail.html:254
+#: walkasjesus_app/templates/commandments/detail.html:243
+#: walkasjesus_app/templates/commandments/detail.html:245
 #: walkasjesus_app/templates/commandments/detail.html:256
 #: walkasjesus_app/templates/commandments/detail.html:258
-#: walkasjesus_app/templates/commandments/detail.html:269
-#: walkasjesus_app/templates/commandments/detail.html:271
+#: walkasjesus_app/templates/commandments/detail.html:260
+#: walkasjesus_app/templates/commandments/detail.html:262
 #: walkasjesus_app/templates/commandments/detail.html:273
 #: walkasjesus_app/templates/commandments/detail.html:275
-#: walkasjesus_app/templates/commandments/detail.html:287
-#: walkasjesus_app/templates/commandments/detail.html:289
+#: walkasjesus_app/templates/commandments/detail.html:277
+#: walkasjesus_app/templates/commandments/detail.html:279
 #: walkasjesus_app/templates/commandments/detail.html:291
 #: walkasjesus_app/templates/commandments/detail.html:293
-#: walkasjesus_app/templates/commandments/detail.html:305
-#: walkasjesus_app/templates/commandments/detail.html:307
+#: walkasjesus_app/templates/commandments/detail.html:295
+#: walkasjesus_app/templates/commandments/detail.html:297
 #: walkasjesus_app/templates/commandments/detail.html:309
 #: walkasjesus_app/templates/commandments/detail.html:311
-#: walkasjesus_app/templates/commandments/detail.html:323
-#: walkasjesus_app/templates/commandments/detail.html:325
+#: walkasjesus_app/templates/commandments/detail.html:313
+#: walkasjesus_app/templates/commandments/detail.html:315
 #: walkasjesus_app/templates/commandments/detail.html:327
 #: walkasjesus_app/templates/commandments/detail.html:329
-#: walkasjesus_app/templates/commandments/detail.html:341
-#: walkasjesus_app/templates/commandments/detail.html:343
+#: walkasjesus_app/templates/commandments/detail.html:331
+#: walkasjesus_app/templates/commandments/detail.html:333
 #: walkasjesus_app/templates/commandments/detail.html:345
 #: walkasjesus_app/templates/commandments/detail.html:347
-#: walkasjesus_app/templates/law_of_messiah/detail.html:317
-#: walkasjesus_app/templates/law_of_messiah/detail.html:342
-#: walkasjesus_app/templates/law_of_messiah/detail.html:367
-#: walkasjesus_app/templates/law_of_messiah/detail.html:392
+#: walkasjesus_app/templates/commandments/detail.html:349
+#: walkasjesus_app/templates/commandments/detail.html:351
+#: walkasjesus_app/templates/law_of_messiah/detail.html:321
+#: walkasjesus_app/templates/law_of_messiah/detail.html:346
+#: walkasjesus_app/templates/law_of_messiah/detail.html:371
+#: walkasjesus_app/templates/law_of_messiah/detail.html:396
 #: walkasjesus_app/templates/maimonides/listing.html:174
 msgid "NT Commentary"
 msgstr "Commentaar"
 
-#: walkasjesus_app/templates/commandments/detail.html:183
+#: walkasjesus_app/templates/commandments/detail.html:187
 msgid ""
 "This Primary Bible reference is a unique Bible reference according to the "
 "words of Jesus, which best summarizes this step"
@@ -3022,42 +3205,42 @@ msgstr ""
 "Deze Primaire Bijbeltekst is de eerst gevonden unieke referentie volgens de "
 "woorden van Jezus, direct gerelateerd aan deze stap"
 
-#: walkasjesus_app/templates/commandments/detail.html:186
+#: walkasjesus_app/templates/commandments/detail.html:190
 msgid "Negative commandments"
 msgstr "Negatieve geboden"
 
-#: walkasjesus_app/templates/commandments/detail.html:192
+#: walkasjesus_app/templates/commandments/detail.html:196
 msgid "Commandment category"
 msgstr "Gebod categorie"
 
-#: walkasjesus_app/templates/commandments/detail.html:206
-#: walkasjesus_app/templates/law_of_messiah/detail.html:669
+#: walkasjesus_app/templates/commandments/detail.html:210
+#: walkasjesus_app/templates/law_of_messiah/detail.html:673
 msgid "Walk as Jesus motivational video"
 msgstr "Wandel als Jezus motiverende video"
 
-#: walkasjesus_app/templates/commandments/detail.html:230
+#: walkasjesus_app/templates/commandments/detail.html:234
 #: walkasjesus_app/templates/lessons/detail.html:396
 msgid "Direct Bible References"
 msgstr "Directe Bijbelteksten"
 
-#: walkasjesus_app/templates/commandments/detail.html:231
+#: walkasjesus_app/templates/commandments/detail.html:235
 msgid "Extra direct Bible references which expands or explain the same step"
 msgstr "Extra directe Bijbelteksten die dezelfde stap uitleggen of aanvullen"
 
-#: walkasjesus_app/templates/commandments/detail.html:247
+#: walkasjesus_app/templates/commandments/detail.html:251
 msgid "Indirect Bible References"
 msgstr "Indirect Bijbelteksten"
 
-#: walkasjesus_app/templates/commandments/detail.html:248
+#: walkasjesus_app/templates/commandments/detail.html:252
 msgid "Extra, more indirect Bible references, relating to the same step"
 msgstr ""
 "Extra, meer indirecte Bijbelteksten, die betrekking hebben op dezelfde stap"
 
-#: walkasjesus_app/templates/commandments/detail.html:264
+#: walkasjesus_app/templates/commandments/detail.html:268
 msgid "OT Law Bible References"
 msgstr "OT Wet Bijbelteksten"
 
-#: walkasjesus_app/templates/commandments/detail.html:265
+#: walkasjesus_app/templates/commandments/detail.html:269
 #: walkasjesus_app/templates/commandments/vision.html:121
 msgid ""
 "Old Testament Law Bible references which will relate to OT Commandments "
@@ -3067,11 +3250,11 @@ msgstr ""
 "Bijbelteksten uit de Wet van het Oude Testament welke gerelateerd zijn aan "
 "OT Geboden (Joodse traditie leert dat er 613 geboden in de Torah staan)"
 
-#: walkasjesus_app/templates/commandments/detail.html:281
+#: walkasjesus_app/templates/commandments/detail.html:285
 msgid "Example Bible References"
 msgstr "Voorbeeld Bijbelteksten"
 
-#: walkasjesus_app/templates/commandments/detail.html:282
+#: walkasjesus_app/templates/commandments/detail.html:286
 msgid ""
 "In these Bible references you will find examples and testimonies how this "
 "step was being executed"
@@ -3079,11 +3262,11 @@ msgstr ""
 "In deze Bijbelteksten vindt je voorbeelden en getuigenissen van mensen die "
 "deze stap uitleefden"
 
-#: walkasjesus_app/templates/commandments/detail.html:299
+#: walkasjesus_app/templates/commandments/detail.html:303
 msgid "Wisdom Bible References"
 msgstr "Wijsheid Bijbelteksten"
 
-#: walkasjesus_app/templates/commandments/detail.html:300
+#: walkasjesus_app/templates/commandments/detail.html:304
 #: walkasjesus_app/templates/commandments/vision.html:122
 msgid ""
 "Wisdom Bible references will relate to one of the Wisdom Literare Books from"
@@ -3092,11 +3275,11 @@ msgstr ""
 "Wijsheid Bijbelteksten zijn gerelateerd uit één van de Wijsheids Literatuur "
 "boeken uit het Oude Testament"
 
-#: walkasjesus_app/templates/commandments/detail.html:317
+#: walkasjesus_app/templates/commandments/detail.html:321
 msgid "Duplicate Bible References"
 msgstr "Dubbele Bijbelteksten"
 
-#: walkasjesus_app/templates/commandments/detail.html:318
+#: walkasjesus_app/templates/commandments/detail.html:322
 #: walkasjesus_app/templates/commandments/vision.html:120
 msgid ""
 "Another Bible reference to more or less the same as the primary, direct or "
@@ -3107,11 +3290,11 @@ msgstr ""
 "of indirecte Bijbelteksten, met niet veel nieuwe informatie, hoewel het "
 "dezelfde Bijbelteksten zal bevestigen"
 
-#: walkasjesus_app/templates/commandments/detail.html:335
+#: walkasjesus_app/templates/commandments/detail.html:339
 msgid "Study Bible References"
 msgstr "Studie Bijbelteksten"
 
-#: walkasjesus_app/templates/commandments/detail.html:336
+#: walkasjesus_app/templates/commandments/detail.html:340
 msgid ""
 "Extra Bible references (most often larger parts of Bible books) which are "
 "good for extra study on this step"
@@ -3119,21 +3302,21 @@ msgstr ""
 "Extra Bijbelteksten (meestal grotere delen Bijbelboeken) die goed zijn voor "
 "extra studie over deze stap"
 
-#: walkasjesus_app/templates/commandments/detail.html:354
+#: walkasjesus_app/templates/commandments/detail.html:358
 #: walkasjesus_app/templates/commandments/vision.html:134
-#: walkasjesus_app/templates/law_of_messiah/detail.html:405
+#: walkasjesus_app/templates/law_of_messiah/detail.html:409
 #: walkasjesus_app/templates/lessons/detail.html:415
 #: walkasjesus_app/templates/maimonides/listing.html:65
 msgid "Bible verses copyright"
 msgstr "Bijbelteksten copyright"
 
-#: walkasjesus_app/templates/commandments/detail.html:354
-#: walkasjesus_app/templates/law_of_messiah/detail.html:405
+#: walkasjesus_app/templates/commandments/detail.html:358
+#: walkasjesus_app/templates/law_of_messiah/detail.html:409
 #: walkasjesus_app/templates/maimonides/listing.html:65
 msgid "Not provided for this Bible translation."
 msgstr "Niet beschikbaar voor deze Bijbelvertaling."
 
-#: walkasjesus_app/templates/commandments/detail.html:357
+#: walkasjesus_app/templates/commandments/detail.html:361
 msgid ""
 "Click here to see an explanation of the symbols, Author, OT Law, commentary "
 "buttons, and the original text tools."
@@ -3141,7 +3324,7 @@ msgstr ""
 "Klik hier om de uitleg van de verschillende symbolen, auteur, OT Wet etc. te"
 " zien"
 
-#: walkasjesus_app/templates/commandments/detail.html:361
+#: walkasjesus_app/templates/commandments/detail.html:365
 msgid ""
 "Each Bible reference can show the verse text itself, related commentary, and"
 " the original-language study tools directly below that same reference."
@@ -3150,7 +3333,7 @@ msgstr ""
 " en de studiehulpmiddelen in de originele taal direct onder diezelfde "
 "verwijzing worden weergegeven."
 
-#: walkasjesus_app/templates/commandments/detail.html:368
+#: walkasjesus_app/templates/commandments/detail.html:372
 msgid ""
 "A related Bible reference to the step which is negative, something you "
 "should not do"
@@ -3158,13 +3341,13 @@ msgstr ""
 "Een verwante Bijbeltekst naar deze stap dat negatief is, iets wat je niet "
 "moet doen"
 
-#: walkasjesus_app/templates/commandments/detail.html:369
+#: walkasjesus_app/templates/commandments/detail.html:373
 msgid ""
 "A related Bible reference to the step which is both positive and negative"
 msgstr ""
 "Een verwante Bijbeltekst naar deze stap die zowel positief als negatief is"
 
-#: walkasjesus_app/templates/commandments/detail.html:370
+#: walkasjesus_app/templates/commandments/detail.html:374
 msgid ""
 "A related Bible reference to the step which is positive, something you "
 "should do or learn from"
@@ -3172,7 +3355,7 @@ msgstr ""
 "Een verwante Bijbeltekst naar de stap dat positief is, iets wat je moet doen"
 " of waar je van kunt leren"
 
-#: walkasjesus_app/templates/commandments/detail.html:371
+#: walkasjesus_app/templates/commandments/detail.html:375
 msgid ""
 "A related Bible reference to the step which is not yet determined positive "
 "or negative"
@@ -3180,7 +3363,7 @@ msgstr ""
 "Een verwante Bijbeltekst naar de stap wat nog inbepaald is (Positief, "
 "Negatief of Beide)"
 
-#: walkasjesus_app/templates/commandments/detail.html:372
+#: walkasjesus_app/templates/commandments/detail.html:376
 msgid ""
 "Author shows who most likely wrote the Bible book or passage. This helps "
 "place the verse in its historical setting."
@@ -3189,7 +3372,7 @@ msgstr ""
 "bijbelpassage heeft geschreven. Dit helpt het vers in zijn historische "
 "setting te plaatsen."
 
-#: walkasjesus_app/templates/commandments/detail.html:373
+#: walkasjesus_app/templates/commandments/detail.html:377
 msgid ""
 "OT Law points to the Old Testament commandment or Torah theme that is linked"
 " to this step."
@@ -3197,7 +3380,7 @@ msgstr ""
 "OT Law verwijst naar het oudtestamentische gebod of Torah-thema dat aan deze"
 " stap is gekoppeld."
 
-#: walkasjesus_app/templates/commandments/detail.html:374
+#: walkasjesus_app/templates/commandments/detail.html:378
 msgid ""
 "Other Commentary opens Christian or general Bible commentary for the New "
 "Testament reference directly on this page."
@@ -3205,7 +3388,7 @@ msgstr ""
 "Ander commentaar opent christelijk of algemeen bijbelcommentaar voor de "
 "verwijzing naar het Nieuwe Testament rechtstreeks op deze pagina."
 
-#: walkasjesus_app/templates/commandments/detail.html:375
+#: walkasjesus_app/templates/commandments/detail.html:379
 msgid ""
 "Jewish Commentary opens Jewish commentary from Sefaria. Sefaria is a digital"
 " library of Jewish texts that makes Torah, Tanakh, Talmud, and related "
@@ -3215,7 +3398,7 @@ msgstr ""
 " bibliotheek met Joodse teksten die Torah, Tenach, Talmoed en aanverwant "
 "commentaar breed online toegankelijk maakt."
 
-#: walkasjesus_app/templates/commandments/detail.html:376
+#: walkasjesus_app/templates/commandments/detail.html:380
 msgid ""
 "Original text opens the Hebrew or Greek source words with Strong’s "
 "information. This is useful because every translation already includes "
@@ -3226,7 +3409,7 @@ msgstr ""
 "informatie. Dit is handig omdat elke vertaling al interpretatie bevat, "
 "terwijl het bronwoord meerdere mogelijke betekenisnuances kan hebben."
 
-#: walkasjesus_app/templates/commandments/detail.html:377
+#: walkasjesus_app/templates/commandments/detail.html:381
 msgid ""
 "Example: click Original text under a verse, then click one of the Hebrew or "
 "Greek words to inspect possible meanings, related occurrences, and "
@@ -3236,22 +3419,22 @@ msgstr ""
 "van de Hebreeuwse of Griekse woorden om mogelijke betekenissen, verwante "
 "gebeurtenissen en woordenboeklinks te bekijken."
 
-#: walkasjesus_app/templates/commandments/detail.html:394
+#: walkasjesus_app/templates/commandments/detail.html:398
 msgid "Quote by"
 msgstr "Citaat door"
 
-#: walkasjesus_app/templates/commandments/detail.html:414
-#: walkasjesus_app/templates/law_of_messiah/detail.html:509
+#: walkasjesus_app/templates/commandments/detail.html:418
+#: walkasjesus_app/templates/law_of_messiah/detail.html:513
 #: walkasjesus_app/templates/lessons/detail.html:381
-msgid "Artist"
-msgstr "Artiest"
+msgid "Illustrator"
+msgstr "Illustrator"
 
-#: walkasjesus_app/templates/commandments/detail.html:425
+#: walkasjesus_app/templates/commandments/detail.html:429
 #: walkasjesus_app/templates/lessons/detail.html:483
 msgid "Resource Language Settings"
 msgstr "Taalinstellingen van de media items"
 
-#: walkasjesus_app/templates/commandments/detail.html:426
+#: walkasjesus_app/templates/commandments/detail.html:430
 #: walkasjesus_app/templates/lessons/detail.html:484
 msgid ""
 "Below you will find all kinds of related resources to this step, to help you"
@@ -3264,7 +3447,7 @@ msgstr ""
 "getuigenissen, films, korte films, liederen, blogs of boeken. Je kunt "
 "meerdere talen selecteren om deze media items te zien in meer talen."
 
-#: walkasjesus_app/templates/commandments/detail.html:427
+#: walkasjesus_app/templates/commandments/detail.html:431
 #: walkasjesus_app/templates/lessons/detail.html:485
 msgid ""
 "Do you know more good resources in your language which can be added to this "
@@ -3275,61 +3458,61 @@ msgstr ""
 "toegevoegd? <a href=\"mailto:info@walkasjesus.org\"> Neem contact met ons op"
 " </a> of <a href=\"\"> registreer je </a> zodat je het zelf kunt toevoegen"
 
-#: walkasjesus_app/templates/commandments/detail.html:429
+#: walkasjesus_app/templates/commandments/detail.html:433
 #: walkasjesus_app/templates/lessons/detail.html:487
 msgid "Change resource language"
 msgstr "Wijzig taal voor media items"
 
-#: walkasjesus_app/templates/commandments/detail.html:448
+#: walkasjesus_app/templates/commandments/detail.html:452
 msgid "Watch now on"
 msgstr "Kijk nu op"
 
-#: walkasjesus_app/templates/commandments/detail.html:471
+#: walkasjesus_app/templates/commandments/detail.html:475
 #: walkasjesus_app/templates/lessons/detail.html:263
 msgid "Discover more creative methods of this Bible story on The Henkie Show"
 msgstr ""
 "Ontdek meer creatieve methodes van dit Bijbelverhaal op de website van de "
 "Henkie Show"
 
-#: walkasjesus_app/templates/commandments/detail.html:670
+#: walkasjesus_app/templates/commandments/detail.html:674
 msgid "Share your hearts together by discussing the following questions:"
 msgstr "Deel je harten met elkaar door het bespreking van de volgende vragen:"
 
-#: walkasjesus_app/templates/commandments/detail.html:672
+#: walkasjesus_app/templates/commandments/detail.html:676
 msgid "Is there anything you don't understand within this step?"
 msgstr "Is er iets dat je binnen deze stap niet begrijpt?"
 
-#: walkasjesus_app/templates/commandments/detail.html:673
+#: walkasjesus_app/templates/commandments/detail.html:677
 msgid "Wat appeals to you about all Bible references and resources?"
 msgstr ""
 "Wat spreekt je aan bij alle Bijbelteksten en media items (Illustratie, "
 "Fimpjes, Foto's, Preken, etc)?"
 
-#: walkasjesus_app/templates/commandments/detail.html:674
+#: walkasjesus_app/templates/commandments/detail.html:678
 msgid ""
 "How do you apply this step in your life or do you experience any boundaries?"
 msgstr ""
 "Hoe ga je deze stap toepassen in je leven of ervaar je nog bepaalde "
 "belemmeringen?"
 
-#: walkasjesus_app/templates/commandments/detail.html:677
+#: walkasjesus_app/templates/commandments/detail.html:681
 #: walkasjesus_app/templates/lessons/detail.html:209
 msgid "Extra questions"
 msgstr "Extra vragen"
 
-#: walkasjesus_app/templates/commandments/detail.html:708
 #: walkasjesus_app/templates/commandments/detail.html:712
+#: walkasjesus_app/templates/commandments/detail.html:716
 #: walkasjesus_app/templates/lessons/detail.html:455
 #: walkasjesus_app/templates/lessons/detail.html:459
 msgid "Photographer"
 msgstr "Fotograaf"
 
-#: walkasjesus_app/templates/commandments/detail.html:741
-#: walkasjesus_app/templates/law_of_messiah/detail.html:808
+#: walkasjesus_app/templates/commandments/detail.html:745
+#: walkasjesus_app/templates/law_of_messiah/detail.html:812
 msgid "Related Law of Messiah commandments"
 msgstr "Gerelateerde geboden van de Wet van Christus"
 
-#: walkasjesus_app/templates/commandments/detail.html:742
+#: walkasjesus_app/templates/commandments/detail.html:746
 msgid ""
 "The Law of Messiah is a collection by two Jewish Rabbis of all commandments "
 "from Scripture. We converted their book series into this website so you can "
@@ -3341,26 +3524,26 @@ msgstr ""
 "zodat u ze met uw groep kunt gebruiken om uw begrip en toepassing van deze "
 "geboden te verdiepen."
 
-#: walkasjesus_app/templates/commandments/detail.html:745
+#: walkasjesus_app/templates/commandments/detail.html:749
 msgid ""
 "This 'Step' can be linked to the following 'Law of Messiah commandment'"
 msgstr ""
 "Deze 'Stap' kan worden gekoppeld aan het volgende 'Wet van Christus-gebod'"
 
-#: walkasjesus_app/templates/commandments/detail.html:754
-#: walkasjesus_app/templates/commandments/detail.html:775
-#: walkasjesus_app/templates/law_of_messiah/detail.html:174
-#: walkasjesus_app/templates/law_of_messiah/detail.html:818
-#: walkasjesus_app/templates/law_of_messiah/listing.html:111
-#: walkasjesus_app/templates/law_of_messiah/listing.html:252
+#: walkasjesus_app/templates/commandments/detail.html:758
+#: walkasjesus_app/templates/commandments/detail.html:779
+#: walkasjesus_app/templates/law_of_messiah/detail.html:178
+#: walkasjesus_app/templates/law_of_messiah/detail.html:822
+#: walkasjesus_app/templates/law_of_messiah/listing.html:115
+#: walkasjesus_app/templates/law_of_messiah/listing.html:256
 msgid "Unique"
 msgstr "Uniek"
 
-#: walkasjesus_app/templates/commandments/detail.html:758
+#: walkasjesus_app/templates/commandments/detail.html:762
 msgid "Primary mapping"
 msgstr "Primaire koppeling"
 
-#: walkasjesus_app/templates/commandments/detail.html:765
+#: walkasjesus_app/templates/commandments/detail.html:769
 msgid "Additional related commandments"
 msgstr "Aanvullende gerelateerde geboden"
 
@@ -4396,57 +4579,52 @@ msgstr ""
 "verbondscontext en praktische gehoorzaamheidsrichtlijnen voor discipelen die"
 " de Wet van de Messias trouw willen naleven."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:41
-#: walkasjesus_app/templates/law_of_messiah/detail.html:420
+#: walkasjesus_app/templates/law_of_messiah/detail.html:45
+#: walkasjesus_app/templates/law_of_messiah/detail.html:424
 msgid "Commentary"
 msgstr "Commentaar"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:170
-#: walkasjesus_app/templates/law_of_messiah/listing.html:86
-#: walkasjesus_app/templates/law_of_messiah/listing.html:248
+#: walkasjesus_app/templates/law_of_messiah/detail.html:174
+#: walkasjesus_app/templates/law_of_messiah/listing.html:90
+#: walkasjesus_app/templates/law_of_messiah/listing.html:252
 msgid "Category"
 msgstr "Categorie"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:171
-#: walkasjesus_app/templates/maimonides/listing.html:38
-msgid "Type"
-msgstr "Type"
-
-#: walkasjesus_app/templates/law_of_messiah/detail.html:172
+#: walkasjesus_app/templates/law_of_messiah/detail.html:176
 msgid "Form"
 msgstr "Formulier"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:173
+#: walkasjesus_app/templates/law_of_messiah/detail.html:177
 msgid "Source dataset"
 msgstr "Brondataset"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:174
+#: walkasjesus_app/templates/law_of_messiah/detail.html:178
 msgid "Uniqueness"
 msgstr "Uniekheid"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:174
+#: walkasjesus_app/templates/law_of_messiah/detail.html:178
 msgid "Not unique"
 msgstr "Niet uniek"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:175
-#: walkasjesus_app/templates/law_of_messiah/listing.html:97
-#: walkasjesus_app/templates/law_of_messiah/listing.html:250
+#: walkasjesus_app/templates/law_of_messiah/detail.html:179
+#: walkasjesus_app/templates/law_of_messiah/listing.html:101
+#: walkasjesus_app/templates/law_of_messiah/listing.html:254
 msgid "Classical commandment"
 msgstr "Klassiek gebod"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:175
+#: walkasjesus_app/templates/law_of_messiah/detail.html:179
 msgid "Yes"
 msgstr "Ja"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:175
+#: walkasjesus_app/templates/law_of_messiah/detail.html:179
 msgid "No"
 msgstr "Nee"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:177
+#: walkasjesus_app/templates/law_of_messiah/detail.html:181
 msgid "Related 77 Steps"
 msgstr "Gerelateerde 77 stappen"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:178
+#: walkasjesus_app/templates/law_of_messiah/detail.html:182
 msgid ""
 "This Law of Messiah commandment is directly connected to the following "
 "beginner step(s):"
@@ -4454,54 +4632,54 @@ msgstr ""
 "Dit gebod uit de Wet van Christus is rechtstreeks verbonden aan de volgende "
 "beginnerstap(pen):"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:191
+#: walkasjesus_app/templates/law_of_messiah/detail.html:195
 msgid "New Covenant Literal Application"
 msgstr "Letterlijke toepassing binnen het Nieuwe Verbond"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:192
+#: walkasjesus_app/templates/law_of_messiah/detail.html:196
 msgid "Applies to Person Categories"
 msgstr "Van toepassing op persoonscategorieen"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:204
+#: walkasjesus_app/templates/law_of_messiah/detail.html:208
 msgid "male"
 msgstr "man"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:205
+#: walkasjesus_app/templates/law_of_messiah/detail.html:209
 msgid "female"
 msgstr "vrouw"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:215
+#: walkasjesus_app/templates/law_of_messiah/detail.html:219
 msgid "Literal Application"
 msgstr "Letterlijke toepassing"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:219
+#: walkasjesus_app/templates/law_of_messiah/detail.html:223
 msgid "Context"
 msgstr "Context"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:226
+#: walkasjesus_app/templates/law_of_messiah/detail.html:230
 msgid "Group"
 msgstr "Groep"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:227
+#: walkasjesus_app/templates/law_of_messiah/detail.html:231
 msgid "Person categories"
 msgstr "Van toepassing op persoonscategorieen"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:228
-#: walkasjesus_app/templates/law_of_messiah/listing.html:157
+#: walkasjesus_app/templates/law_of_messiah/detail.html:232
+#: walkasjesus_app/templates/law_of_messiah/listing.html:161
 msgid "Application"
 msgstr "Toepassing"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:229
+#: walkasjesus_app/templates/law_of_messiah/detail.html:233
 msgid "Codes"
 msgstr "Codes"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:245
+#: walkasjesus_app/templates/law_of_messiah/detail.html:249
 msgid "More explanation about the icons and New Covenant Literal Application"
 msgstr ""
 "Meer uitleg over de pictogrammen en de letterlijke toepassing van het Nieuwe"
 " Verbond"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:247
+#: walkasjesus_app/templates/law_of_messiah/detail.html:251
 msgid ""
 "The New Covenant Literal Application Code (NCLA) is an interpretive guide "
 "used by the authors to indicate which person categories a mitzvah applies "
@@ -4512,7 +4690,7 @@ msgstr ""
 "op welke persoonscategorieen een mitswa van toepassing is, en op welk niveau"
 " van letterlijke naleving."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:248
+#: walkasjesus_app/templates/law_of_messiah/detail.html:252
 msgid ""
 "Each card above groups one application level such as mandated or optional. "
 "The three people icons show whether that application is meant for Jewish, "
@@ -4524,42 +4702,42 @@ msgstr ""
 "voor Joodse, K'rov Yisrael- of niet-Joodse gelovigen, en de man- of vrouw-"
 "symbolen tonen of het voor mannen, vrouwen of beiden geldt."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:251
-#: walkasjesus_app/templates/law_of_messiah/detail.html:253
-#: walkasjesus_app/templates/law_of_messiah/listing.html:209
+#: walkasjesus_app/templates/law_of_messiah/detail.html:255
+#: walkasjesus_app/templates/law_of_messiah/detail.html:257
+#: walkasjesus_app/templates/law_of_messiah/listing.html:213
 #: walkasjesus_app/views/law_of_messiah_view.py:278
 #: walkasjesus_app/views/law_of_messiah_view.py:722
 msgid "Jewish"
 msgstr "Joods"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:254
+#: walkasjesus_app/templates/law_of_messiah/detail.html:258
 msgid "Used for instruction directed to Jewish believers."
 msgstr "Gebruikt voor instructie die gericht is op Joodse gelovigen."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:258
-#: walkasjesus_app/templates/law_of_messiah/detail.html:260
-#: walkasjesus_app/templates/law_of_messiah/listing.html:216
+#: walkasjesus_app/templates/law_of_messiah/detail.html:262
+#: walkasjesus_app/templates/law_of_messiah/detail.html:264
+#: walkasjesus_app/templates/law_of_messiah/listing.html:220
 #: walkasjesus_app/views/law_of_messiah_view.py:282
 #: walkasjesus_app/views/law_of_messiah_view.py:723
 msgid "K'rov Yisrael"
 msgstr "K'rov Yisrael"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:261
+#: walkasjesus_app/templates/law_of_messiah/detail.html:265
 msgid ""
 "Used for non-Jewish believers living closely with Israel and Torah practice."
 msgstr ""
 "Gebruikt voor niet-Joodse gelovigen die nauw verbonden leven met Israël en "
 "de praktijk van de Thora."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:265
-#: walkasjesus_app/templates/law_of_messiah/detail.html:267
-#: walkasjesus_app/templates/law_of_messiah/listing.html:223
+#: walkasjesus_app/templates/law_of_messiah/detail.html:269
+#: walkasjesus_app/templates/law_of_messiah/detail.html:271
+#: walkasjesus_app/templates/law_of_messiah/listing.html:227
 #: walkasjesus_app/views/law_of_messiah_view.py:286
 #: walkasjesus_app/views/law_of_messiah_view.py:724
 msgid "Gentile"
 msgstr "Niet-Joods"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:268
+#: walkasjesus_app/templates/law_of_messiah/detail.html:272
 msgid ""
 "Used for instruction presented as applying to Gentile believers more "
 "broadly."
@@ -4567,15 +4745,15 @@ msgstr ""
 "Gebruikt voor instructie die breder als toepasselijk voor niet-Joodse "
 "gelovigen wordt gepresenteerd."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:274
+#: walkasjesus_app/templates/law_of_messiah/detail.html:278
 msgid "Male and female symbols"
 msgstr "Symbolen voor man en vrouw"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:275
+#: walkasjesus_app/templates/law_of_messiah/detail.html:279
 msgid "These show whether the instruction is directed to men, women, or both."
 msgstr "Deze tonen of de instructie gericht is op mannen, vrouwen of beiden."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:279
+#: walkasjesus_app/templates/law_of_messiah/detail.html:283
 msgid ""
 "This code reflects the authors' interpretive opinion and is provided for "
 "prayerful consideration. The icon view is only a visual summary; the "
@@ -4587,48 +4765,48 @@ msgstr ""
 " samenvatting; de gedetailleerde codes en bronuitleg blijven hieronder "
 "beschikbaar voor zorgvuldige studie."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:282
+#: walkasjesus_app/templates/law_of_messiah/detail.html:286
 msgid "Detailed codes"
 msgstr "Gedetailleerde codes"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:285
+#: walkasjesus_app/templates/law_of_messiah/detail.html:289
 msgid "Read the full explanation from the source"
 msgstr "Lees de volledige uitleg bij de bron"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:305
+#: walkasjesus_app/templates/law_of_messiah/detail.html:309
 msgid "Key NT Scriptures"
 msgstr "Belangrijke NT-schriftgedeelten"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:330
+#: walkasjesus_app/templates/law_of_messiah/detail.html:334
 msgid "Key OT Scriptures"
 msgstr "Belangrijke OT-schriftgedeelten"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:355
+#: walkasjesus_app/templates/law_of_messiah/detail.html:359
 msgid "Supportive NT Scriptures"
 msgstr "Ondersteunende NT-schriftgedeelten"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:380
+#: walkasjesus_app/templates/law_of_messiah/detail.html:384
 msgid "Supportive OT Scriptures"
 msgstr "Ondersteunende OT-schriftgedeelten"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:422
+#: walkasjesus_app/templates/law_of_messiah/detail.html:426
 msgid "Rabbi Michael Rudolph"
 msgstr "Rabbi Michael Rudolph"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:444
+#: walkasjesus_app/templates/law_of_messiah/detail.html:448
 msgid "Rabbi Daniel Juster"
 msgstr "Rabbi Daniël Juster"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:466
+#: walkasjesus_app/templates/law_of_messiah/detail.html:470
 msgid "Classical commentators"
 msgstr "Klassieke commentatoren"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:842
+#: walkasjesus_app/templates/law_of_messiah/detail.html:846
 #: walkasjesus_app/views/maimonides_view.py:73
 msgid "Maimonides"
 msgstr "Maimonides"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:843
+#: walkasjesus_app/templates/law_of_messiah/detail.html:847
 msgid ""
 "Maimonides (Rabbi Moshe ben Maimon, 12th century) organized all 613 Torah "
 "commandments into a structured list. These linked items show where this Law "
@@ -4638,12 +4816,12 @@ msgstr ""
 " in een gestructureerde lijst. Deze gekoppelde items tonen waar dit gebod "
 "uit de Wet van Christus overlap heeft met dat klassieke kader."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:856
+#: walkasjesus_app/templates/law_of_messiah/detail.html:860
 #: walkasjesus_app/templates/maimonides/listing.html:119
 msgid "Meir of Rothenburg"
 msgstr "Meir van Rothenburg"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:857
+#: walkasjesus_app/templates/law_of_messiah/detail.html:861
 msgid ""
 "Rabbi Meir of Rothenburg (13th century, Germany) was a leading Talmudic "
 "authority. These reference numbers link this commandment to his halachic "
@@ -4653,12 +4831,12 @@ msgstr ""
 "Talmoedische autoriteit. Deze referentienummers koppelen dit gebod aan zijn "
 "halachische uitspraken."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:874
+#: walkasjesus_app/templates/law_of_messiah/detail.html:878
 #: walkasjesus_app/templates/maimonides/listing.html:131
 msgid "Sefer HaChinuch"
 msgstr "Sefer HaChinuch"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:875
+#: walkasjesus_app/templates/law_of_messiah/detail.html:879
 msgid ""
 "The Sefer HaChinuch (13th century) is a systematic presentation of all 613 "
 "commandments, organized by weekly Torah portion. These reference numbers "
@@ -4668,11 +4846,11 @@ msgstr ""
 "geboden, geordend per wekelijks Torahgedeelte. Deze referentienummers "
 "koppelen dit gebod aan dat werk."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:896
+#: walkasjesus_app/templates/law_of_messiah/detail.html:900
 msgid "Related 77 steps"
 msgstr "in 77 stappen"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:897
+#: walkasjesus_app/templates/law_of_messiah/detail.html:901
 msgid ""
 "The 77 Steps are a beginner's guide to walking as Jesus walked, designed to "
 "be studied together in a group. These connected steps show where this Law of"
@@ -4683,11 +4861,11 @@ msgstr ""
 "waar dit gebod uit de Wet van Christus terugkomt in dat "
 "introductieprogramma."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:916
+#: walkasjesus_app/templates/law_of_messiah/detail.html:920
 msgid "Source and License"
 msgstr "Bron en licentie"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:917
+#: walkasjesus_app/templates/law_of_messiah/detail.html:921
 msgid ""
 "Based on <em>The Law of Messiah - Torah from a New Covenant Perspective</em>"
 " by Michael Rudolph with Daniel C. Juster."
@@ -4695,22 +4873,22 @@ msgstr ""
 "Bronmateriaal: <em>The Law of Messiah - Torah from a New Covenant "
 "Perspective</em> door Michael Rudolph met Daniel C. Juster."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:919
-#: walkasjesus_app/templates/law_of_messiah/listing.html:52
+#: walkasjesus_app/templates/law_of_messiah/detail.html:923
+#: walkasjesus_app/templates/law_of_messiah/listing.html:56
 msgid "Volume 1 & 2"
 msgstr "Deel 1 & 2"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:920
-#: walkasjesus_app/templates/law_of_messiah/listing.html:53
+#: walkasjesus_app/templates/law_of_messiah/detail.html:924
+#: walkasjesus_app/templates/law_of_messiah/listing.html:57
 msgid "Volume 3"
 msgstr "Deel 3"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:922
+#: walkasjesus_app/templates/law_of_messiah/detail.html:926
 msgid "License: CC BY-ND 4.0 (Attribution required, NoDerivatives)."
 msgstr ""
 "Licentie: CC BY-ND 4.0 (naamsvermelding vereist, geen afgeleide producten)."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:923
+#: walkasjesus_app/templates/law_of_messiah/detail.html:927
 msgid ""
 "Disclaimer: the original content is authored by Rabbi Michael Rudolph and "
 "Rabbi Daniel Juster; additional notes or implementation details on this "
@@ -4722,16 +4900,16 @@ msgstr ""
 " op deze website maken geen deel uit van hun oorspronkelijke werk en "
 "vertegenwoordigen niet hun standpunten."
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:926
-#: walkasjesus_app/templates/law_of_messiah/detail.html:928
+#: walkasjesus_app/templates/law_of_messiah/detail.html:930
+#: walkasjesus_app/templates/law_of_messiah/detail.html:932
 msgid "Record source"
 msgstr "Bron opnemen"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:931
+#: walkasjesus_app/templates/law_of_messiah/detail.html:935
 msgid "Copyright note"
 msgstr "Copyright-opmerking"
 
-#: walkasjesus_app/templates/law_of_messiah/detail.html:938
+#: walkasjesus_app/templates/law_of_messiah/detail.html:942
 msgid "Back to overview"
 msgstr "Terug naar overzicht"
 
@@ -4756,7 +4934,7 @@ msgstr ""
 "serieuze persoonlijke en groepsbijbelstudie."
 
 #: walkasjesus_app/templates/law_of_messiah/listing.html:16
-#: walkasjesus_app/templates/law_of_messiah/listing.html:47
+#: walkasjesus_app/templates/law_of_messiah/listing.html:51
 msgid "Overview of all Laws of Messiah"
 msgstr "Overzicht van alle Wetten van de Messias"
 
@@ -4772,7 +4950,7 @@ msgstr ""
 msgid "Law of Messiah commandments"
 msgstr "Geboden van de Wet van Christus"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:48
+#: walkasjesus_app/templates/law_of_messiah/listing.html:52
 msgid ""
 "This page presents the structured commandments (mitzvot) derived from the "
 "Bible, as documented in <em>The Law of Messiah - Torah from a New Covenant "
@@ -4787,7 +4965,7 @@ msgstr ""
 "deze geboden te filteren en toe te passen in dagelijks discipelschap, "
 "overdenking en gehoorzaamheid."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:50
+#: walkasjesus_app/templates/law_of_messiah/listing.html:54
 msgid ""
 "Source material: <em>The Law of Messiah - Torah from a New Covenant "
 "Perspective</em> by Michael Rudolph with Daniel C. Juster."
@@ -4795,7 +4973,7 @@ msgstr ""
 "Bronmateriaal: <em>The Law of Messiah - Torah from a New Covenant "
 "Perspective</em> door Michael Rudolph met Daniel C. Juster."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:55
+#: walkasjesus_app/templates/law_of_messiah/listing.html:59
 msgid ""
 "License notice: content is shared under CC BY-ND 4.0. Attribution is "
 "required and modified derivatives of the original material may not be "
@@ -4805,93 +4983,93 @@ msgstr ""
 " is vereist en gewijzigde versies van het originele materiaal mogen niet "
 "worden verspreid."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:63
+#: walkasjesus_app/templates/law_of_messiah/listing.html:67
 msgid "Filter commandments that apply to you"
 msgstr "Filter geboden die op u van toepassing zijn"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:69
+#: walkasjesus_app/templates/law_of_messiah/listing.html:73
 msgid "ID, title, or commandment text"
 msgstr "ID, titel of gebodtekst"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:76
-#: walkasjesus_app/templates/law_of_messiah/listing.html:246
+#: walkasjesus_app/templates/law_of_messiah/listing.html:80
+#: walkasjesus_app/templates/law_of_messiah/listing.html:250
 msgid "Testament"
 msgstr "Oude Testament"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:79
-#: walkasjesus_app/templates/law_of_messiah/listing.html:89
-#: walkasjesus_app/templates/law_of_messiah/listing.html:100
-#: walkasjesus_app/templates/law_of_messiah/listing.html:117
-#: walkasjesus_app/templates/law_of_messiah/listing.html:128
-#: walkasjesus_app/templates/law_of_messiah/listing.html:136
+#: walkasjesus_app/templates/law_of_messiah/listing.html:83
+#: walkasjesus_app/templates/law_of_messiah/listing.html:93
+#: walkasjesus_app/templates/law_of_messiah/listing.html:104
+#: walkasjesus_app/templates/law_of_messiah/listing.html:121
+#: walkasjesus_app/templates/law_of_messiah/listing.html:132
+#: walkasjesus_app/templates/law_of_messiah/listing.html:140
 #: walkasjesus_app/templates/maimonides/listing.html:41
 msgid "All"
 msgstr "Alle"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:101
+#: walkasjesus_app/templates/law_of_messiah/listing.html:105
 msgid "Classical only"
 msgstr "Alleen klassiek"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:102
+#: walkasjesus_app/templates/law_of_messiah/listing.html:106
 msgid "Non-classical only"
 msgstr "Alleen niet-klassiek"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:114
+#: walkasjesus_app/templates/law_of_messiah/listing.html:118
 msgid "Unique only"
 msgstr "Uniek"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:115
+#: walkasjesus_app/templates/law_of_messiah/listing.html:119
 msgid "Non-unique only"
 msgstr "Niet uniek"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:116
+#: walkasjesus_app/templates/law_of_messiah/listing.html:120
 msgid "Both"
 msgstr "Beide"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:122
-#: walkasjesus_app/templates/law_of_messiah/listing.html:254
+#: walkasjesus_app/templates/law_of_messiah/listing.html:126
+#: walkasjesus_app/templates/law_of_messiah/listing.html:258
 msgid "Positive / negative"
 msgstr "Positief en negatief"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:125
+#: walkasjesus_app/templates/law_of_messiah/listing.html:129
 msgid "Positive only"
 msgstr "Positief"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:126
+#: walkasjesus_app/templates/law_of_messiah/listing.html:130
 msgid "Negative only"
 msgstr "Negatief"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:127
+#: walkasjesus_app/templates/law_of_messiah/listing.html:131
 msgid "Positive & negative only"
 msgstr "Positief en negatief"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:133
-#: walkasjesus_app/templates/law_of_messiah/listing.html:256
+#: walkasjesus_app/templates/law_of_messiah/listing.html:137
+#: walkasjesus_app/templates/law_of_messiah/listing.html:260
 msgid "Illustration"
 msgstr "Illustratie"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:147
+#: walkasjesus_app/templates/law_of_messiah/listing.html:151
 msgid "Applies to (person)"
 msgstr "Van toepassing op (persoon)"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:168
-#: walkasjesus_app/templates/law_of_messiah/listing.html:258
+#: walkasjesus_app/templates/law_of_messiah/listing.html:172
+#: walkasjesus_app/templates/law_of_messiah/listing.html:262
 msgid "Context / situation"
 msgstr "Context / situatie"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:171
+#: walkasjesus_app/templates/law_of_messiah/listing.html:175
 msgid "Any context"
 msgstr "Elke context"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:190
+#: walkasjesus_app/templates/law_of_messiah/listing.html:194
 msgid "Legend — what do the icons and filters mean?"
 msgstr "Legenda — wat betekenen de pictogrammen en filters?"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:204
+#: walkasjesus_app/templates/law_of_messiah/listing.html:208
 msgid "Person icons"
 msgstr "Van toepassing op persoonscategorieen"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:205
+#: walkasjesus_app/templates/law_of_messiah/listing.html:209
 msgid ""
 "These icons are used in the filters below to show which group(s) a "
 "commandment applies to."
@@ -4899,7 +5077,7 @@ msgstr ""
 "Deze iconen worden in onderstaande filters gebruikt om aan te geven op welke"
 " groep(en) een gebod van toepassing is."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:210
+#: walkasjesus_app/templates/law_of_messiah/listing.html:214
 msgid ""
 "Born into the Jewish people (biological or formal conversion). This "
 "commandment originates directly from Torah."
@@ -4907,7 +5085,7 @@ msgstr ""
 "Geboren in het Joodse volk (biologische of formele bekering). Dit gebod komt"
 " rechtstreeks uit de Thora."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:217
+#: walkasjesus_app/templates/law_of_messiah/listing.html:221
 msgid ""
 "Literally 'near to Israel' — non-Jewish believers who are deeply grafted "
 "into the Messianic Jewish community and choose to embrace a Torah-informed "
@@ -4917,7 +5095,7 @@ msgstr ""
 " de Messiaans-Joodse gemeenschap en ervoor kiezen een op de Thora "
 "geïnspireerde levensstijl te omarmen."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:224
+#: walkasjesus_app/templates/law_of_messiah/listing.html:228
 msgid ""
 "Non-Jewish followers of Messiah. Commandments marked here are considered "
 "universally applicable to all believers."
@@ -4925,11 +5103,11 @@ msgstr ""
 "Niet-Joodse volgelingen van de Messias. De hier gemarkeerde geboden worden "
 "beschouwd als universeel toepasbaar op alle gelovigen."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:231
+#: walkasjesus_app/templates/law_of_messiah/listing.html:235
 msgid "Application levels"
 msgstr "Toepassing"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:232
+#: walkasjesus_app/templates/law_of_messiah/listing.html:236
 msgid ""
 "The \"Application\" filter sets how strongly the commandment applies to the "
 "selected person group."
@@ -4937,67 +5115,67 @@ msgstr ""
 "Met het filter \"Toepassing\" wordt ingesteld hoe sterk het gebod van "
 "toepassing is op de geselecteerde personengroep."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:233
+#: walkasjesus_app/templates/law_of_messiah/listing.html:237
 #: walkasjesus_app/views/law_of_messiah_view.py:342
 msgid "Mandated"
 msgstr "Verplicht"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:233
+#: walkasjesus_app/templates/law_of_messiah/listing.html:237
 msgid "Required — clear Biblical obligation."
 msgstr "Vereist: duidelijke Bijbelse verplichting."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:234
+#: walkasjesus_app/templates/law_of_messiah/listing.html:238
 #: walkasjesus_app/views/law_of_messiah_view.py:343
 msgid "Recommended"
 msgstr "Aanbevolen"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:234
+#: walkasjesus_app/templates/law_of_messiah/listing.html:238
 msgid "Strongly encouraged, but not strictly required."
 msgstr "Sterk aangemoedigd, maar niet strikt vereist."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:235
+#: walkasjesus_app/templates/law_of_messiah/listing.html:239
 #: walkasjesus_app/views/law_of_messiah_view.py:344
 msgid "Optional"
 msgstr "Optioneel"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:235
+#: walkasjesus_app/templates/law_of_messiah/listing.html:239
 msgid "Permitted and valued, left to personal conviction."
 msgstr ""
 "Toegestaan ​​en gewaardeerd, overgelaten aan persoonlijke overtuiging."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:236
+#: walkasjesus_app/templates/law_of_messiah/listing.html:240
 #: walkasjesus_app/views/law_of_messiah_view.py:345
 msgid "Not generally recommended"
 msgstr "Over het algemeen niet aanbevolen"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:236
+#: walkasjesus_app/templates/law_of_messiah/listing.html:240
 msgid "Normally discouraged, though not categorically forbidden."
 msgstr "Normaal gesproken ontmoedigd, maar niet categorisch verboden."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:237
+#: walkasjesus_app/templates/law_of_messiah/listing.html:241
 #: walkasjesus_app/views/law_of_messiah_view.py:346
 msgid "Unauthorized"
 msgstr "Niet toegestaan"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:237
+#: walkasjesus_app/templates/law_of_messiah/listing.html:241
 msgid "Not permitted under the current covenant context."
 msgstr "Niet toegestaan ​​binnen de huidige convenantcontext."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:238
+#: walkasjesus_app/templates/law_of_messiah/listing.html:242
 #: walkasjesus_app/views/law_of_messiah_view.py:347
 msgid "Prohibited"
 msgstr "Verboden"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:238
+#: walkasjesus_app/templates/law_of_messiah/listing.html:242
 msgid "Explicitly forbidden for this person group."
 msgstr "Expliciet verboden voor deze personengroep."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:239
+#: walkasjesus_app/templates/law_of_messiah/listing.html:243
 #: walkasjesus_app/views/law_of_messiah_view.py:348
 msgid "Impossible"
 msgstr "Onmogelijk"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:239
+#: walkasjesus_app/templates/law_of_messiah/listing.html:243
 msgid ""
 "Cannot currently be carried out (for example due to missing "
 "Temple/priesthood conditions)."
@@ -5005,18 +5183,18 @@ msgstr ""
 "Kan momenteel niet worden uitgevoerd (bijvoorbeeld vanwege ontbrekende "
 "tempel-/priesterschapsvoorwaarden)."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:244
+#: walkasjesus_app/templates/law_of_messiah/listing.html:248
 msgid "Other filters"
 msgstr "Andere filters"
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:247
+#: walkasjesus_app/templates/law_of_messiah/listing.html:251
 msgid ""
 "Limit to commandments whose primary source is from the Old or New Testament."
 msgstr ""
 "Beperk u tot geboden waarvan de primaire bron uit het Oude of Nieuwe "
 "Testament komt."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:249
+#: walkasjesus_app/templates/law_of_messiah/listing.html:253
 msgid ""
 "Broad topic group (e.g. Worship, Justice, Family). Useful for thematic "
 "study."
@@ -5024,7 +5202,7 @@ msgstr ""
 "Brede themagroep (bijv. Aanbidding, Gerechtigheid, Familie). Handig voor "
 "thematische studie."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:251
+#: walkasjesus_app/templates/law_of_messiah/listing.html:255
 msgid ""
 "Classical commandments are the 613 Torah commandments as categorised by "
 "Maimonides. Non-classical ones are additions identified from a New Covenant "
@@ -5034,7 +5212,7 @@ msgstr ""
 "Maimonides. Niet-klassieke toevoegingen zijn geïdentificeerd vanuit het "
 "perspectief van het Nieuwe Verbond."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:253
+#: walkasjesus_app/templates/law_of_messiah/listing.html:257
 msgid ""
 "Unique shows one canonical representative commandment from a duplicate "
 "cluster. Be aware that this was not determined by the original authors."
@@ -5042,7 +5220,7 @@ msgstr ""
 "Unique toont één canoniek representatief gebod uit een dubbele cluster. "
 "Standaard is alleen uniek."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:255
+#: walkasjesus_app/templates/law_of_messiah/listing.html:259
 msgid ""
 "Choose whether to show positive commands, negative prohibitions, both-type "
 "entries, or all."
@@ -5050,11 +5228,11 @@ msgstr ""
 "Kies of u positieve opdrachten, negatieve verboden, invoer van beide typen "
 "of alles wilt weergeven."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:257
+#: walkasjesus_app/templates/law_of_messiah/listing.html:261
 msgid "Filter commandments by whether they have a visible illustration image."
 msgstr "Filter geboden op de vraag of ze een zichtbare illustratie hebben."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:259
+#: walkasjesus_app/templates/law_of_messiah/listing.html:263
 msgid ""
 "Narrows results to commandments relevant in a specific life context (e.g. "
 "Temple, Marriage, Community)."
@@ -5062,11 +5240,11 @@ msgstr ""
 "Beperkt de resultaten tot geboden die relevant zijn in een specifieke "
 "levenscontext (bijvoorbeeld tempel, huwelijk, gemeenschap)."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:269
+#: walkasjesus_app/templates/law_of_messiah/listing.html:273
 msgid "commandments match your current filter."
 msgstr "geboden komen overeen met uw huidige filter."
 
-#: walkasjesus_app/templates/law_of_messiah/listing.html:281
+#: walkasjesus_app/templates/law_of_messiah/listing.html:285
 msgid "No Law of Messiah records are available."
 msgstr "Geen Wet van Christus-records beschikbaar."
 
@@ -5809,119 +5987,124 @@ msgstr "Geen gerelateerde geboden van de Wet van de Messias gevonden."
 msgid "No commandments found matching your filter."
 msgstr "Geen geboden gevonden die overeenkomen met uw filter."
 
-#: walkasjesus_app/urls.py:44
+#: walkasjesus_app/urls.py:45
 msgid "bible/"
 msgstr "bijbel/"
 
-#: walkasjesus_app/urls.py:45
+#: walkasjesus_app/urls.py:46
 msgid "languages/"
 msgstr "talen/"
 
-#: walkasjesus_app/urls.py:46
+#: walkasjesus_app/urls.py:47
 msgid "bible-translations/"
 msgstr "bijbel-vertalingen/"
 
-#: walkasjesus_app/urls.py:47
+#: walkasjesus_app/urls.py:48
 msgid "commentary-translate/"
 msgstr "commentaar-vertalen/"
 
-#: walkasjesus_app/urls.py:48
+#: walkasjesus_app/urls.py:49
 msgid "commentary-scriptura/"
 msgstr "commentaar-scriptura/"
 
-#: walkasjesus_app/urls.py:49
+#: walkasjesus_app/urls.py:50
 msgid "steps/"
 msgstr "stappen/"
 
-#: walkasjesus_app/urls.py:50
+#: walkasjesus_app/urls.py:51
 msgid "lessons/"
 msgstr "lessen/"
 
-#: walkasjesus_app/urls.py:51
+#: walkasjesus_app/urls.py:52
 msgid "maimonides/"
 msgstr "maimonides/"
 
-#: walkasjesus_app/urls.py:52
+#: walkasjesus_app/urls.py:53
 msgid "maimonides/<str:maimonides_id>/verses/"
 msgstr "maimonides/<str:maimonides_id>/bijbelverzen/"
 
-#: walkasjesus_app/urls.py:53
+#: walkasjesus_app/urls.py:54
 msgid "bible-study/"
 msgstr "bijbelstudie/"
 
-#: walkasjesus_app/urls.py:54
+#: walkasjesus_app/urls.py:55
 msgid "bible-study/verses/"
 msgstr "bijbelstudie/verzen/"
 
-#: walkasjesus_app/urls.py:55
+#: walkasjesus_app/urls.py:56
 msgid "bible-study/chapter-meta/"
 msgstr "bijbelstudie/hoofdstuk-meta/"
 
-#: walkasjesus_app/urls.py:56
+#: walkasjesus_app/urls.py:57
 msgid "bible-study/original-text/"
 msgstr "bijbelstudie/originele-tekst/"
 
-#: walkasjesus_app/urls.py:57
+#: walkasjesus_app/urls.py:58
 msgid "bible-study/word-alignment/"
 msgstr "bijbelstudie/woordkoppelingen/"
 
-#: walkasjesus_app/urls.py:58
+#: walkasjesus_app/urls.py:59
 msgid "bible-study/search/"
 msgstr "bijbelstudie/zoeken/"
 
-#: walkasjesus_app/urls.py:59
+#: walkasjesus_app/urls.py:60
+#| msgid "bible-study/verses/"
+msgid "bible-study/reference/"
+msgstr "bijbelstudie/referentie/"
+
+#: walkasjesus_app/urls.py:61
 msgid "law_of_messiah/"
 msgstr "wet_van_christus/"
 
-#: walkasjesus_app/urls.py:60
+#: walkasjesus_app/urls.py:62
 msgid "law_of_messiah/<str:law_id>/"
 msgstr "wet_van_christus/<str:law_id>/"
 
-#: walkasjesus_app/urls.py:61
+#: walkasjesus_app/urls.py:63
 msgid "law_of_messiah/<str:law_id>/verses/"
 msgstr "wet_van_christus/<str:law_id>/bijbelverzen/"
 
-#: walkasjesus_app/urls.py:62
+#: walkasjesus_app/urls.py:64
 msgid "vision/"
 msgstr "visie/"
 
-#: walkasjesus_app/urls.py:63
+#: walkasjesus_app/urls.py:65
 msgid "legalism/"
 msgstr "wetticisme/"
 
-#: walkasjesus_app/urls.py:64
+#: walkasjesus_app/urls.py:66
 msgid "termsandconditions/"
 msgstr "voorwaarden/"
 
-#: walkasjesus_app/urls.py:65
+#: walkasjesus_app/urls.py:67
 msgid "privacy/"
 msgstr "privacy/"
 
-#: walkasjesus_app/urls.py:66
+#: walkasjesus_app/urls.py:68
 msgid "step/<int:commandment_id>/"
 msgstr "stap/<int:commandment_id>/"
 
-#: walkasjesus_app/urls.py:67
+#: walkasjesus_app/urls.py:69
 msgid "step/<int:commandment_id>/verses/"
 msgstr "stap/<int:commandment_id>/bijbelverzen/"
 
-#: walkasjesus_app/urls.py:68
+#: walkasjesus_app/urls.py:70
 msgid "lesson/<int:lesson_id>/"
 msgstr "les/<int:lesson_id>/"
 
-#: walkasjesus_app/urls.py:69
+#: walkasjesus_app/urls.py:71
 msgid "lesson/<int:lesson_id>/verses/"
 msgstr "les/<int:lesson_id>/bijbelverzen/"
 
-#: walkasjesus_app/urls.py:70
+#: walkasjesus_app/urls.py:72
 msgid "admin/reset_bibles/"
 msgstr "admin/herstel_bijbels/"
 
-#: walkasjesus_app/urls.py:71
+#: walkasjesus_app/urls.py:73
 msgid "admin/persist_bible_cache/"
 msgstr "admin/cache_bijbel_opslaan/"
 
-#: walkasjesus_app/urls.py:72
+#: walkasjesus_app/urls.py:74
 msgid "admin/enable_bible/"
 msgstr "admin/activeer_bijbel/"
 
@@ -5934,6 +6117,7 @@ msgstr ""
 "Psalmopschriften worden apart weergegeven."
 
 #: walkasjesus_app/views/admin/admin_bible_view.py:69
+#: walkasjesus_app/views/admin/admin_bible_view.py:70
 msgid ""
 "Uses SV references outside Psalms (not independently verified); Hebrew "
 "numbering in Psalms."
@@ -5941,14 +6125,14 @@ msgstr ""
 "Gebruikt buiten Psalmen de SV-versverwijzingen (niet onafhankelijk "
 "gecontroleerd); Hebreeuwse versnummering in Psalmen."
 
-#: walkasjesus_app/views/admin/admin_bible_view.py:70
+#: walkasjesus_app/views/admin/admin_bible_view.py:71
 msgid ""
 "KJV reference profile; Hebrew references are converted using STEPBible."
 msgstr ""
 "KJV-versnummeringsprofiel; Hebreeuwse verwijzingen worden omgerekend met "
 "STEPBible."
 
-#: walkasjesus_app/views/admin/admin_bible_view.py:71
+#: walkasjesus_app/views/admin/admin_bible_view.py:72
 msgid ""
 "Hebrew numbering in Psalms, Hosea and Joel; other numbering differences are "
 "not verified."
@@ -5956,40 +6140,42 @@ msgstr ""
 "Hebreeuwse versnummering in Psalmen, Hosea en Joël; andere "
 "nummeringsverschillen zijn niet gecontroleerd."
 
-#: walkasjesus_app/views/admin/admin_bible_view.py:72
+#: walkasjesus_app/views/admin/admin_bible_view.py:73
 msgid ""
 "Hebrew numbering in Hosea; other numbering differences are not verified."
 msgstr ""
 "Hebreeuwse versnummering in Hosea; andere nummeringsverschillen zijn niet "
 "gecontroleerd."
 
-#: walkasjesus_app/views/admin/admin_bible_view.py:73
-#: walkasjesus_app/views/bible_study_view.py:81
-#: walkasjesus_app/views/bible_study_view.py:111
+#: walkasjesus_app/views/admin/admin_bible_view.py:74
+#: walkasjesus_app/views/bible_study_view.py:84
+#: walkasjesus_app/views/bible_study_view.py:114
 msgid "Verse numbering for this translation has not been verified."
 msgstr "De versnummering van deze vertaling is niet gecontroleerd."
 
-#: walkasjesus_app/views/admin/admin_bible_view.py:83
+#: walkasjesus_app/views/admin/admin_bible_view.py:84
 msgid "No scan yet"
 msgstr "Nog geen scan"
 
-#: walkasjesus_app/views/bible_study_view.py:82
-#: walkasjesus_app/views/bible_study_view.py:112
-#: walkasjesus_app/views/bible_study_view.py:125
+#: walkasjesus_app/views/bible_study_view.py:85
+#: walkasjesus_app/views/bible_study_view.py:115
 #: walkasjesus_app/views/bible_study_view.py:128
+#: walkasjesus_app/views/bible_study_view.py:131
+#: walkasjesus_app/views/bible_study_view.py:1486
+#: walkasjesus_app/views/bible_study_view.py:1652
 msgid "Verse numbering for this translation is not verified for this passage."
 msgstr ""
 "De versnummering van deze vertaling is voor deze passage niet gecontroleerd."
 
-#: walkasjesus_app/views/bible_study_view.py:95
-#: walkasjesus_app/views/bible_study_view.py:1243
-#: walkasjesus_app/views/bible_study_view.py:1758
+#: walkasjesus_app/views/bible_study_view.py:98
+#: walkasjesus_app/views/bible_study_view.py:1423
+#: walkasjesus_app/views/bible_study_view.py:1969
 msgid "No Hebrew verse mapping is available for this passage."
 msgstr ""
 "Voor deze passage is geen koppeling aan de Hebreeuwse versnummering "
 "beschikbaar."
 
-#: walkasjesus_app/views/bible_study_view.py:119
+#: walkasjesus_app/views/bible_study_view.py:122
 msgid ""
 "Verse boundaries differ; the translation may include text from an adjacent "
 "Hebrew verse."
@@ -5997,21 +6183,30 @@ msgstr ""
 "De versgrenzen verschillen; de vertaling kan ook tekst uit een aangrenzend "
 "Hebreeuws vers bevatten."
 
-#: walkasjesus_app/views/bible_study_view.py:291
+#: walkasjesus_app/views/bible_study_view.py:238
+#: walkasjesus_app/views/bible_study_view.py:247
+msgid "Text in the translation numbering could not be loaded."
+msgstr "De tekst in de nummering van de vertaling kon niet worden geladen."
+
+#: walkasjesus_app/views/bible_study_view.py:346
 msgid ""
 "Section headings could not be loaded. The verse text is still available."
 msgstr ""
 "De tussenkopjes konden niet worden geladen. De verstekst blijft beschikbaar."
 
-#: walkasjesus_app/views/bible_study_view.py:488
-#: walkasjesus_app/views/bible_study_view.py:496
-#| msgid ""
-#| "Section headings could not be loaded. The verse text is still available."
+#: walkasjesus_app/views/bible_study_view.py:561
+#: walkasjesus_app/views/bible_study_view.py:569
 msgid ""
 "Bible references could not be loaded. The verse text is still available."
 msgstr ""
 "Bijbelverwijzingen konden niet worden geladen. De verstekst is nog steeds "
 "beschikbaar."
+
+#: walkasjesus_app/views/bible_study_view.py:740
+#: walkasjesus_app/views/bible_study_view.py:744
+#| msgid "Bible passage"
+msgid "Invalid Bible passage."
+msgstr "Ongeldige Bijbelpassage."
 
 #: walkasjesus_app/views/law_of_messiah_view.py:254
 #: walkasjesus_app/views/law_of_messiah_view.py:333
@@ -11747,11 +11942,6 @@ msgstr ""
 msgid "On the mountain"
 msgstr "Op de berg"
 
-msgid ""
-"Be of good courage, daughter, your faith has made you whole; go in peace!"
-msgstr ""
-"Heb goede moed, dochter, uw geloof heeft u behouden; ga heen in vrede!"
-
 msgid "Girl get up"
 msgstr "Meisje sta op"
 
@@ -11760,13 +11950,6 @@ msgstr "Zalig is hij die aan Mij geen aanstoot neemt."
 
 msgid "What you hear and see"
 msgstr "Wat je hoort en ziet"
-
-msgid ""
-"Agree with one another to desire anything on earth, and it will be done for "
-"you by My Father who is in heaven"
-msgstr ""
-"Verlang met elkaar eenstemmig iets op de aarde en het zal u ten deel vallen "
-"van Mijn Vader, Die in de hemelen is"
 
 msgid "Lost sheep"
 msgstr "Verloren schaap"
@@ -11838,22 +12021,8 @@ msgstr "Geef aan de keizer wat van de keizer is, en aan God wat van God is"
 msgid "Chicks"
 msgstr "Kuikentjes"
 
-msgid ""
-"Go therefore and make disciples of all nations, baptizing them in the name "
-"of the Father and of the Son and of the Holy Spirit, teaching them to "
-"observe all that I have commanded you"
-msgstr ""
-"Ga dan heen, onderwijs al de volken, hen dopend in de Naam van de Vader en "
-"van de Zoon en van de Heilige Geest, hun lerend alles wat Ik u geboden heb, "
-"in acht te nemen"
-
 msgid "On the Mount of Olives"
 msgstr "Op de olijfberg"
-
-msgid ""
-"Be ye therefore perfect, even as your Father which is in heaven is perfect"
-msgstr ""
-"Weest u dan volmaakt, zoals uw Vader, Die in de hemelen is, volmaakt is"
 
 msgid "Meal"
 msgstr "Maaltijd"
@@ -13034,6 +13203,124 @@ msgstr "Het verdrijven van demonen"
 msgid "Rein"
 msgstr "Rein"
 
+msgid "How far must we go to help, and at how great a cost?"
+msgstr "Hoe ver moeten we gaan om te helpen, en tegen welke prijs?"
+
+msgid "Be of good courage, your faith has made you whole!"
+msgstr "Houd goede moed, uw geloof heeft u gezond gemaakt!"
+
+msgid "Desire something good together and God will give it"
+msgstr "Verlang samen naar iets goeds en God zal het geven"
+
+msgid "What I have done for you, you also must do"
+msgstr "Wat ik voor jou heb gedaan, moet jij ook doen"
+
+msgid ""
+"Go and make disciples of all nations by baptizing them and teaching them to "
+"continue doing all that I have commanded you"
+msgstr ""
+"Ga en maak discipelen van alle naties door hen te dopen en hen te leren "
+"alles te blijven doen wat Ik u geboden heb"
+
+#~ msgid "Current word rendering"
+#~ msgstr "Huidige woordweergave"
+
+#~ msgid "Concordance"
+#~ msgstr "Concordantie"
+
+#~ msgid "English lexicon"
+#~ msgstr "Engels woordenboek"
+
+#~ msgid "OpenVertaling word links"
+#~ msgstr "OpenVertaling-woordkoppelingen"
+
+#~ msgid ""
+#~ "Common linked renderings across the complete translation; these are context-"
+#~ "dependent renderings, not dictionary meanings."
+#~ msgstr ""
+#~ "Veelvoorkomende gekoppelde weergaven in de volledige vertaling; dit zijn "
+#~ "contextafhankelijke vertalingen, geen woordenboekbetekenissen."
+
+#~ msgid "The sources of the selected meaning are shown below it."
+#~ msgstr "Onder de gekozen betekenis staan de bronnen."
+
+#~ msgid ""
+#~ "The source is shown with each meaning. Reference previews use your selected "
+#~ "Bible translation."
+#~ msgstr ""
+#~ "Bij elke betekenis staat de bron. Voorbeelden van verwijzingen gebruiken de "
+#~ "geselecteerde Bijbelvertaling."
+
+#~ msgid "Unavailable"
+#~ msgstr "Niet beschikbaar"
+
+#~ msgid "Change language / Bible"
+#~ msgstr "Wijzig taal / Bijbel"
+
+#~ msgid "Change languages / Bible translations"
+#~ msgstr "Talen wijzigen / Bijbel vertalingen"
+
+#~ msgid "Click on the Robot image to activate the Kids Site"
+#~ msgstr "Klik op het plaatje van de Robot om de Kids Site te activeren"
+
+#~ msgid "Save changes"
+#~ msgstr "Wijzigingen opslaan"
+
+#, python-format
+#~ msgid "Fresh cached references at scan time: %(count)s"
+#~ msgstr "Actuele verwijzingen in de cache op het moment van de scan: %(count)s"
+
+#~ msgid "No fresh cache data"
+#~ msgstr "Geen actuele cachegegevens"
+
+#~ msgid "Incomplete cache coverage"
+#~ msgstr "Onvolledige cachedekking"
+
+#~ msgid "No structural issues detected in cached passages"
+#~ msgstr "Geen structuurproblemen gevonden in de gecachete passages"
+
+#~ msgid "No merged ranges observed in cached passages"
+#~ msgstr "Geen samengevoegde versbereiken gevonden in de gecachete passages"
+
+#, python-format
+#~ msgid "Cached candidate references: %(cached)s / %(expected)s"
+#~ msgstr ""
+#~ "Mogelijk bruikbare verwijzingen in de cache: %(cached)s / %(expected)s"
+
+#~ msgid "This reference cannot be mapped reliably to Hebrew numbering."
+#~ msgstr ""
+#~ "Deze verwijzing kan niet betrouwbaar worden omgezet naar de Hebreeuwse "
+#~ "versnummering."
+
+#~ msgid "Hebrew word: parts and letters"
+#~ msgstr "Hebreeuws woord: opbouw en letters"
+
+#~ msgid ""
+#~ "Be of good courage, daughter, your faith has made you whole; go in peace!"
+#~ msgstr ""
+#~ "Heb goede moed, dochter, uw geloof heeft u behouden; ga heen in vrede!"
+
+#~ msgid ""
+#~ "Agree with one another to desire anything on earth, and it will be done for "
+#~ "you by My Father who is in heaven"
+#~ msgstr ""
+#~ "Verlang met elkaar eenstemmig iets op de aarde en het zal u ten deel vallen "
+#~ "van Mijn Vader, Die in de hemelen is"
+
+#~ msgid ""
+#~ "Go therefore and make disciples of all nations, baptizing them in the name "
+#~ "of the Father and of the Son and of the Holy Spirit, teaching them to "
+#~ "observe all that I have commanded you"
+#~ msgstr ""
+#~ "Ga dan heen, onderwijs al de volken, hen dopend in de Naam van de Vader en "
+#~ "van de Zoon en van de Heilige Geest, hun lerend alles wat Ik u geboden heb, "
+#~ "in acht te nemen"
+
+#~ msgid ""
+#~ "Be ye therefore perfect, even as your Father which is in heaven is perfect"
+#~ msgstr ""
+#~ "Weest u dan volmaakt, zoals uw Vader, Die in de hemelen is, volmaakt is"
+
 #~ msgid ""
 #~ "Use the first search box for a passage such as Gen 1:1 or Genesis 1:1-5. "
 #~ "Choose an autocomplete suggestion, press Enter or click Search to open it. "
@@ -13103,9 +13390,6 @@ msgstr "Rein"
 
 #~ msgid "Settings"
 #~ msgstr "Instellingen"
-
-#~ msgid "Bible passage"
-#~ msgstr "Bijbels beschikbaar"
 
 #~ msgid "Search words"
 #~ msgstr "Zoekopdracht"
@@ -14347,83 +14631,11 @@ msgstr "Rein"
 #~ msgid "Review validity"
 #~ msgstr "Geldigheid van de controle"
 
-msgid "Reference information"
-msgstr "Naslag"
+#~ msgid "Close reference information"
+#~ msgstr "Naslag sluiten"
 
-msgid "Close reference information"
-msgstr "Naslag sluiten"
-
-msgid "Reference information could not be loaded."
-msgstr "De naslag kon niet worden geladen."
-
-msgid "Reference information comes from"
-msgstr "De naslag is afkomstig van"
-
-msgid "Place information includes adapted data from"
-msgstr "De informatie over plaatsen bevat bewerkte gegevens van"
-
-msgid "This information has not yet been reviewed by a person."
-msgstr "Deze informatie is nog niet door een mens gecontroleerd."
-
-msgid "Text in the translation numbering could not be loaded."
-msgstr "De tekst in de nummering van de vertaling kon niet worden geladen."
-
-msgid "About verse numbering"
-msgstr "Uitleg over versnummering"
-
-msgid "Text in this translation’s own numbering. Its correspondence to the selected Hebrew verse is uncertain; comparison and word links are unavailable."
-msgstr "Tekst in de eigen nummering van deze vertaling. De overeenkomst met het gekozen Hebreeuwse vers is onzeker; vergelijken en woordkoppelingen zijn niet beschikbaar."
-
-msgid "Open Gods Word indicates that this article has not yet been reviewed by a person."
-msgstr "Volgens Open Gods Word is dit artikel nog niet door een mens gecontroleerd."
-
-msgid "Open Gods Word indicates that this article has not yet been reviewed by a person. Any stated certainty is a source assessment of the place identification, not proof or a human review of this article."
-msgstr "Volgens Open Gods Word is dit artikel nog niet door een mens gecontroleerd. Een vermelde zekerheid is een inschatting uit de bron over de plaatsidentificatie, geen bewijs of menselijke controle van dit artikel."
-
-msgid "Read more on Open Gods Word"
-msgstr "Lees meer op Open Gods Word"
-
-msgid "View on map"
-msgstr "Bekijk op de kaart"
-
-msgid "Source for this place"
-msgstr "Bron voor deze plaats"
-
-msgid "People"
-msgstr "Personen"
-
-msgid "Places"
-msgstr "Plaatsen"
-
-msgid "Topics"
-msgstr "Onderwerpen"
-
-msgid "Animals"
-msgstr "Dieren"
-
-msgid "Trees and plants"
-msgstr "Bomen en planten"
-
-msgid "Materials"
-msgstr "Materialen"
-
-msgid "Food"
-msgstr "Voedsel"
-
-msgid "Tools"
-msgstr "Gereedschap"
-
-msgid "Musical instruments"
-msgstr "Muziekinstrumenten"
-
-msgid "Idols"
-msgstr "Afgoden"
-
-msgid "Peoples and nations"
-msgstr "Volken en naties"
-
-msgid "Prayers"
-msgstr "Gebeden"
+#~ msgid "This information has not yet been reviewed by a person."
+#~ msgstr "Deze informatie is nog niet door een mens gecontroleerd."
 
 #~ msgid "The mapping or edition changed. Check the specified passages again."
 #~ msgstr ""
