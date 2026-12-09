@@ -2044,6 +2044,54 @@ msgstr "Details van Strong"
 msgid "Root Word"
 msgstr "Wortelwoord"
 
+msgid "Primitive root"
+msgstr "Grondwoord"
+
+msgid "Verb"
+msgstr "Werkwoord"
+
+msgid "Noun"
+msgstr "Zelfstandig naamwoord"
+
+msgid "Adjective"
+msgstr "Bijvoeglijk naamwoord"
+
+msgid "Adverb"
+msgstr "Bijwoord"
+
+msgid "Preposition"
+msgstr "Voorzetsel"
+
+msgid "Interjection"
+msgstr "Tussenwerpsel"
+
+msgid "Conjunction"
+msgstr "Voegwoord"
+
+msgid "Demonstrative pronoun"
+msgstr "Aanwijzend voornaamwoord"
+
+msgid "Personal pronoun"
+msgstr "Persoonlijk voornaamwoord"
+
+msgid "Interrogative pronoun"
+msgstr "Vragend voornaamwoord"
+
+msgid "Indefinite pronoun"
+msgstr "Onbepaald voornaamwoord"
+
+msgid "Relative pronoun"
+msgstr "Betrekkelijk voornaamwoord"
+
+msgid "Particle"
+msgstr "Partikel"
+
+msgid "Conditional particle"
+msgstr "Voorwaardelijk partikel"
+
+msgid "Negative particle"
+msgstr "Ontkennend partikel"
+
 #: walkasjesus_app/templates/bible_study/_study_panels_script.html:921
 msgid "Most likely Hebrew equivalent based on Septuagint usage"
 msgstr ""
