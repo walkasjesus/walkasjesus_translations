@@ -21,6 +21,36 @@ msgstr ""
 msgid "Search Jewish sources"
 msgstr "Zoeken in Joodse bronnen"
 
+msgid "Jewish Sources"
+msgstr "Joodse Bronnen"
+
+msgid "Striving"
+msgstr "Streven"
+
+msgid "Perfection"
+msgstr "Perfectie"
+
+msgid "Holiness"
+msgstr "Heiligheid"
+
+msgid "Holy"
+msgstr "Heilig"
+
+msgid "Conduct"
+msgstr "Levenswandel"
+
+msgid "Explore Jewish perspectives using keywords from the title and primary Bible passage (KJV). These are thematic connections, not an explanation of this commandment."
+msgstr "Verken Joodse inzichten met kernwoorden uit de titel en primaire Bijbeltekst (KJV). Dit zijn thematische verbanden, geen uitleg van dit gebod."
+
+msgid "Loading keyword suggestions..."
+msgstr "Kernwoorden laden..."
+
+msgid "Could not load Jewish source suggestions. Please try again."
+msgstr "Joodse bronnen konden niet worden voorbereid. Probeer het opnieuw."
+
+msgid "No primary Bible passage is available; suggestions use the title only."
+msgstr "Er is geen primaire Bijbeltekst beschikbaar; de kernwoorden komen alleen uit de titel."
+
 msgid "e.g. repentance, teshuvah, תשובה"
 msgstr "bijv. bekering, tesjoeva, תשובה"
 
