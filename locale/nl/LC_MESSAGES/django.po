@@ -21,6 +21,21 @@ msgstr ""
 msgid "Search Jewish sources"
 msgstr "Zoeken in Joodse bronnen"
 
+msgid "Strong's Dictionary"
+msgstr "Strong-woordenboek"
+
+msgid "Righteousness"
+msgstr "Gerechtigheid"
+
+msgid "Explore original words using keywords from the title and primary Bible passage. Bible verses are only searched when you continue to Bible Study."
+msgstr "Verken oorspronkelijke woorden met kernwoorden uit de titel en primaire Bijbeltekst. Bijbelteksten worden pas doorzocht wanneer je verdergaat op de bijbelstudiepagina."
+
+msgid "Search this word in Bible Study"
+msgstr "Zoek dit woord op de bijbelstudiepagina"
+
+msgid "Retry"
+msgstr "Opnieuw proberen"
+
 msgid "Jewish Sources"
 msgstr "Joodse Bronnen"
 
@@ -55,7 +70,13 @@ msgid "e.g. repentance, teshuvah, תשובה"
 msgstr "bijv. bekering, tesjoeva, תשובה"
 
 msgid "Search Sefaria texts, topics and terms. Sefaria is an online library of Jewish texts."
-msgstr "Zoek naar teksten, onderwerpen en termen op Sefaria (Een digitale bibliotheek van Joodse teksten). Nederlandse zoektermen worden automatisch naar het Engels vertaald."
+msgstr "Zoek naar teksten, onderwerpen en termen op Sefaria (Een digitale bibliotheek van Joodse teksten)."
+
+msgid "Dutch search terms are automatically translated into English."
+msgstr "Nederlandse zoektermen worden automatisch naar het Engels vertaald."
+
+msgid "Search term automatically translated into English:"
+msgstr "Zoekterm automatisch vertaald naar het Engels:"
 
 #: templates/_site_font_options.html:2
 msgid "Default (handwritten)"
