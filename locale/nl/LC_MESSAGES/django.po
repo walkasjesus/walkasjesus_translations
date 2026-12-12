@@ -18,6 +18,15 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Translated-Using: django-rosetta 0.10.3\n"
 
+msgid "Search Jewish sources"
+msgstr "Zoeken in Joodse bronnen"
+
+msgid "e.g. repentance, teshuvah, תשובה"
+msgstr "bijv. bekering, tesjoeva, תשובה"
+
+msgid "Search Sefaria texts, topics and terms. Sefaria is an online library of Jewish texts."
+msgstr "Zoek naar teksten, onderwerpen en termen op Sefaria (Een digitale bibliotheek van Joodse teksten). Nederlandse zoektermen worden automatisch naar het Engels vertaald."
+
 #: templates/_site_font_options.html:2
 msgid "Default (handwritten)"
 msgstr "Standaard (handgeschreven)"
