@@ -42,6 +42,9 @@ msgstr "Joodse Bronnen"
 msgid "Striving"
 msgstr "Streven"
 
+msgid "Treat"
+msgstr "Behandel"
+
 msgid "Perfection"
 msgstr "Perfectie"
 
