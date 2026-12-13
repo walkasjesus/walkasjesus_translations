@@ -21,6 +21,24 @@ msgstr ""
 msgid "Search Jewish sources"
 msgstr "Zoeken in Joodse bronnen"
 
+msgid "On this page"
+msgstr "Op deze pagina"
+
+msgid "How would you like to explore this step?"
+msgstr "Hoe wil je deze stap verkennen?"
+
+msgid "Show study tools"
+msgstr "Toon studiehulpmiddelen"
+
+msgid "Enable study tools for commentary at every passage, more Bible references, the Strong dictionary and Jewish sources."
+msgstr "Zet de studiehulpmiddelen aan voor commentaar bij iedere passage, meer Bijbelteksten, het Strong-woordenboek en Joodse bronnen."
+
+msgid "Your choice is remembered in this browser for all steps."
+msgstr "Je keuze wordt in deze browser onthouden voor alle stappen."
+
+msgid "Your choice works on this page, but could not be saved in this browser."
+msgstr "Je keuze werkt op deze pagina, maar kon niet worden opgeslagen in deze browser."
+
 msgid "Strong's Dictionary"
 msgstr "Strong-woordenboek"
 
