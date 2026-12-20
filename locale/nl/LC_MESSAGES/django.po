@@ -21,6 +21,14 @@ msgstr ""
 msgid "Search Jewish sources"
 msgstr "Zoeken in Joodse bronnen"
 
+msgctxt "Bible study"
+msgid "Inferred link (sources agree)"
+msgstr "Afgeleide koppeling (overeenstemming tussen bronnen)"
+
+msgctxt "Bible study"
+msgid "Inferred link (one source)"
+msgstr "Afgeleide koppeling (één bron)"
+
 msgid "On this page"
 msgstr "Op deze pagina"
 
@@ -869,12 +877,723 @@ msgstr "Rapporten bijbelversnummering"
 msgid "Could not load text at the moment."
 msgstr "Kan tekst op dit moment niet laden."
 
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:319
+msgctxt "Bible study"
+msgid "User-selected meaning; not necessarily appropriate in this context."
+msgstr "Zelf gekozen betekenis; niet noodzakelijk passend in deze context."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:321
+msgctxt "Bible study"
+msgid ""
+"Inferred from Hebrew grammar; not separately linked in the translation."
+msgstr ""
+"Afgeleid uit de Hebreeuwse grammatica; niet afzonderlijk gekoppeld in de "
+"vertaling."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:323
+msgctxt "Bible study"
+msgid "OpenVertaling: adjacent word, not separately linked."
+msgstr "OpenVertaling: aansluitend woord, niet afzonderlijk gekoppeld."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:325
+msgctxt "Bible study"
+msgid "KJV word group split using Hebrew context and grammar."
+msgstr ""
+"KJV-woordgroep gesplitst op basis van Hebreeuwse context en grammatica."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:524
+msgctxt "Bible study"
+msgid "Other possible meanings (depending on context)"
+msgstr "Mogelijke andere betekenissen (afhankelijk van de context)"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:525
+msgctxt "Bible study"
+msgid "Possible meanings (depending on context)"
+msgstr "Mogelijke betekenissen (afhankelijk van de context)"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:552
+msgctxt "Bible study"
+msgid "Full word form: "
+msgstr "Volledige woordvorm: "
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:562
+msgctxt "Bible study"
+msgid "absent from the stem segment"
+msgstr "ontbreekt in het stamgedeelte"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:568
+msgctxt "Bible study"
+msgid "Lemma spelling (consonants, STEPBible). "
+msgstr "Lemmavorm (medeklinkers, STEPBible). "
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:569
+msgctxt "Bible study"
+msgid ""
+"The red underlined letter is absent from the displayed stem segment. This "
+"compares the lemma spelling and is not always a lost root letter."
+msgstr ""
+"De rood onderstreepte letter ontbreekt in het weergegeven stamgedeelte. Dit "
+"is een vergelijking met de lemmavorm, niet altijd een verdwenen "
+"wortelletter."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:584
+msgctxt "Bible study"
+msgid "grammar code"
+msgstr "grammaticacode"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:597
+msgctxt "Bible study"
+msgid "Translation of this word: "
+msgstr "Vertaling van dit woord: "
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1002
+msgctxt "Bible study"
+msgid "Show all"
+msgstr "Laat alles zien"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1003
+msgctxt "Bible study"
+msgid "Show less"
+msgstr "Laat minder zien"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1062
+msgctxt "Bible study"
+msgid "Jewish perspectives"
+msgstr "Joodse toelichting"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1155
+msgctxt "Bible study"
+msgid "Related topic; meaning depends on context."
+msgstr "Verwant onderwerp; de betekenis hangt af van de context."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1179
+msgctxt "Bible study"
+msgid "Dictionary"
+msgstr "Woordenboek"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1181
+msgctxt "Bible study"
+msgid ""
+"Words with the same spelling can differ; not every meaning fits this verse."
+msgstr ""
+"Gelijkgeschreven woorden kunnen verschillen; niet elke betekenis past in dit"
+" vers."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1192
+msgctxt "Bible study"
+msgid "Sources"
+msgstr "Bronnen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1205
+msgctxt "Bible study"
+msgid "Search results"
+msgstr "Zoekresultaten"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1217
+msgctxt "Bible study"
+msgid "Some Sefaria information could not be loaded."
+msgstr "Een deel van de Sefaria-informatie kon niet worden geladen."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1219
+msgctxt "Bible study"
+msgid "No notable sources found for this word."
+msgstr "Geen aanbevolen bronnen gevonden voor dit woord."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1225
+msgctxt "Bible study"
+msgid "Discover more on Sefaria"
+msgstr "Ontdek meer op Sefaria"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1227
+msgctxt "Bible study"
+msgid "Jewish perspectives provided by"
+msgstr "Joodse toelichting aangeboden door"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1229
+msgctxt "Bible study"
+msgid "selected links"
+msgstr "geselecteerde verwijzingen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1289
+msgctxt "Bible study"
+msgid "No notable sources found."
+msgstr "Geen aanbevolen bronnen gevonden."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1292
+msgctxt "Bible study"
+msgid ""
+"This topic has no curated notable sources. Explore its full source "
+"collection on Sefaria."
+msgstr ""
+"Dit onderwerp heeft geen gecureerde aanbevolen bronnen. Bekijk de volledige "
+"verzameling op Sefaria."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1311
+msgctxt "Bible study"
+msgid "Read these sources on Sefaria."
+msgstr "Bekijk deze bronnen op Sefaria."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1383
+msgctxt "Bible study"
+msgid "Related topics"
+msgstr "Gerelateerde onderwerpen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1408
+msgctxt "Bible study"
+msgid "More topics on Sefaria"
+msgstr "Meer onderwerpen op Sefaria"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1456
+msgctxt "Bible study"
+msgid "Search term: "
+msgstr "Zoekterm: "
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1467
+msgctxt "Bible study"
+msgid "Sefaria search failed. Please try again."
+msgstr "Zoeken op Sefaria is niet gelukt. Probeer het opnieuw."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1470
+msgctxt "Bible study"
+msgid "Retry"
+msgstr "Opnieuw proberen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1493
+msgctxt "Bible study"
+msgid "Click a topic to continue searching."
+msgstr "Klik op een onderwerp om verder te zoeken."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1501
+msgctxt "Bible study"
+msgid "No related topics found."
+msgstr "Geen gerelateerde onderwerpen gevonden."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1510
+msgctxt "Bible study"
+msgid "Related topics could not be loaded. Click this tab again to retry."
+msgstr ""
+"Gerelateerde onderwerpen konden niet worden geladen. Klik opnieuw op dit "
+"tabje om het nogmaals te proberen."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1539
+msgctxt "Bible study"
+msgid "No reusable English source texts on this results page."
+msgstr "Geen bruikbare Engelse bronteksten op deze resultatenpagina."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1541
+msgctxt "Bible study"
+msgid ""
+"Results are filtered for available English text and reuse licensing; they "
+"are not necessarily curated commentary."
+msgstr ""
+"Zoekresultaten worden gefilterd op beschikbare Engelse tekst en "
+"hergebruiklicentie; ze zijn niet noodzakelijk gecureerde toelichting."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1545
+msgctxt "Bible study"
+msgid "Results page "
+msgstr "Resultatenpagina "
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1550
+msgctxt "Bible study"
+msgid "Previous results"
+msgstr "Vorige resultaten"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1554
+msgctxt "Bible study"
+msgid "Next results"
+msgstr "Volgende resultaten"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1574
+msgctxt "Bible study"
+msgid "Use 2 to 120 characters to search Jewish sources."
+msgstr "Gebruik 2 tot 120 tekens om in Joodse bronnen te zoeken."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1616
+msgctxt "Bible study"
+msgid "Jewish sources"
+msgstr "Joodse bronnen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1619
+msgctxt "Bible study"
+msgid "Search term automatically translated into English: "
+msgstr "Zoekterm automatisch vertaald naar het Engels: "
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1652
+msgctxt "Bible study"
+msgid "selected references"
+msgstr "geselecteerde verwijzingen"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1880
+msgctxt "Bible study"
+msgid "Keywords"
+msgstr "Kernwoorden"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1886
+msgctxt "Bible study"
+msgid "No matching keywords found. You can search below."
+msgstr "Geen passende kernwoorden gevonden. Je kunt hieronder zelf zoeken."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1900
+msgctxt "Bible study"
+msgid "Title and primary Bible passage"
+msgstr "Titel en primaire Bijbeltekst"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1901
+msgctxt "Bible study"
+msgid "Title"
+msgstr "Titel"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1902
+msgctxt "Bible study"
+msgid "Primary Bible passage"
+msgstr "Primaire Bijbeltekst"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:2393
+msgctxt "Bible study"
+msgid "Selected word order:"
+msgstr "Gekozen woordvolgorde:"
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Hebrew grammar"
+msgid ""
+"Basic stem, usually active. Describes an action or state without added "
+"causative or reflexive meaning. Schematic example: he guards."
+msgstr ""
+"Basisstam, meestal actief. Beschrijft de handeling of toestand zonder extra "
+"causatieve of wederkerende betekenis. Voorbeeld (schematisch): hij bewaart."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Hebrew grammar"
+msgid ""
+"Often passive or reflexive relative to Qal; it can also have a distinct "
+"meaning. Schematic example: he is guarded."
+msgstr ""
+"Vaak passief of wederkerend ten opzichte van Qal; kan ook een eigen "
+"betekenis hebben. Voorbeeld (schematisch): hij wordt bewaakt."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Hebrew grammar"
+msgid ""
+"Active stem, often factitive or intensive, but not automatically stronger "
+"than Qal. Meaning varies by verb. Schematic example: he cleans."
+msgstr ""
+"Actieve stam, vaak factitief of intensief, maar niet automatisch sterker dan"
+" Qal. Betekenis verschilt per werkwoord. Voorbeeld (schematisch): hij maakt "
+"schoon."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Hebrew grammar"
+msgid ""
+"Usually the passive counterpart of Piel: the subject undergoes the action. "
+"Schematic example: it is cleaned."
+msgstr ""
+"Doorgaans de passieve tegenhanger van Piel: het onderwerp ondergaat de "
+"handeling. Voorbeeld (schematisch): het wordt schoongemaakt."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Hebrew grammar"
+msgid ""
+"Often causative: causing someone to act or enter a state. Some verbs have a "
+"distinct meaning. Schematic example: he makes someone walk."
+msgstr ""
+"Vaak veroorzakend: iemand een handeling laten doen of in een toestand "
+"brengen. Sommige werkwoorden hebben een eigen betekenis. Voorbeeld "
+"(schematisch): hij laat iemand lopen."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Hebrew grammar"
+msgid ""
+"Usually the passive counterpart of Hiphil. Schematic example: he is put to "
+"sleep."
+msgstr ""
+"Doorgaans de passieve tegenhanger van Hiphil. Voorbeeld (schematisch): hij "
+"wordt in slaap gebracht."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Hebrew grammar"
+msgid ""
+"Often reflexive, reciprocal or iterative. Meaning depends on the verb and "
+"context. Schematic example: he washes himself."
+msgstr ""
+"Vaak wederkerend, wederzijds of herhaald. De betekenis hangt af van "
+"werkwoord en context. Voorbeeld (schematisch): hij wast zich."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Hebrew grammar"
+msgid ""
+"Related active stem, including verbs with a weak middle root letter. Example"
+" for H7725: bring back."
+msgstr ""
+"Verwante actieve stam, onder meer bij werkwoorden met een zwakke middelste "
+"stamletter. Voorbeeld bij H7725: terugbrengen."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Hebrew grammar"
+msgid ""
+"Related passive stem, including verbs with a weak middle root letter; "
+"distinct from Pual. Example for H7725: be brought back."
+msgstr ""
+"Verwante passieve stam, onder meer bij werkwoorden met een zwakke middelste "
+"stamletter; niet hetzelfde als Pual. Voorbeeld bij H7725: teruggebracht "
+"worden."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Hebrew grammar"
+msgid ""
+"Passive stem related to Polel. Exact meaning varies by verb. Schematic "
+"example: be brought back."
+msgstr ""
+"Passieve stam verwant aan Polel. De precieze betekenis verschilt per "
+"werkwoord. Voorbeeld (schematisch): teruggebracht worden."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Loading commentary..."
+msgstr "Commentaar laden..."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "No commentary found for this chapter."
+msgstr "Geen commentaar gevonden voor dit hoofdstuk."
+
+#: walkasjesus_website/static/js/customjs.js:1
+#, python-brace-format
+msgctxt "Study interface"
+msgid ""
+"No exact commentary was found for verse {verse}. Choose an available entry "
+"from this chapter."
+msgstr ""
+"Geen exacte toelichting gevonden voor vers {verse}. Kies een beschikbare "
+"toelichting uit dit hoofdstuk."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Other Commentary"
+msgstr "Overige Commentaar"
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Original text"
+msgstr "Originele tekst"
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Study deeper in our Bible Study page"
+msgstr "Bestudeer dit dieper op onze Bijbelstudie-pagina"
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Select an available commentary:"
+msgstr "Kies een beschikbare toelichting:"
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Could not load commentary from the configured source."
+msgstr "Kon commentaar van de geconfigureerde bron niet laden."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Login required to view this commentator."
+msgstr "Log in om deze commentator te bekijken."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Select a commentator:"
+msgstr "Kies een commentator:"
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Loading author information..."
+msgstr "Auteursinformatie laden..."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Author information is not available from Sefaria."
+msgstr "Auteursinformatie is niet beschikbaar bij Sefaria."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Could not load author information from Sefaria."
+msgstr "Auteursinformatie van Sefaria kon niet worden geladen."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "No Scriptura commentators are currently enabled."
+msgstr "Er zijn momenteel geen Scriptura-commentatoren ingeschakeld."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Could not reach Sefaria API. Please check your connection."
+msgstr "Kan Sefaria API niet bereiken. Controleer je verbinding."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "No Jewish commentary found for this reference on Sefaria."
+msgstr "Geen Joodse toelichting gevonden voor deze verwijzing op Sefaria."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Jewish commentary provided by"
+msgstr "Joodse toelichting aangeboden door"
+
+#: walkasjesus_website/static/js/customjs.js:1
+#, python-brace-format
+msgctxt "Study interface"
+msgid "Loading {name}..."
+msgstr "{name} laden..."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Machine translated from English."
+msgstr "Automatisch vertaald vanuit het Engels."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Show original text"
+msgstr "Toon originele tekst"
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Show translation"
+msgstr "Toon vertaling"
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "View on Sefaria"
+msgstr "Bekijk op Sefaria"
+
+#: walkasjesus_website/static/js/customjs.js:1
+#, python-brace-format
+msgctxt "Study interface"
+msgid "No English text available for {name} on this passage."
+msgstr "Geen Engelse tekst beschikbaar voor {name} bij deze passage."
+
+#: walkasjesus_website/static/js/customjs.js:1
+#, python-brace-format
+msgctxt "Study interface"
+msgid "{name} has a complex structure on Sefaria."
+msgstr "{name} heeft een complexe structuur op Sefaria."
+
+#: walkasjesus_website/static/js/customjs.js:1
+#, python-brace-format
+msgctxt "Study interface"
+msgid "Could not load commentary text for {name}."
+msgstr "Kon commentaartekst voor {name} niet laden."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Could not load verse text."
+msgstr "Kon bijbeltekst niet laden."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid ""
+"Show the original Hebrew or Greek text with an interactive Strong's lexicon."
+msgstr ""
+"Toon de originele Hebreeuwse of Griekse tekst met een interactief Strong's "
+"lexicon."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Open commentary from Lightfoot, King, or other available commentators."
+msgstr ""
+"Open commentaar van Statenvertaling kanttekeningen, King of andere "
+"beschikbare commentatoren."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Open Jewish commentary from Sefaria for this Old Testament passage."
+msgstr ""
+"Open Joods commentaar van Sefaria voor deze Oudtestamentische passage."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Explore this passage in the interactive Bible Study page."
+msgstr "Verken deze passage op de interactieve Bijbelstudie-pagina."
+
+#: walkasjesus_website/static/js/customjs.js:1
+msgctxt "Study interface"
+msgid "Study this passage on the Bible Study page"
+msgstr "Bestudeer deze passage op de Bijbelstudie-pagina"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:401
+msgctxt "Bible study"
+msgid ""
+"For nouns this form links the word to a following word or suffix, often "
+"expressing “of” or possession. Example: “house of the king”. An infinitive "
+"construct can also occur with prepositions or suffixes."
+msgstr ""
+"Bij naamwoorden verbindt deze vorm het woord met een volgend woord of een "
+"achtervoegsel, vaak als “van” of een bezitsrelatie. Bijvoorbeeld: “huis van "
+"de koning”. Bij een infinitief is het een vorm die ook met voorzetsels of "
+"achtervoegsels voorkomt."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:401
+msgctxt "Bible study"
+msgid ""
+"For nouns, the ordinary non-construct form; for an infinitive, a distinct "
+"verb form. It does not mean that the meaning is absolute."
+msgstr ""
+"Bij naamwoorden de gewone, niet-constructe vorm; bij een infinitief een "
+"aparte werkwoordsvorm. Het betekent niet dat de betekenis absoluut is."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:401
+msgctxt "Bible study"
+msgid ""
+"An Aramaic noun form often marking definiteness; its exact meaning depends "
+"on context."
+msgstr ""
+"Een Aramese naamwoordsvorm die vaak bepaaldheid aanduidt; de precieze "
+"betekenis hangt af van de context."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:401
+msgctxt "Bible study"
+msgid ""
+"A verb form often describing an incomplete action. Its time and meaning "
+"depend on context."
+msgstr ""
+"Een werkwoordsvorm die vaak een onvoltooide handeling beschrijft. De tijd en"
+" betekenis hangen af van de context."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:401
+msgctxt "Bible study"
+msgid ""
+"A verb form often presenting an action as complete. It does not "
+"automatically mean past tense."
+msgstr ""
+"Een werkwoordsvorm die vaak een handeling als voltooid beschrijft. Dit "
+"betekent niet automatisch verleden tijd."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:401
+msgctxt "Bible study"
+msgid ""
+"A non-finite verb form, such as “to go”, without a person specified by the "
+"form itself."
+msgstr ""
+"Een onbepaalde werkwoordsvorm, zoals “gaan”; zonder zelfstandig aangeduide "
+"persoon."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:401
+msgctxt "Bible study"
+msgid ""
+"A verb form describing an action or state that can also function as a noun "
+"or adjective."
+msgstr ""
+"Een werkwoordsvorm die een handeling of toestand beschrijft en ook als "
+"naamwoord of bijvoeglijk naamwoord kan functioneren."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1080
+msgctxt "Bible study"
+msgid "Loading translation…"
+msgstr "Vertaling laden…"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1080
+msgctxt "Bible study"
+msgid "Translation could not be loaded."
+msgstr "Vertaling kon niet worden geladen."
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1080
+msgctxt "Bible study"
+msgid "Original English text. "
+msgstr "Originele Engelse tekst. "
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1080
+msgctxt "Bible study"
+msgid "Some translations could not be loaded. "
+msgstr "Een deel van de vertaling kon niet worden geladen. "
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1080
+msgctxt "Bible study"
+msgid "Automatically translated from English. "
+msgstr "Automatisch vertaald vanuit het Engels. "
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1080
+msgctxt "Bible study"
+msgid "Show translation"
+msgstr "Toon vertaling"
+
+#: walkasjesus_app/templates/bible_study/_study_panels_script.html:1080
+msgctxt "Bible study"
+msgid "Show original"
+msgstr "Toon originele tekst"
+
 #: walkasjesus_app/models/commandment.py:28
 #, python-format
 msgid "%(count)s %(label)s resource found"
 msgid_plural "%(count)s %(label)s resources found"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)s bron gevonden: %(label)s"
+msgstr[1] "%(count)s bronnen gevonden: %(label)s"
+
+msgctxt "media type"
+msgid "Movie"
+msgstr "Film"
+
+msgctxt "media type"
+msgid "Movies"
+msgstr "Films"
+
+msgctxt "media type"
+msgid "Short Movie"
+msgstr "Korte film"
+
+msgctxt "media type"
+msgid "Short Movies"
+msgstr "Korte films"
+
+msgctxt "media type"
+msgid "WaJVideo"
+msgstr "WaJ-video"
+
+msgctxt "media type"
+msgid "WaJVideos"
+msgstr "WaJ-video's"
+
+msgctxt "media type"
+msgid "Sermon"
+msgstr "Preek"
+
+msgctxt "media type"
+msgid "Sermons"
+msgstr "Preken"
+
+msgctxt "media type"
+msgid "Podcast"
+msgstr "Podcast"
+
+msgctxt "media type"
+msgid "Podcasts"
+msgstr "Podcasts"
+
+msgctxt "media type"
+msgid "Testimony"
+msgstr "Getuigenis"
+
+msgctxt "media type"
+msgid "Testimonies"
+msgstr "Getuigenissen"
+
+msgctxt "media type"
+msgid "Blog"
+msgstr "Blog"
+
+msgctxt "media type"
+msgid "Blogs"
+msgstr "Blogs"
+
+msgctxt "media type"
+msgid "Book"
+msgstr "Boek"
+
+msgctxt "media type"
+msgid "Books"
+msgstr "Boeken"
+
+msgid "Apply filter"
+msgstr "Filter toepassen"
+
+msgid "Could not prepare keyword suggestions. Please try again."
+msgstr "Kernwoorden konden niet worden voorbereid. Probeer het opnieuw."
 
 #: walkasjesus_app/models/commandment_categories.py:7
 msgid "First Commandment"
@@ -1223,8 +1942,8 @@ msgstr ""
 #, python-format
 msgid "Remove %(count)s legacy hash-only row (no IP address)"
 msgid_plural "Remove %(count)s legacy hash-only rows (no IP address)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)s verouderde rij met alleen een hash verwijderen (geen IP-adres)"
+msgstr[1] "%(count)s verouderde rijen met alleen een hash verwijderen (geen IP-adres)"
 
 #: walkasjesus_app/templates/admin/bible_usage_report.html:159
 #: walkasjesus_app/templates/admin/page_usage_report.html:100
@@ -1240,8 +1959,8 @@ msgstr ""
 #, python-format
 msgid "Merge %(count)s duplicate row sharing the same IP address"
 msgid_plural "Merge %(count)s duplicate rows sharing the same IP address"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)s dubbele rij met hetzelfde IP-adres samenvoegen"
+msgstr[1] "%(count)s dubbele rijen met hetzelfde IP-adres samenvoegen"
 
 #: walkasjesus_app/templates/admin/bible_usage_report.html:169
 #: walkasjesus_app/templates/admin/page_usage_report.html:111
