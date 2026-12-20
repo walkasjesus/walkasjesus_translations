@@ -39,6 +39,36 @@ msgstr "Hoe pas je dit gebod toe in je leven, of ervaar je daarbij belemmeringen
 msgid "Show study tools"
 msgstr "Toon studiehulpmiddelen"
 
+msgid "Close word study suggestion"
+msgstr "Suggestie voor woordstudie sluiten"
+
+msgid "Close study tools suggestion"
+msgstr "Suggestie voor studiehulpmiddelen sluiten"
+
+msgid "Do not show this suggestion again in this browser"
+msgstr "Deze melding niet meer tonen in deze browser"
+
+msgid "This preference could not be saved in this browser. You can still close the suggestion for now."
+msgstr "Deze voorkeur kon niet worden opgeslagen in deze browser. Je kunt de melding wel tijdelijk sluiten."
+
+msgid "Would you like to study words in more depth?"
+msgstr "Wil je diepere woordstudie doen?"
+
+msgid "Show verse-by-verse word study"
+msgstr "Woordstudie per vers tonen"
+
+msgid "When you enable this option:"
+msgstr "Als je dit vinkje aanzet:"
+
+msgid "The Bible text above is split into separate verses."
+msgstr "De Bijbeltekst wordt opgesplitst per vers."
+
+msgid "Where reliable word links are available, you can select words to explore their original-language details."
+msgstr "Waar betrouwbare woordkoppelingen beschikbaar zijn, kun je woorden aanklikken voor details over de oorspronkelijke woorden."
+
+msgid "Commentary buttons appear alongside each verse."
+msgstr "De commentaarknoppen staan bij ieder vers."
+
 msgid "Enable study tools for commentary at every passage, more Bible references, the Strong dictionary and Jewish sources."
 msgstr "Zet de studiehulpmiddelen aan voor commentaar bij iedere passage, meer Bijbelteksten, het Strong-woordenboek en Joodse bronnen."
 
@@ -1411,6 +1441,24 @@ msgstr ""
 msgid "Original-word study"
 msgstr "Woordstudie van de grondtekst"
 
+msgid "Compare two words"
+msgstr "Vergelijk twee woorden"
+
+msgid "Compare two words side by side. Selecting a third replaces the oldest selection."
+msgstr "Vergelijk twee woorden naast elkaar. Een derde woord vervangt de oudste selectie."
+
+msgid "Dictionary matches can include meanings not translated by your search term. Select a word to view its details and occurrence verses."
+msgstr "Woordenboekresultaten kunnen betekenissen bevatten die niet met je zoekterm zijn vertaald. Selecteer een woord om de details en Bijbelverzen te bekijken."
+
+msgid "Select a word to view its dictionary details. Use Search selected words in Bible to fetch occurrence verses."
+msgstr "Selecteer een woord om de woordenboekgegevens te bekijken. Gebruik 'Zoek geselecteerde woorden in de Bijbel' om de Bijbelverzen op te halen."
+
+msgid "Also search Strong in Bible is off by default. Enable it to fetch Bible verses automatically, or use Search selected words in Bible to fetch them for the selected words."
+msgstr "Strong ook in de Bijbel zoeken staat standaard uit. Zet dit aan om Bijbelverzen automatisch op te halen, of gebruik 'Zoek geselecteerde woorden in de Bijbel' voor de geselecteerde woorden."
+
+msgid "The first matching Strong’s word starts selected. Enable comparison to select two words side by side; a third replaces the oldest. Selected words determine which verses are shown. Selection is kept while paging. Close the result panel with its cross."
+msgstr "Het eerste gevonden Strong-woord is aanvankelijk geselecteerd. Zet vergelijken aan om twee woorden naast elkaar te selecteren; een derde vervangt de oudste. De geselecteerde woorden bepalen welke verzen worden getoond. De selectie blijft behouden bij het bladeren. Sluit het resultatenpaneel met het kruisje."
+
 #: walkasjesus_app/templates/bible_study/_bible_study_script.html:924
 msgid ""
 "__count__ search results could not be reliably aligned with the Hebrew/Greek"
@@ -2488,7 +2536,7 @@ msgstr "Verzen samenvoegen tot doorlopende tekst"
 
 #: walkasjesus_app/templates/bible_study/bible_study.html:144
 msgid "(turn off for verse-by-verse word study)"
-msgstr "(uitzetten voor woordstudie per vers)"
+msgstr "(uitzetten voor diepere woordstudie per vers)"
 
 #: walkasjesus_app/templates/bible_study/bible_study.html:147
 #: walkasjesus_app/templates/bible_study/bible_study.html:151
