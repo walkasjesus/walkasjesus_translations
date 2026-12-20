@@ -2245,6 +2245,18 @@ msgstr "Kies eerst een vertaling voordat je zoekt"
 msgid "Searching Bible verses containing the selected Strong’s words…"
 msgstr "Bijbelverzen zoeken waarin de geselecteerde Strong-woorden voorkomen…"
 
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html
+msgid "Loading remaining verses…"
+msgstr "Overige verzen laden…"
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html
+msgid "Some verses could not be loaded. Search again to retry."
+msgstr "Sommige verzen konden niet worden geladen. Zoek opnieuw om het nog eens te proberen."
+
+#: walkasjesus_app/templates/bible_study/_bible_study_script.html
+msgid "Some page ranges could not be loaded."
+msgstr "Sommige paginabereiken konden niet worden geladen."
+
 #: walkasjesus_app/templates/bible_study/_bible_study_script.html:1064
 msgid "Searching related words in Strong's Dictionary…"
 msgstr "Verwante woorden zoeken in het Strong-woordenboek…"
