@@ -18,6 +18,125 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Translated-Using: django-rosetta 0.10.3\n"
 
+msgid "Unsupported Spotify language."
+msgstr "Niet-ondersteunde Spotify-taal."
+
+msgid "Spotify returned HTTP 403: this Spotify account is not allowed for this developer app. Check User Management in that app and the exact Spotify-account email."
+msgstr "Spotify gaf HTTP 403: dit Spotify-account is niet toegestaan voor deze developer-app. Controleer User Management bij die app en het exacte e-mailadres van het Spotify-account."
+
+msgid "Spotify returned HTTP 403: Premium is required for this request. Check the app owner and account requirements in the Spotify dashboard."
+msgstr "Spotify gaf HTTP 403: voor deze aanroep is Premium vereist. Controleer de app-eigenaar en de accountvereisten in het Spotify-dashboard."
+
+msgid "Spotify returned HTTP 403: the authorization lacks required permissions. Authorize the selected app again with the requested scopes."
+msgstr "Spotify gaf HTTP 403: de autorisatie mist vereiste rechten. Autoriseer de gekozen app opnieuw met de gevraagde scopes."
+
+#, python-format
+msgid "%(brand)s - Step %(step)s: %(title)s"
+msgstr "%(brand)s - Stap %(step)s: %(title)s"
+
+#, python-format
+msgid "Songs and podcasts for step %(step)s. Media languages: %(languages)s. %(marker)s"
+msgstr "Liederen en podcasts voor stap %(step)s. Mediatalen: %(languages)s. %(marker)s"
+
+msgid "The playlist language marker does not match. Stopped without changing it."
+msgstr "Het taalkenmerk van de playlist komt niet overeen. Gestopt zonder de playlist te wijzigen."
+
+msgid "Configure valid SPOTIFY_PROFILES in website settings.py."
+msgstr "Configureer geldige SPOTIFY_PROFILES in de settings.py van de website."
+
+msgid "Configure the Spotify client ID for %(language)s in website settings.py."
+msgstr "Configureer de Spotify-client-ID voor %(language)s in de settings.py van de website."
+
+msgid "Spotify app settings changed. Authorize this language again."
+msgstr "De Spotify-appinstellingen zijn gewijzigd. Autoriseer deze taal opnieuw."
+
+msgid "Spotify connected. Run sync_spotify --language %(language)s."
+msgstr "Spotify is gekoppeld. Voer sync_spotify --language %(language)s uit."
+
+msgid "Media service"
+msgstr "Mediadienst"
+
+msgid "Spotify music and podcast previews"
+msgstr "Spotify-voorbeelden bij muziek en podcasts"
+
+msgid "Spotify loads only after your first-use permission. You can withdraw that permission in the songs or podcasts section; this removes the Spotify players. Existing Spotify cookies are managed through Spotify or your browser."
+msgstr "Spotify wordt alleen geladen na je eerste toestemming. Je kunt die toestemming intrekken bij de liederen of podcasts; daarmee worden de Spotify-players verwijderd. Bestaande Spotify-cookies beheer je via Spotify of je browser."
+
+msgid "Listen via the Spotify playlist"
+msgstr "Luister via de Spotify-playlist"
+
+msgid "Open podcast"
+msgstr "Podcast openen"
+
+msgid "Spotify returned invalid episode metadata."
+msgstr "Spotify gaf ongeldige afleveringsgegevens terug."
+
+msgid "Spotify did not report playback availability."
+msgstr "Spotify heeft niet gemeld of afspelen beschikbaar is."
+
+msgid "Invalid Spotify playlist item."
+msgstr "Ongeldig item voor de Spotify-playlist."
+
+msgid "Spotify links could not be updated. Available links are still shown."
+msgstr "Spotify-links konden niet worden bijgewerkt. Beschikbare links worden nog steeds getoond."
+
+msgid "Review question proposals"
+msgstr "Vraagvoorstellen beoordelen"
+
+msgid "The submitter's name is private. Approved questions are published without it. Provide a reviewed version in every enabled language."
+msgstr "De naam van de indiener is privé. Goedgekeurde vragen worden zonder deze naam gepubliceerd. Geef een beoordeelde versie in iedere ingeschakelde taal."
+
+msgid "Step"
+msgstr "Stap"
+
+msgid "Submitted by"
+msgstr "Ingediend door"
+
+msgid "Original question"
+msgstr "Oorspronkelijke vraag"
+
+msgid "Rejection reason"
+msgstr "Reden van afwijzing"
+
+msgid "Approve"
+msgstr "Goedkeuren"
+
+msgid "Reject"
+msgstr "Afwijzen"
+
+msgid "No questions are awaiting review."
+msgstr "Er wachten geen vragen op beoordeling."
+
+msgid "Recent reviews"
+msgstr "Recente beoordelingen"
+
+msgid "Approved"
+msgstr "Goedgekeurd"
+
+msgid "Rejected"
+msgstr "Afgewezen"
+
+msgid "No reviews yet."
+msgstr "Nog geen beoordelingen."
+
+msgid "Unknown action."
+msgstr "Onbekende actie."
+
+msgid "Provide a rejection reason of at most 256 characters."
+msgstr "Geef een reden van afwijzing van maximaal 256 tekens."
+
+msgid "Provide a question of at most 256 characters for every enabled language."
+msgstr "Geef voor iedere ingeschakelde taal een vraag van maximaal 256 tekens."
+
+msgid "The review request was not found or was already handled."
+msgstr "Het beoordelingsverzoek is niet gevonden of al behandeld."
+
+msgid "The question review was saved."
+msgstr "De vraagbeoordeling is opgeslagen."
+
+msgid "This English question already exists for the step."
+msgstr "Deze Engelstalige vraag bestaat al voor de stap."
+
 msgid "Search Jewish sources"
 msgstr "Zoeken in Joodse bronnen"
 
@@ -1540,6 +1659,20 @@ msgstr "Korte film"
 msgctxt "media type"
 msgid "Short Movies"
 msgstr "Korte films"
+
+msgctxt "media type"
+msgid "Short"
+msgstr "Short"
+
+msgctxt "media type"
+msgid "Shorts"
+msgstr "Shorts"
+
+msgid "Enter a valid YouTube Shorts, Instagram Reel, TikTok video or Facebook Reel link."
+msgstr "Vul een geldige link naar een YouTube Short, Instagram Reel, TikTok-video of Facebook Reel in."
+
+msgid "Shorts"
+msgstr "Shorts"
 
 msgctxt "media type"
 msgid "WaJVideo"
@@ -15058,9 +15191,6 @@ msgstr ""
 #~ " een gestructureerde lijst ordende. Deze gekoppelde items tonen waar dit "
 #~ "gebod uit de Wet van Christus overlap heeft met dat klassieke kader."
 
-#~ msgid "Step"
-#~ msgstr "Stap"
-
 #~ msgid "Chinuch"
 #~ msgstr "Chinuch"
 
@@ -15539,3 +15669,205 @@ msgstr ""
 
 #~ msgid "Specify the edition in the dossier before confirming."
 #~ msgstr "Vul de editie in het dossier in voordat je bevestigt."
+
+#: walkasjesus_app/templates/admin/media_review_dashboard.html
+msgid "Mobile media removal requests"
+msgstr "Verwijderverzoeken voor mobiele media"
+
+#: walkasjesus_app/templates/admin/media_review_dashboard.html
+msgid "Review each request and change the resource's publication status separately if appropriate."
+msgstr "Beoordeel elk verzoek en wijzig zo nodig afzonderlijk de publicatiestatus van de media."
+
+#: walkasjesus_app/templates/admin/media_review_dashboard.html
+msgid "Resource"
+msgstr "Media"
+
+#: walkasjesus_app/templates/admin/media_review_dashboard.html
+msgid "Requested"
+msgstr "Aangevraagd"
+
+#: walkasjesus_app/templates/admin/media_review_dashboard.html
+msgid "Action"
+msgstr "Actie"
+
+#: walkasjesus_app/templates/admin/media_review_dashboard.html
+msgid "Mark as handled"
+msgstr "Markeren als afgehandeld"
+
+#: walkasjesus_app/templates/admin/media_review_dashboard.html
+msgid "No open removal requests."
+msgstr "Geen openstaande verwijderverzoeken."
+
+#: walkasjesus_app/views/admin/media_review_views.py
+msgid "Removal request marked as handled."
+msgstr "Verwijderverzoek gemarkeerd als afgehandeld."
+
+#: walkasjesus_app/views/admin/media_review_views.py
+msgid "Removal request not found."
+msgstr "Verwijderverzoek niet gevonden."
+
+#: walkasjesus_app/templates/admin/media_review_dashboard.html
+msgid "Feedback for the submitter and group leaders"
+msgstr "Toelichting voor de indiener en groepsleiders"
+
+#: walkasjesus_app/views/admin/media_review_views.py
+msgid "Please select a valid step."
+msgstr "Selecteer een geldige stap."
+
+#: walkasjesus_app/views/admin/media_review_views.py
+msgid "Feedback must not exceed 1000 characters."
+msgstr "De toelichting mag niet meer dan 1000 tekens bevatten."
+
+#: walkasjesus_app/views/admin/media_review_views.py
+msgid "Please choose a valid review action and rejection reason."
+msgstr "Kies een geldige beoordelingsactie en afwijsreden."
+
+msgid "Your music preference or Spotify permission could not be saved on this device."
+msgstr "Je muziekvoorkeur of Spotify-toestemming kon niet op dit apparaat worden opgeslagen."
+
+msgid "Listen to all songs in the Spotify playlist"
+msgstr "Luister alle nummers via de Spotify-playlist"
+
+msgid "Spotify links could not be updated. Available music links are still shown."
+msgstr "Spotify-links konden niet worden bijgewerkt. Beschikbare muzieklinks worden wel getoond."
+
+msgid "Loading Spotify connects this device to Spotify and may share your IP address and use Spotify cookies. No website account or group information is sent. Your permission and preferred service are remembered on this device."
+msgstr "Door Spotify te laden maakt dit apparaat verbinding met Spotify. Daarbij kan je IP-adres worden gedeeld en kunnen Spotify-cookies worden gebruikt. Er worden geen websiteaccount- of groepsgegevens verstuurd. Je toestemming en voorkeursdienst worden op dit apparaat onthouden."
+
+msgid "Allow Spotify on this device"
+msgstr "Spotify toestaan op dit apparaat"
+
+msgid "Music service"
+msgstr "Muziekdienst"
+
+msgid "YouTube video player"
+msgstr "YouTube-videospeler"
+
+msgid "Spotify audio player"
+msgstr "Spotify-audiospeler"
+
+msgid "Open on YouTube"
+msgstr "Openen op YouTube"
+
+msgid "Open on Spotify"
+msgstr "Openen op Spotify"
+
+msgid "Open song"
+msgstr "Nummer openen"
+
+msgid "Withdraw Spotify permission on this device"
+msgstr "Spotify-toestemming op dit apparaat intrekken"
+
+msgid "Configure a separate SPOTIFY_TOKEN_KEY in website settings.py."
+msgstr "Stel een afzonderlijke SPOTIFY_TOKEN_KEY in bij de website-instellingen."
+
+msgid "Spotify quota exceeded. Stop scheduled retries and review the quota in the dashboard."
+msgstr "Het Spotify-quotum is overschreden. Stop geplande pogingen en controleer het quotum in het dashboard."
+
+msgid "Spotify rate limited this request. Respect Retry-After before running again."
+msgstr "Spotify heeft dit verzoek tijdelijk beperkt. Wacht de Retry-After-periode af voordat je het opnieuw probeert."
+
+#, python-format
+msgid "Spotify returned HTTP %(code)s; check app access and central account authorization."
+msgstr "Spotify gaf HTTP %(code)s terug; controleer de app-toegang en de autorisatie van het centrale account."
+
+msgid "Spotify could not be reached or returned invalid data. No result was assumed."
+msgstr "Spotify kon niet worden bereikt of gaf ongeldige gegevens terug. Er is geen resultaat aangenomen."
+
+msgid "Spotify returned invalid authorization data."
+msgstr "Spotify gaf ongeldige autorisatiegegevens terug."
+
+msgid "Spotify did not return a refresh token; authorize the central account again."
+msgstr "Spotify gaf geen vernieuwingstoken terug; autoriseer het centrale account opnieuw."
+
+msgid "Configure SPOTIFY_CLIENT_ID in website settings.py."
+msgstr "Stel SPOTIFY_CLIENT_ID in bij de website-instellingen."
+
+msgid "Authorize the central Spotify account at /admin_portal/spotify/connect/ first."
+msgstr "Autoriseer eerst het centrale Spotify-account via /admin_portal/spotify/connect/."
+
+msgid "Spotify quota is exhausted. Resolve it and explicitly reconnect before retrying."
+msgstr "Het Spotify-quotum is opgebruikt. Los dit op en koppel het account expliciet opnieuw voordat je het nogmaals probeert."
+
+msgid "Spotify is rate limited; wait until Retry-After has elapsed."
+msgstr "Spotify beperkt tijdelijk het aantal verzoeken; wacht tot de Retry-After-periode is verstreken."
+
+msgid "Stored Spotify authorization is unreadable; check SPOTIFY_TOKEN_KEY or reconnect."
+msgstr "De opgeslagen Spotify-autorisatie is onleesbaar; controleer SPOTIFY_TOKEN_KEY of koppel het account opnieuw."
+
+msgid "Use a registered HTTPS or explicit loopback SPOTIFY_REDIRECT_URI."
+msgstr "Gebruik voor SPOTIFY_REDIRECT_URI een geregistreerde HTTPS-URL of een expliciet loopbackadres."
+
+msgid "Invalid or expired Spotify authorization."
+msgstr "Ongeldige of verlopen Spotify-autorisatie."
+
+msgid "Spotify authorization declined."
+msgstr "Spotify-autorisatie geweigerd."
+
+msgid "Spotify did not identify the central account."
+msgstr "Spotify heeft het centrale account niet kunnen identificeren."
+
+msgid "Wait for the current Spotify synchronization to finish before reconnecting."
+msgstr "Wacht tot de huidige Spotify-synchronisatie is voltooid voordat je opnieuw koppelt."
+
+msgid "Existing step playlists belong to another account. Reconnect their original owner."
+msgstr "Bestaande stapplaylists horen bij een ander account. Koppel de oorspronkelijke eigenaar opnieuw."
+
+msgid "Spotify connected. Run sync_spotify."
+msgstr "Spotify is gekoppeld. Voer sync_spotify uit."
+
+msgid "Spotify returned invalid availability metadata."
+msgstr "Spotify gaf ongeldige beschikbaarheidsgegevens terug."
+
+msgid "Spotify did not report track availability."
+msgstr "Spotify heeft geen beschikbaarheid voor het nummer doorgegeven."
+
+msgid "Spotify returned mismatched track metadata."
+msgstr "Spotify gaf gegevens van een ander nummer terug."
+
+msgid "Spotify returned invalid search results."
+msgstr "Spotify gaf ongeldige zoekresultaten terug."
+
+msgid "Spotify returned invalid track metadata."
+msgstr "Spotify gaf ongeldige nummergegevens terug."
+
+msgid "Spotify returned invalid playlist pagination."
+msgstr "Spotify gaf ongeldige pagineringsgegevens voor playlists terug."
+
+msgid "Spotify pagination exceeded the supported bound; no new playlist was assumed safe."
+msgstr "De Spotify-paginering overschreed de ondersteunde limiet; er is geen nieuwe playlist aangemaakt."
+
+msgid "The stored playlist ID is invalid; stopped without contacting it."
+msgstr "Het opgeslagen playlist-ID is ongeldig; gestopt zonder de playlist op te vragen."
+
+msgid "Spotify returned an invalid playlist description."
+msgstr "Spotify gaf een ongeldige playlistbeschrijving terug."
+
+msgid "Cannot verify ownership while reconciling step playlists."
+msgstr "Het eigendom kon niet worden gecontroleerd bij het vergelijken van stapplaylists."
+
+#, python-format
+msgid "Multiple managed playlists for step %(step)s; resolve these before syncing."
+msgstr "Er zijn meerdere beheerde playlists voor stap %(step)s; los dit op voordat je synchroniseert."
+
+#, python-format
+msgid "Playlist creation for step %(step)s is uncertain. Check Spotify before clearing creation_pending."
+msgstr "Het is onzeker of de playlist voor stap %(step)s is aangemaakt. Controleer Spotify voordat je creation_pending wist."
+
+msgid "Spotify returned an invalid playlist ID."
+msgstr "Spotify gaf een ongeldig playlist-ID terug."
+
+msgid "The central account no longer owns this playlist."
+msgstr "Het centrale account is niet langer de eigenaar van deze playlist."
+
+msgid "A playlist item could not be identified; stopped without adding possible duplicates."
+msgstr "Een playlistitem kon niet worden herkend; gestopt om mogelijke dubbele toevoegingen te voorkomen."
+
+msgid "Spotify music previews"
+msgstr "Spotify-muziekvoorbeelden"
+
+msgid "Spotify loads only after your first-use permission. You can withdraw that permission in the songs section; this removes the Spotify players. Existing Spotify cookies are managed through Spotify or your browser."
+msgstr "Spotify wordt pas geladen nadat je bij het eerste gebruik toestemming hebt gegeven. Je kunt die toestemming in het liederenonderdeel intrekken; de Spotify-players worden dan verwijderd. Bestaande Spotify-cookies beheer je via Spotify of je browser."
+
+msgid "Spotify Privacy Policy"
+msgstr "Spotify-privacybeleid"
