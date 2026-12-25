@@ -1668,11 +1668,25 @@ msgctxt "media type"
 msgid "Shorts"
 msgstr "Shorts"
 
+msgctxt "media type"
+msgid "Short / Reel"
+msgstr "Short / Reel"
+
+msgctxt "media type"
+msgid "Shorts & Reels"
+msgstr "Shorts & Reels"
+
 msgid "Enter a valid YouTube Shorts, Instagram Reel, TikTok video or Facebook Reel link."
 msgstr "Vul een geldige link naar een YouTube Short, Instagram Reel, TikTok-video of Facebook Reel in."
 
 msgid "Shorts"
 msgstr "Shorts"
+
+msgid "Shorts & Reels"
+msgstr "Shorts & Reels"
+
+msgid "Open video"
+msgstr "Video openen"
 
 msgctxt "media type"
 msgid "WaJVideo"
