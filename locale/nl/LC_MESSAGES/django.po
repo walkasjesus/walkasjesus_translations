@@ -1688,11 +1688,41 @@ msgstr "Shorts & Reels"
 msgid "Open video"
 msgstr "Video openen"
 
-msgid "Loading the player connects to TikTok and shares your IP address."
-msgstr "Het laden van de player maakt verbinding met TikTok en deelt je IP-adres."
+msgid "The video player could not be loaded."
+msgstr "De videoplayer kon niet worden geladen."
 
-msgid "Load TikTok player"
-msgstr "TikTok-player laden"
+msgid "External video settings"
+msgstr "Instellingen voor externe video's"
+
+msgid "Allow TikTok and Instagram players to load automatically? These services receive your IP address and video identifier and may use cookies under their own privacy policies. No account or group information is sent. Your choice is remembered on this device and can be changed in External video settings."
+msgstr "Mogen TikTok- en Instagram-players automatisch laden? Deze diensten ontvangen je IP-adres en video-ID en kunnen cookies gebruiken volgens hun eigen privacybeleid. Er worden geen account- of groepsgegevens verstuurd. Je keuze wordt op dit apparaat onthouden en kan worden gewijzigd bij Instellingen voor externe video's."
+
+msgid "Allow external video players"
+msgstr "Externe videoplayers toestaan"
+
+msgid "Keep external video players disabled"
+msgstr "Externe videoplayers uitgeschakeld houden"
+
+msgid "Your video permission could not be saved."
+msgstr "Je videotoestemming kon niet worden opgeslagen."
+
+msgid "Accepting allows optional cookies for Google Analytics statistics and automatic TikTok and Instagram players. These services receive your IP address and, for videos, the video identifier. No website account or group information is sent. You can change the video choice in Site Settings."
+msgstr "Met je akkoord sta je optionele cookies toe voor Google Analytics-statistieken en automatische TikTok- en Instagram-players. Deze diensten ontvangen je IP-adres en, voor video's, de video-ID. Er worden geen websiteaccount- of groepsgegevens verstuurd. Je kunt de videokeuze wijzigen in de site-instellingen."
+
+msgid "Only necessary cookies"
+msgstr "Alleen noodzakelijke cookies"
+
+msgid "Load TikTok and Instagram players automatically"
+msgstr "TikTok- en Instagram-players automatisch laden"
+
+msgid "These services receive your IP address and video identifier and may use cookies. Your choice is saved in this browser."
+msgstr "Deze diensten ontvangen je IP-adres en video-ID en kunnen cookies gebruiken. Je keuze wordt in deze browser opgeslagen."
+
+msgid "Accepting optional cookies also allows automatic TikTok and Instagram players. These services receive your IP address and video identifier and may use cookies under their own privacy policies. No website account or group information is sent. Instagram uses tokenless Meta oEmbed; only validated player HTML is cached on the server for up to one hour. Change or withdraw video permission in Site Settings; existing provider cookies are managed through the provider or your browser."
+msgstr "Met je akkoord voor optionele cookies sta je ook automatische TikTok- en Instagram-players toe. Deze diensten ontvangen je IP-adres en video-ID en kunnen cookies gebruiken volgens hun eigen privacybeleid. Er worden geen websiteaccount- of groepsgegevens verstuurd. Instagram gebruikt tokenloze Meta oEmbed; alleen gevalideerde player-HTML wordt maximaal één uur op de server gecachet. Wijzig of trek je videotoestemming in via de site-instellingen; bestaande cookies van de aanbieder beheer je bij de aanbieder of via je browser."
+
+msgid "TikTok and Instagram players load automatically only after your separate device permission. These services receive your IP address and video identifier and may use cookies under their own privacy policies. No website account or group information is sent. Instagram uses Meta oEmbed to render public Reels without persisting the returned content. Change or withdraw permission using External video settings in the footer; existing provider cookies are managed through the provider or your browser."
+msgstr "TikTok- en Instagram-players laden alleen automatisch na je afzonderlijke apparaattoestemming. Deze diensten ontvangen je IP-adres en video-ID en kunnen cookies gebruiken volgens hun eigen privacybeleid. Er worden geen websiteaccount- of groepsgegevens verstuurd. Instagram gebruikt Meta oEmbed om openbare Reels te tonen zonder de ontvangen inhoud blijvend op te slaan. Wijzig of trek je toestemming in via Instellingen voor externe video's onderaan de pagina; bestaande cookies van de aanbieder beheer je bij de aanbieder of via je browser."
 
 msgctxt "media type"
 msgid "WaJVideo"
