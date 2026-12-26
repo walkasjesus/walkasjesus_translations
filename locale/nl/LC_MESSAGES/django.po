@@ -1688,6 +1688,12 @@ msgstr "Shorts & Reels"
 msgid "Open video"
 msgstr "Video openen"
 
+msgid "Loading the player connects to TikTok and shares your IP address."
+msgstr "Het laden van de player maakt verbinding met TikTok en deelt je IP-adres."
+
+msgid "Load TikTok player"
+msgstr "TikTok-player laden"
+
 msgctxt "media type"
 msgid "WaJVideo"
 msgstr "WaJ-video"
