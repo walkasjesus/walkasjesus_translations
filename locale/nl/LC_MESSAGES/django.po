@@ -21,6 +21,87 @@ msgstr ""
 msgid "Unsupported Spotify language."
 msgstr "Niet-ondersteunde Spotify-taal."
 
+msgid "app/"
+msgstr "app/"
+
+msgid "app/support/"
+msgstr "app/ondersteuning/"
+
+msgid "Walk as Jesus app"
+msgstr "Walk as Jesus-app"
+
+msgid "Discover the Walk as Jesus app!"
+msgstr "Ontdek nu de Wandel als Jezus App!"
+
+msgid "77 steps. One journey. Growing together into the image of Christ."
+msgstr "77 stappen. Eén reis. Samen groeien naar het beeld van Christus."
+
+msgid "Walk as Jesus is a Christian discipleship app for groups who want to follow Jesus together."
+msgstr "Walk as Jesus is een christelijke discipelschapsapp voor groepen die Jezus samen willen volgen."
+
+msgid "Explore practical steps based on the teachings of Jesus in the four Gospels, and discover how to put His words into practice."
+msgstr "Ontdek praktische stappen op basis van de lessen van Jezus in de vier evangeliën en hoe je Zijn woorden in praktijk kunt brengen."
+
+msgid "Each step brings together carefully selected Bible passages, videos, movies, worship songs and illustrations for your group to explore. Add your own resources, ask questions, share insights and respond to one another."
+msgstr "Elke stap brengt zorgvuldig geselecteerde Bijbelgedeelten, video's, films, aanbiddingsliederen en illustraties samen om als groep te ontdekken. Voeg eigen materiaal toe, stel vragen, deel inzichten en reageer op elkaar."
+
+msgid "Discover His teachings, live them out in everyday life, and pass them on to others."
+msgstr "Ontdek Zijn lessen, leef ze uit in het dagelijks leven en geef ze door."
+
+msgid "A look at the app"
+msgstr "Een kijkje in de app"
+
+msgid "Screenshot: steps overview"
+msgstr "Screenshot: stappenoverzicht"
+
+msgid "The 77 steps"
+msgstr "De 77 stappen"
+
+msgid "Screenshot: step details"
+msgstr "Screenshot: stapdetails"
+
+msgid "Explore a step"
+msgstr "Een stap ontdekken"
+
+msgid "Screenshot: group messages"
+msgstr "Screenshot: groepsberichten"
+
+msgid "Grow together"
+msgstr "Samen groeien"
+
+msgid "Our app for walking together is in preparation."
+msgstr "Onze app om samen op weg te gaan is in voorbereiding."
+
+msgid "Discover the app"
+msgstr "Ontdek de app"
+
+msgid "Discover the Walk as Jesus app for growing together through the 77 steps."
+msgstr "Ontdek de Walk as Jesus-app om samen te groeien door de 77 stappen."
+
+msgid "Grow together through the teachings of Jesus"
+msgstr "Samen groeien door de lessen van Jezus"
+
+msgid "Explore Bible passages and resources for each step, share questions and insights, and encourage one another in your group."
+msgstr "Ontdek Bijbelgedeelten en materiaal bij elke stap, deel vragen en inzichten en bemoedig elkaar in je groep."
+
+msgid "Organize group meetings, keep notes and stay in touch through group and private messages."
+msgstr "Plan groepsbijeenkomsten, maak notities en houd contact via groeps- en privéberichten."
+
+msgid "App support"
+msgstr "App-ondersteuning"
+
+msgid "Contact the Walk as Jesus team for app support and feedback."
+msgstr "Neem contact op met het Walk as Jesus-team voor ondersteuning en feedback over de app."
+
+msgid "For questions, technical problems or feedback about the Walk as Jesus app, please email us."
+msgstr "Mail ons bij vragen, technische problemen of feedback over de Walk as Jesus-app."
+
+msgid "When reporting a problem, include your device, operating system and a description of what happened. Please do not send passwords or private messages."
+msgstr "Vermeld bij een probleem je apparaat, besturingssysteem en een beschrijving van wat er gebeurde. Stuur geen wachtwoorden of privéberichten mee."
+
+msgid "About the app"
+msgstr "Over de app"
+
 msgid "Spotify returned HTTP 403: this Spotify account is not allowed for this developer app. Check User Management in that app and the exact Spotify-account email."
 msgstr "Spotify gaf HTTP 403: dit Spotify-account is niet toegestaan voor deze developer-app. Controleer User Management bij die app en het exacte e-mailadres van het Spotify-account."
 
